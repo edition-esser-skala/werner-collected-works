@@ -4,6 +4,18 @@
 
 ### Added
 
+- works: WerW L.2 (unreleased), M.2, and N.6
+- global macros `\altOne` and `\altTwo`
+
+### Changed
+
+- updated files to EES Tools v2026.11.0
+
+
+## 2026.10.0 – 2026-10-31
+
+### Added
+
 - works: WerW D.4.7–9, E.16–19, F.53–57, G.19, H.1.5, I.1.22, I.2.13, I.3.4, I.4.3/53, I.5.24, and L.1 (unreleased)
 
 ### Changed
