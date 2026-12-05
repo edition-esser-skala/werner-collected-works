@@ -142,7 +142,7 @@ A-XAriaPrimaSoli = {
     g~ %85
     g8[ a16 b] a8 d,
     a4. a8
-    d4 r\fermata \markDaCapo \bar "||" %88 finis
+    d4 r\fermata \markAriaDaCapo \bar "||" %88 finis
   }
 }
 
@@ -306,7 +306,7 @@ A-XAriaSecundaSoli = {
     gis8 e gis h e2~ %45
     e~ e8.[ d32 e] f8 a,
     gis f' \tuplet 3/2 8 { e16([ d c)] } h([ a)] a4 \appoggiatura c8 h4\trill
-    a2 r\fermata \markDaCapo \bar "||" %48 finis
+    a2 r\fermata \markAriaDaCapo \bar "||" %48 finis
   }
 }
 
@@ -345,4 +345,226 @@ A-XAriaSecundaSoliLyrics = \lyricmode {
   _ ben
   her, es kombt von o -- ben
   her. %48 finis
+}
+
+A-XScenaTertiaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaTertia
+    r8^\markup \remark "ardito" ^\Haman d d16 d a c h8 h16 h dis dis fis a,
+    g8 g r h d8. d16 f8 e
+    c c r16 c e c a8 g h a
+    fis a h16 h cis d d8 a r4
+    r8 fis a16 a h fis g8. g16 g h h e %5
+    d8 a c8. h16 h4 r16 h h c
+    d8 d f e c4 r8 e
+    a,8. a16 h8 c c8. g16 g4
+    r16 g g g c c c d e8 e16 g, g g b a
+    f8. f16 f4 r16 a a a a g b a %10
+    fis8 fis16 a c c c b g8. g16 g4
+    r16 d' d d h d f! es c8 c16 c g g g b
+    a8. a16 a4 r16 f a b c c es d
+    b8 b r d g,8. g16 a8 b!
+    b8. f16 f4 r16 h h c d d d es %15
+    c8 c16 c c c g b a8. a16 a4
+    r16 g g a b b b a f8 f16 a b! d cis d
+    d8. a16 a4 \clef bass r8^\Assverus f b16 b f as
+    g8 g16 g g d f g es8 es16 g b b b a
+    f8 f r16 f f a c8. c16 c8 f, %20
+    es8. es16 g8 f d d16 f b b d b
+    g8 g16 g a8 b b8. f16 f4
+    \clef "treble_8" r8^\Haman g d'16 d f es c8 c16 c c c g b
+    a8 a r g b b b a
+    f f r d' b4 r16 d cis d %25
+    d8 a r4 r2\fermata \bar "|." %26 finis
+  }
+}
+
+A-XScenaTertiaSoliLyrics = \lyricmode {
+  Groß -- mäch -- tig -- ſter Ge -- büe -- ther, durch dei -- ne ho -- he
+  Weiß -- heit und weld -- be -- khand -- te
+  Klueg -- heit ziech -- ſtu an dich an -- müe -- thig --
+  lich der Un -- ter -- than Ge -- müe -- ther,
+  dein Re -- gi -- men -- te wohl be -- dacht und auch vor -- %5
+  ſich -- tig ein -- ge -- richt, die -- weil -- len
+  dir an Schätz und Macht zu
+  kei -- ner Zeit et -- was ge -- bricht.
+  Du hal -- teſt dei -- ne Weg ver -- bor -- gen daß ſie nie -- mand er --
+  for -- ſchen kan, dein Ma -- je -- ſtæt macht Forcht und %10
+  Sor -- gen bey al -- len ſo dir un -- ter -- than.
+  Du ü -- ber -- le -- geſt was ver -- floſ -- ſen mit je -- nem daß zue --
+  künff -- tig iſt, was ge -- gen -- wär -- thig wird ge --
+  ſchloſ -- ſen durch ei -- ne klue -- ge
+  Staa -- tes -- lüſt. Da -- he -- ro wer -- den dich noch %15
+  flüe -- hen die Feund nach dei -- ner Zeit -- lich -- kheit
+  wan aus der Tod -- ten -- aſch wird bli -- tzen
+  ein jun -- ger Phœ -- nix
+  al -- be -- reith. Mein vill -- ge -- lieb -- ter
+  Ha -- man auf dich iſt ſchon auß al -- len daß Würf -- fel -- glickh ge --
+  fal -- len, du ſolſt hin -- führ al -- lein vor %20
+  je -- der -- man der näg -- ſte im Reich der al -- ler --
+  höch -- ſte gleich nach dem Kö -- nig ſeyn.
+  Nun end -- lich iſt ge -- ſtil -- let mein hi -- tzi -- ges Ver --
+  lan -- gen, weill je -- nes nun er --
+  fil -- let wo -- ran mein Wunſch ge -- %25
+  han -- gen. %26 finis
+}
+
+A-XAriaTertiaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key b \major \time 4/8 \autoBeamOff \tempoA-XAriaTertia
+    \partial 8 r8 R2*13 %13
+    r4 r8 f,
+    b d \tuplet 3/2 8 { f16([ es d)] es([ d c)] } %15
+    b4 r8 b
+    \tuplet 3/2 8 { c16([^\critnote b c)] } c8 \tuplet 3/2 8 { d16([ c d)] } d8
+    \tuplet 3/2 8 { es16([ f g)] g([ f es)] } d8 f
+    b,16([ a)] b8 \tuplet 3/2 8 { g'16([ f es)] d([ c b)] }
+    b8\trill a r c %20
+    d16([ c)] d8 e16([ d)] e8
+    f4 r8 c
+    c c c16 c([ d e)]
+    \tuplet 3/2 8 { f([ g a)] f([ e d)] } c8 b
+    a32([ b16.)] b32([ c16.)] c32([ d16.)] d32([ e16.)] %25
+    \sbOn \tuplet 6/4 4 { e16[ g f e d c] b[ d c b a g] }
+    a8[ c] f32([\trill e) f8.]
+    \tuplet 3/2 8 { a16[ g f } e d] \sbOff c[ b a g]
+    f4 r
+    R2*2 %31
+    r4 r8 f
+    b d \tuplet 3/2 8 { f16([ es! d)] es([ d c)] }
+    \appoggiatura c8 h4 r8 h
+    \tuplet 3/2 8 { c16([^\critnote h c]) } c8 \tuplet 3/2 8 { d16([ c d)] } d8 %35
+    es \tuplet 3/2 8 { es16([ f g)] } f8 es
+    d es16([ f)] \tuplet 3/2 8 { g([ f es)] d([ c b)] }
+    b8\trill a r d
+    es16([ d)] c([ b)] a([ g)] f([ es')]
+    \appoggiatura es8 d4 r8 d %40
+    g, es' a, f'
+    b, \tuplet 3/2 8 { es16([ f g)] } \appoggiatura f es8. d16
+    d8 es16([ f)] \tuplet 3/2 8 { g([ f es)] d([ c b)] }
+    \tuplet 6/4 4 { \sbOn a[ c b a g f] } es'8.[\trill d32 c]
+    d8[ f] b,32[\trill a b8.] %45
+    \tuplet 6/4 4 { g'16[ f es d c b] } \sbOff \appoggiatura b8 a4\trill
+    b r
+    R2*5 %52
+    r4\fermataFine r8 b
+    a16([ b)] c([ d)] c64([ d es16.)] d16([ c)]
+    \appoggiatura c8 h4 r8 c %55
+    d16([ es)] f([ g)] f64([ g as16.)] g16([ f)]
+    \appoggiatura f8 es4 r8 g
+    \tuplet 3/2 8 { fis16([ e? d)] d([ e f)] e!([ d c)] c([ d es)]
+    d([ c b)] b([ c d)] cis([ h? a)] a([ b? c)] }
+    b b([ c d)] c8 b %60
+    b a r d
+    h \tuplet 3/2 8 { f'!16([ g as)] } g8 h,!
+    c4 r8 d
+    cis \tuplet 3/2 8 { cis16([ d e)] } a,8 cis!
+    d4 r8 a %65
+    a a a \tuplet 3/2 8 { a16([ h cis)] }
+    d8. c32([ b)] a8 e'
+    f e16([ d)] c!8 b
+    a16[ f32 g a b c16] d4\trill
+    e16[ a,32 b c d e16] f4\trill %70
+    g16[ c,32 d e f g16] \sbOn \tuplet 3/2 8 { a16[ g f } e d]
+    \tuplet 3/2 8 { c[ d c b a g] } \sbOff f8[ \appoggiatura a16 g8]\trill
+    f4 r
+    R2*5 %78
+    r4 r8 b
+    a16([ h)] cis([ d)] e([ f)] \tuplet 3/2 8 { g([ f e)] } %80
+    f4 r8 d
+    c f, \tuplet 3/2 8 { b16([ c d)] } c([ b)]
+    a8. b16 c8 f
+    es!16([ d)] c([ b)] a([ g)] f8
+    f\trill e r g %85
+    fis es'! \appoggiatura es d8. c16
+    b4 r8 d
+    d d d \tuplet 3/2 8 { d16([ e fis)] }
+    g8. f32([ es)] d8 c
+    b c16([ d)] \tuplet 3/2 8 { es([ d c)] b([ a g)] } %90
+    fis4~ fis16[ g a32 b c16]
+    d16[ c d8]~ d8.[ e32 f]
+    g2~
+    g8[ e] f d
+    d4( e)\trill %95
+    d r\fermata \markAriaDaCapo \bar "||" %96 finis
+  }
+}
+
+A-XAriaTertiaSoliLyrics = \lyricmode {
+  Die %14
+  Eh -- re iſt ein %15
+  Schatz wor --
+  nach al -- lein faſt
+  ins -- ge -- mein die
+  Ed -- le Gmüe -- ther
+  ſtre -- ben, wan %20
+  dan in Ge -- gen --
+  ſatz ſie
+  ih -- ren Zihl nicht
+  fol -- gen will ver --
+  drüeß -- lich iſt zu %25
+  le -- _
+  _ _
+  _ _
+  ben.
+
+  Die %32
+  Eh -- re iſt ein
+  Schatz wor --
+  nach al -- lein faſt %35
+  ins -- ge -- mein die
+  Ed -- le Gmüe -- ther
+  ſtre -- ben, wan
+  dan in Ge -- gen --
+  ſatz ſie %40
+  ih -- ren Zihl nicht
+  fol -- gen will ver --
+  drüeß -- lich iſt zu
+  le -- _
+  _ _ %45
+  _ _
+  ben.
+
+  Es %53
+  iſt kein Ding ſo
+  ſchwär, es %55
+  iſt kein Ding ſo
+  ſchwär als
+  Ehr und Zürd ſambt
+  höch -- ſter Würd mit
+  Ruhm zu ü -- ber -- %60
+  kom -- men, doch
+  wird ſie ohn -- ge --
+  fehr, doch
+  wird ſie ohn -- ge --
+  fehr durch %65
+  Neyd und Haß in
+  Ü -- ber -- maß halb
+  wi -- de -- rumb ent --
+  noh -- _
+  _ _ %70
+  _ _
+  _ _
+  men.
+
+  Es %79
+  iſt kein Ding ſo %80
+  ſchwär als
+  Ehr und Zürd ſambt
+  höch -- ſter Würd mit
+  Ruhm zu ü -- ber --
+  kom -- men, doch %85
+  wird ſie ohn -- ge --
+  fehr durch
+  Neyd und Haß in
+  Ü -- ber -- maß halb
+  wi -- de -- rumb ent -- %90
+  noh --
+  _
+  _
+  men, ent --
+  noh -- %95
+  men. %96 finis
 }

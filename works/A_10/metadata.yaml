@@ -24,6 +24,7 @@ toe: |
                    during the first section.
                    Moreover, a vla part has been added to the chorus (no. ),
                    where it plays unison with T. \\
+  7 & 17, 35 & Haman & rhythm in \B1: 2 × \sixteenthNote-tuplet – \sixteenthNote \\
 parts:
 commentary: |
   \includepdf[pages=-,link=false,pagecommand={}]{../works/A_10/appendix.pdf}

@@ -16,6 +16,7 @@ tempoA-XAriaPrima = \tempoMarkup "Molto andante"
 tempoA-XScenaSecunda = \tempoMarkup "Recitativo"
 tempoA-XAriaSecunda = \tempoMarkup "Vivace"
 tempoA-XScenaTertia = \tempoMarkup "Recitativo"
+tempoA-XAriaTertia = \tempoMarkup "Spiritoso"
 
 
 % \include "notes/ob.ly"

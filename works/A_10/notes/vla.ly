@@ -118,7 +118,7 @@ A-XAriaPrimaViola = {
     d' b c c,
     f4\fermataFine r
     R2*35 %87
-    R2\fermata \markDaCapo \bar "||" %88 finis
+    R2\fermata \markAriaDaCapo \bar "||" %88 finis
   }
 }
 
@@ -148,6 +148,51 @@ A-XAriaSecundaViola = {
     g8. fis16 e8 a16 g fis8 h4 h,8
     h4 r r2
     R1*5 %47
-    R1\fermata \markDaCapo \bar "||" %48 finis
+    R1\fermata \markAriaDaCapo \bar "||" %48 finis
+  }
+}
+
+A-XAriaTertiaViola = {
+  \relative c' {
+    \clef alto
+    \key b \major \time 4/8 \tempoA-XAriaTertia
+    \partial 8 r8 b\fE b' a a,
+    g g' d d'
+    es es, f f,
+    b c d b
+    a a' g g, %5
+    f g a f
+    b d c c,
+    f f'16 es! d8 b
+    es c f d
+    g es a f %10
+    b es, r f\p
+    b es, r f\f
+    b es, f f,
+    b b' f d
+    b4 r %15
+    R2*13 %28
+    f8\fE f' e e,
+    d d' a a' %30
+    b b, c c,
+    f4 r
+    R2*14 %46
+    b8\fE b' d, b
+    es c f d
+    g es a f
+    b es, r f\p %50
+    b es, r f\f
+    b es, f f,
+    b4\fermataFine r
+    R2*19 %72
+    r8 f16\fE g a8 f
+    b g c a
+    d b e c %75
+    f b, r c\p
+    f b, r c\f
+    f b, c c,
+    f4 r
+    R2*16 %95
+    R2\fermata \markAriaDaCapo \bar "||" %96 finis
   }
 }
