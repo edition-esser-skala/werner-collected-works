@@ -1,10 +1,10 @@
 \version "2.26.0"
 
-Barmherzigkeit = \markup { \override #'(box-padding . 0.5) \box "Barmherzigkheit" }
-Gehorsame = \markup { \override #'(box-padding . 0.5) \box "Der gehorſame Sohn" }
-Gerechtigkeit = \markup { \override #'(box-padding . 0.5) \box "Gerechtigkheit" }
-Sohn = \markup { \override #'(box-padding . 0.5) \box "Der verlohrene Sohn" }
-Vater = \markup { \override #'(box-padding . 0.5) \box "Der mitleidige Vatter" }
+Barmherzigkeit = \role "Barmherzigkheit"
+Gehorsame = \role "Der gehorſame Sohn"
+Gerechtigkeit = \role "Gerechtigkheit"
+Sohn = \role "Der verlohrene Sohn"
+Vater = \role "Der mitleidige Vatter"
 
 tempoA-XIIntro = \tempoMarkup "Grave"
   tempoA-XIIntroB = \tempoMarkup "Allegro"

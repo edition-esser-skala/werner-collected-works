@@ -1,9 +1,10 @@
 \version "2.26.0"
 
-Barak = \markup { \override #'(box-padding . 0.5) \box "Barak" }
-Debora = \markup { \override #'(box-padding . 0.5) \box "Debora" }
-Jahel = \markup { \override #'(box-padding . 0.5) \box "Jahel" }
-Sisera = \markup { \override #'(box-padding . 0.5) \box "Sisera" }
+Barak = \role "Barak"
+Debora = \role "Debora"
+Jahel = \role "Jahel"
+Sisera = \role "Sisera"
+
 frma = \markup \remark "ferma"
 
 tempoA-XIXIntroa = \tempoMarkup "Vivace"

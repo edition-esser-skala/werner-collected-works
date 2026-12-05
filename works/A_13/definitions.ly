@@ -1,9 +1,9 @@
 \version "2.26.0"
 
-Barmherzigkeit = \markup { \override #'(box-padding . 0.5) \box "Barmherzigkeit" }
-Gerechtigkeit = \markup { \override #'(box-padding . 0.5) \box "Gerechtigkeit" }
-Adam = \markup { \override #'(box-padding . 0.5) \box "Adam" }
-Schöpffer = \markup { \override #'(box-padding . 0.5) \box "Schöpffer" }
+Barmherzigkeit = \role "Barmherzigkeit"
+Gerechtigkeit = \role "Gerechtigkeit"
+Adam = \role "Adam"
+Schöpffer = \role "Schöpffer"
 
 tempoA-XIIIIntro = \tempoMarkup "Adagiosè"
   tempoA-XIIIIntroB = \tempoMarkup "Allegro"

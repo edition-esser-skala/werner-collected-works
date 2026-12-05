@@ -1,11 +1,12 @@
 \version "2.26.0"
 
-Assverus = \markup { \override #'(box-padding . 0.5) \rounded-box "Aſsverus" }
-Bigthan = \markup { \override #'(box-padding . 0.5) \rounded-box "Bigthan" }
-Esther = \markup { \override #'(box-padding . 0.5) \rounded-box "Esther" }
-Mardocheus = \markup { \override #'(box-padding . 0.5) \rounded-box "Mardocheus" }
-Theres = \markup { \override #'(box-padding . 0.5) \rounded-box "Theres" }
-beedeCammerer = \markup { \override #'(box-padding . 0.5) \rounded-box "beede Cammerer" }
+Assverus = \role "Aſsverus"
+Bigthan = \role "Bigthan"
+Esther = \role "Esther"
+Haman = \role "Haman"
+Mardocheus = \role "Mardocheus"
+Theres = \role "Theres"
+beedeCammerer = \role "beede Cammerer"
 
 tempoA-XIntro = \tempoMarkup "Larghetto"
   tempoA-XIntroB = \tempoMarkup "Vivace"
@@ -14,6 +15,7 @@ tempoA-XScenaPrima = \tempoMarkup "Recitativo"
 tempoA-XAriaPrima = \tempoMarkup "Molto andante"
 tempoA-XScenaSecunda = \tempoMarkup "Recitativo"
 tempoA-XAriaSecunda = \tempoMarkup "Vivace"
+tempoA-XScenaTertia = \tempoMarkup "Recitativo"
 
 
 % \include "notes/ob.ly"

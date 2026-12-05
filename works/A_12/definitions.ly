@@ -1,10 +1,11 @@
 \version "2.26.0"
 
-Eliphas = \markup { \override #'(box-padding . 0.5) \box "Eliphas" }
-Job = \markup { \override #'(box-padding . 0.5) \box "Job" }
-JobsFrau = \markup { \override #'(box-padding . 0.5) \box "Jobs Frau" }
-Leviathan = \markup { \override #'(box-padding . 0.5) \box "Leviathan" }
-Schöpffer = \markup { \override #'(box-padding . 0.5) \box "Schöpffer" }
+Eliphas = \role "Eliphas"
+Job = \role "Job"
+JobsFrau = \role "Jobs Frau"
+Leviathan = \role "Leviathan"
+Schöpffer = \role "Schöpffer"
+
 sempreP = \markup \remark \whiteout \pad-markup #0.5 \concat { "sempre " \bold \fontsize #2 "p" }
 markScenaSexta = {
   \once \override Score.RehearsalMark.self-alignment-X = #LEFT

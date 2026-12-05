@@ -1,11 +1,11 @@
 \version "2.26.0"
 
-Judas = \markup { \override #'(box-padding . 0.5) \box "Judas" }
-Judex = \markup { \override #'(box-padding . 0.5) \box "Judex" }
-Lucifer = \markup { \override #'(box-padding . 0.5) \box "Lucifer" }
-StMagdalena = \markup { \override #'(box-padding . 0.5) \box "St: Magdalena" }
-StMichael = \markup { \override #'(box-padding . 0.5) \box "St: Michael" }
-StPetrus = \markup { \override #'(box-padding . 0.5) \box "St: Petrus" }
+Judas = \role "Judas"
+Judex = \role "Judex"
+Lucifer = \role "Lucifer"
+StMagdalena = \role "St: Magdalena"
+StMichael = \role "St: Michael"
+StPetrus = \role "St: Petrus"
 
 markScenaQuinta = {
   \once \override Score.RehearsalMark.self-alignment-X = #LEFT

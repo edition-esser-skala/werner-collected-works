@@ -4,7 +4,7 @@
 % \articulate
 
 #(define option-movement-title-format "number-title")
-#(define option-print-all-bar-numbers #f)
+#(define option-print-all-bar-numbers #t)
 \include "ees.ly"
 
 allaOttava = \markup \remark "alla 8va"
@@ -29,6 +29,13 @@ markAriaDaCapo = {
   \once \override Score.RehearsalMark.self-alignment-X = #RIGHT
   \mark \markup \remark "Aria da capo"
 }
+
+role = #(define-scheme-function
+  (parser location name)
+  (string?)
+  (markup
+    #:override `(box-padding . 0.5)
+    #:rounded-box name))
 
 extendLV = #(define-music-function
   (parser location further)
