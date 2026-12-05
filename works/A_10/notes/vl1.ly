@@ -1,0 +1,174 @@
+\version "2.26.0"
+
+A-XIntroViolinoI = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 3/4 \tempoA-XIntro
+    r8 a''\fE a a, a4
+    r8 b' b b, b4
+    r8 c' c c, d f,
+    f( e) e4 r
+    r8 es' es16\trill d es8 es16\trill d es8 %5
+    r c' c es, es16\trill d es8
+    r d d16\trill c d8 d16\trill c d8
+    r b' b b, b16\trill a b8
+    r as' as as, as16\trill g as8
+    r as' as as, as16\trill g as8 %10
+    r as\p as16\trill g as8 as16\trill g as8
+    r g\f a b c d
+    r es es16\trill d es8 es16\trill d es8
+    r d e f g a
+    r b b16\trill a b8 b16\trill a b8 %15
+    r a a16\trill g a8 as16\trill g as8
+    r g g16\trill f g8 ges16\trill f ges8
+    r f f16\trill e f8 f16\trill e f8
+    r e f g! a! g
+    f g f8. g16 e4\trill %20
+    d8 f f8.\trill e32 d c!8 b
+    a c' c8.\trill b32 a g8 f
+    e g g16\trill f g8 as16\trill g as8
+    r g,\p g16\trill f g8 as16\trill g as8
+    r g\f a b c16\trill b c8 %25
+    r c d es f16\trill es f8
+    r f g a b16\trill a b8
+    r b,\p b16\trill a b8 b16\trill a b8
+    r a\piuP a16\trill g a8 a16\trill g a8
+    r as\pp as16\trill g as8 as16\trill g as8 \noBreak %30
+    as( g) g4 r\fermata \bar "||"
+    \time 4/4 \tempoA-XIntroB R1*4 %35
+    r8 c\fE e a fis e16 fis g8 g,
+    r g d' g e d16 e f8 f,
+    dis' cis16 dis e8 e, cis'! h16 cis d8 d,
+    h' a16 h c4. c8 b c16 d
+    g,8 c a d g,2\trill %40
+    f4 r r r8 f'
+    d g e d16 e f8 f, r d'
+    h e cis h16 cis d8 d, r h'!
+    c c, r4 r2
+    r8 f' d g e d16 e f8 f, %45
+    d' cis16 d e8 e, cis'! h16 cis d8 d,
+    d4 cis d8 f a d
+    b! g, h' e c! a, cis' f
+    d b, d' g e c, e' a
+    f g16 a b!4. a16 gis a4~ %50
+    a8 g16 fis g4. f16 e f4~
+    f8 e16 d e f g8 c, c' b16 c d8
+    g, g c16 b c8 a a, b'16 a b8
+    g g, a'16 g16 a8 fis g16 a g4~
+    g fis g r %55
+    a,8 a'4 fis8 d g4 e8
+    c f4 es16 d es8 g f es
+    d b d g e d16 e f8 f,
+    d' c16 d es8 es, cis' h?16 cis d8 d,
+    h' a16 h c8 c, a' g16 a b4~ %60
+    b8 a16 g a4 b8 d4 b8
+    g es'4 c8 a f'4 d8
+    g e c f d4 g
+    r8 c,4 a8 d4. b8
+    e4. c8 f4. d8 %65
+    b' g e f~ f e16 d e4~
+    e8 d16 c d4. cis16 h? cis4\trill
+    r8 d f b! gis fis16 gis a8 a,
+    fis' e16 fis g8 g, e' d16 e f4~
+    f8 e16 d e f g8 c, a r4 %70
+    g8 g'4 e8 c f4 d8
+    h e4 cis8 a d4 h!8
+    g c4 b16 a b8 d c b
+    a c f e16 f d8 f b a16 b
+    g8 g c b16 c a8 a d c16 d %75
+    \mvTrr b2.\fermata^\markup \remark "ferma" r4
+    \tempoA-XIntroC as\fermata r f2~
+    f8. g16 e4\trill f r\fermata \bar "|." %78 finis
+  }
+}
+
+A-XAriaPrimaViolinoI = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key f \major \time 2/4 \tempoA-XAriaPrima
+    f'16.\f c32 c8~ c16 g'32( a b a) g16
+    a16. f,32 f8\trill r16 f'32 g a b c16
+    d d8 d d d16
+    e,4 r16 e32 f g a b16
+    c c8 c c c16 %5
+    d,4 r16 d32 e f g a16
+    b b8 b b b16
+    e, f32 g a16 b c32 c, d e f16 g
+    a16.\trill g64 a b8 a g
+    f\p c a f %10
+    R2
+    r8 b\p \tuplet 3/2 8 { g'16 f e } e8
+    R2*2
+    r8 f, \tuplet 3/2 8 { d'16 c h } h8 %15
+    R2
+    r8 a \tuplet 3/2 8 { f'16 e d } d8
+    R2
+    r4 r16 g,32\f a h? c d16
+    e e8 e e e16 %20
+    f,4 r8 a
+    g \tuplet 3/2 8 { d'16 e f } e8 \tuplet 3/2 8 { a16 g f }
+    e8 \tuplet 3/2 8 { f16 e d } \appoggiatura c8 h4\trill
+    c r
+    r8 b'!\p b16\trill a b8 %25
+    r4 r8 f,
+    \tuplet 3/2 8 { d'16 c b } b8 r g
+    \tuplet 3/2 8 { e'16 d c } c8 r4
+    R2*2 %30
+    r4 r16 c,32\f d e f g16
+    a a8 a16 f d32 e f g a16
+    b b8 b16 g e32 f g a b16
+    c c8 c16 a f32 g a b c16
+    d g,32 a b c d16 e a,32 b c d e16 %35
+    f b,32 c d e f16 g c,32 d e f g16
+    a f c a f4
+    c''16\p c,8 c16 g' b,8 b16
+    a a32 a a16 a a8 r
+    a'16 a,8 a16 e' g,8 g16 %40
+    f f32 f f16 f f8 r
+    r4 r8 c'~
+    c a f d'~
+    d b g4
+    r16 b'8 b b b16 %45
+    a8 r r4
+    r16 f,32\f g a b c16 d d8 d16
+    d g,32 a b c d16 e e8 e16
+    e a,32 b c d e16 f b,32 c d e f16
+    g c,32 d e f g16 a a8 a16 %50
+    a a8 b16 \appoggiatura a8 g8.\trill f16
+    f4\fermataFine r
+    r16 e8\p e e e16
+    f,8 d r a'
+    b a16 b c8 b %55
+    b\trill a r4
+    R2
+    r32 b'\f f d b d b f d8 b
+    r16 c'8\p c c c16
+    r b8 b b b16 %60
+    r h8 h h h16
+    r c8 c c c16
+    r b!8 b b b16
+    a4 r
+    r16 d8 d d d16 %65
+    r d8 d d d16
+    r f8 f f f16
+    es8 es, r4
+    R2
+    r4 r16 d32\f e fis g a16 %70
+    b b8 b16 b es,32 f g a b16
+    c c8 c16 c f,32 g a b c16
+    d d8 d16 d8 r
+    R2
+    r4 r8 a\p %75
+    b a16 b c8 b
+    b a r4
+    R2
+    r32 c'\f g es c es c g es8 c
+    r g'\p g'32(\trill fis) g16 r8 %80
+    r a, a'32(\trill g) a16 r8
+    R2*2
+    r8 d, b'32( a) b16 r8
+    r g, e'!32( d) e16 r8 %85
+    R2*2
+    R2\fermata \markDaCapo \bar "||" %88 finis
+  }
+}

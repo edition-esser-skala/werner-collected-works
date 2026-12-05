@@ -1,0 +1,180 @@
+% latexmk -cd -lualatex works/A_10/appendix.tex
+% latexmk -c -cd works/A_10/appendix.tex
+
+\documentclass{ees}
+
+\newlist{lyricslist}{description}{1}
+\setlist[lyricslist]{
+  partopsep=0pt,
+  labelindent=0em,
+  labelwidth=4.5em,
+  leftmargin=4.5em,
+  labelsep=0pt,
+  first=\ltseries,
+  font=\normalfont\itshape\ltseries,
+  style=multiline
+}
+
+\newenvironment{lyrics}[1]{%
+  \subsection{#1}\nopagebreak%
+  \begin{lyricslist}%
+  \let\voice\item%
+}{%
+  \end{lyricslist}%
+}
+
+\newcommand\voiceAssverus{\voice[Aſsverus]}
+\newcommand\voiceBigthan{\voice[Bigthan]}
+\newcommand\voiceEsther{\voice[Esther]}
+\newcommand\voiceTheres{\voice[Theres]}
+
+\begin{document}
+
+\clearscrheadfoot
+
+\chapter{Lyrics}
+
+\textit{Roles:} Bigthan (T) · Theres (T) · Aſsverus (B)
+
+\section{Actus primus}
+
+\begin{lyrics}{Scena prima}
+  \voiceAssverus
+  Gehe nur hin du ſtoltze Vasthi!\\
+  und lehrne nun mit büttren Thränen\\
+  dein Ungehorſam recht erkhennen.\\
+  Du würſt mit Königshertzen\\
+  hinführo nicht mehr ſchertzen.
+
+  \voiceBigthan
+  Freche Vermeßenheit eines Weibs!
+
+  \voiceTheres
+  Sie bochet auff die Schönheit ihres Leibs.
+
+  \voiceAssverus
+  Laß es nur drauf verharren,\\
+  ſie wird gar bald erfahren,\\
+  daß mich ihr Ungehorſam\\
+  weith mehr zum Haß gezogen,\\
+  als ſonſt ihr holdes Angeſicht\\
+  zur Liebe hat bewogen.
+
+  \voiceBigthan
+  Gar billig großer König\\
+  iſt dein gerechter Zorn;\\
+  dan wer nicht unterthänig\\
+  ſich dir erzeigen will,\\
+  der hat daß gantze Spill\\
+  zu ſambt der Gnad verlohrn.
+
+  \voiceTheres
+  Offt eine kleine Sach\\
+  zieht großes Unheyll nach.
+
+  \voiceAssverus
+  Nicht halte diß vor klein,\\
+  was König macht verachten,\\
+  dan die ſeynd insgemein\\
+  wie Götter hoch zu achten.
+
+  \voiceBigthan
+  Seht wie der König doch\\
+  vor lauter Grimm thuet ſchaumen.
+
+  \voiceAssverus
+  Verſchaffet alſo gleich,\\
+  daß ſie mein Land ſoll raumen!
+
+  \voice[beede Cammerer]
+  Wür ſtehen zu Befehl\\
+  und werden nichts verſaumen.
+
+  \voiceBigthan
+  Unglickhſeelige Vasthi!
+
+  \voiceTheres
+  Jammervolle Königin!
+
+  \voiceAssverus
+  Ungehorſame Gemahlin!
+\end{lyrics}
+
+\begin{lyrics}{Aria prima}
+  \voiceAssverus
+  Gleich wie hohe Klippen prangen,\\
+  da ſie an den Gipfel hangen\\
+  und ſich ſtürtzen in daß Thall,\\
+  wan die Erd ſich thut erſchüttern\\
+  auch die Berge macht erzittern\\
+  alſo iſt der Hochmuthsfahl.\\[1ex]
+  Jener hat den Sturtz erfahren\\
+  der vor ſo vill tauſend Jahren\\
+  gleichſam wie ein Donnerknal\\
+  von den Himmel wurd verſtoßen\\
+  in den Abgrund eingeſchloßen\\
+  zu der Ewigen Höllenqual.
+\end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+% \begin{lyrics}{}
+%   \voice
+% \end{lyrics}
+
+
+\end{document}

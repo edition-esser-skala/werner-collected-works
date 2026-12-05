@@ -1,0 +1,29 @@
+title: Esther
+subtitle: Die glückh-ſeeligſt Vermählte und biß zum höchſten Gipfel der ehren erhobene durchlauchtige Braut Esther mit dem Groſſen Indianerkönig und mächtigen weld Monarchen Assuero oder Der dadurch figurweiß vorgebildte, und mit ſeiner auſerwöhlten Kirch ſich in Geiſt vermählende Liebs- und Blut-Brautigam Christus Jesus
+id: WerW A.10
+genre: oratorio
+scoring: S, A, T, 2 B (solo), S, A, T, B (coro), 2 vl, vla, bc
+ark: 68748/e1gjwa10
+license: cc-by-sa-4.0
+sources:
+  B1:
+    siglum: H-Bn
+    shelfmark: Ms.mus III.5
+    date: 1748-05-14
+    rism: 530001915
+    url: https://copia.oszk.hu/kotta/esther/
+    license: public domain
+    principal: true
+tocstyle: default
+toe: |
+  –  & –  & vla  & In \B1, a staff for vla only appears
+                   in movements~1, .
+                   Here, a vla part has been added by the editor
+                   also to the remaining arias (no.~3),
+                   where it plays unison with bc whenever the voice pauses
+                   during the first section.
+                   Moreover, a vla part has been added to the chorus (no. ),
+                   where it plays unison with T. \\
+parts:
+commentary: |
+  \includepdf[pages=-,link=false,pagecommand={}]{../works/A_10/appendix.pdf}
