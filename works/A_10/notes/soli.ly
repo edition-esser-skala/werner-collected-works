@@ -219,3 +219,130 @@ A-XAriaPrimaSoliLyrics = \lyricmode {
   Höl -- len --
   qual. %88 finis
 }
+
+A-XScenaSecundaSoli = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaSecunda
+    r8^\Esther g' h c d d f e
+    c c8*1/2\( \clef "treble_8" c,\)^\Mardocheus c8 e e h d e
+    c c \clef treble r8^\Esther e' e a, g16 g b a
+    f8 f r d' c16 g g b d8 c
+    a r16 c c c f c d8. d16 d8 g, %5
+    f f f16 f a g e8 e \clef "treble_8" r^\Mardocheus g,
+    c c e c a a16 a a a h c
+    h8 h16 h h a c h g8 r16 h h h h e
+    d8 a16 h c e d a h8 h r16 e fis g
+    g8. d16 d4 \clef treble r8^\Esther h' h16 a c h %10
+    g8 g r h gis h d c
+    a a16 a ais ais cis e, fis8 fis r h
+    g g h g e e16 e e e e fis
+    gis8 h d16 d f e c8 c r16 c e c
+    a8. a16 a8 c h fis a h %15
+    g g8*1/2\( \clef "treble_8" h,\)^\Mardocheus h16 h e h c8 c r16 c e c
+    a8. a16 a8 c f d a c
+    h g^\markup \remark "ariosè" h d c4. \tuplet 3/2 8 { f16[ e d] }
+    c8.[ d16] d4\trill c r\fermata \bar "|." %19 finis
+  }
+}
+
+A-XScenaSecundaSoliLyrics = \lyricmode {
+  Ge -- treu -- er Bru -- der mei -- nes
+  Vat -- ters! Ge -- lieb -- te Toch -- ter mei -- nes
+  Bru -- ders! Wie lang wird uns noch Gott be --
+  ſchwä -- ren, daß wir in di -- ſer Hey -- den
+  Land zu uns und un -- ſer Vät -- ter Schand die %5
+  Zeit in pu -- rer Traur ver -- zeh -- ren? Halt
+  ein mit dei -- nen Kla -- gen, nicht urth -- le Got -- tes
+  Wer -- ckhe die un -- er -- forſch -- lich ſeyn. Er kan uns von den
+  Pla -- gen durch ſei -- ne All -- machts -- ſtär -- khe noch wohl ver --
+  hilff -- lich ſeyn. Dein Troſt ſambt dei -- nen %10
+  Leh -- ren halt ich in ho -- hen
+  Eh -- ren und kei -- nes -- wegs ver -- ach -- te, al --
+  lein wan ich be -- trach -- te mein Ju -- gend geth da --
+  hin in jam -- mer -- vol -- len Le -- ben, wie kan ich
+  mir wohl noch ein böß -- re Hoff -- nung %15
+  ge -- ben? Laß ab von dei -- nen Wei -- nen, die Sonn kann
+  noch zur Zeit mit größ -- rer Herr -- lich --
+  keit und hel -- lern Glantz er --
+  ſchei -- _ nen. %19 finis
+}
+
+A-XAriaSecundaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XAriaSecunda
+    R1*9 %9
+    r2 c4 d16[( e)] f8~ %10
+    f e a, d g, c c h
+    c4 r r8 d e a,
+    d g, a16([ h)] c8 c([ h)] r d
+    h c d16([ e)] f8 f([ e)] r e
+    fis g c, c c16([ h c8)] r c %15
+    h c16([ d)] e8 g, g([ fis)] r g
+    c16([ h)] c8 a' c, c([ h)] r d
+    e d16([ c)] h([ a)] g([ fis)] g([ g' fis e] d[ c)] h([ c)]
+    \tuplet 3/2 8 { h([ c d)] c([ h a)] } \appoggiatura g8 fis8.\trill g16 g4 r
+    R1*5 %25
+    e'4 d8 g c, f f e %25
+    d g, c c c([ h)] r a
+    g c d16([ e)] f8 f([ e)] r e
+    d g, c c c16([ h c8)] r c
+    h e a, d g,4 r8 h
+    c e a, d h4 r8 c %30
+    d e f f f16([ e f8)] r f
+    \tuplet 3/2 8 { e16([ f g)] f([ e d)] } \appoggiatura c8 h8. c16 c4 r
+    r2 r4\fermataFine r8 gis
+    a f' e dis e16([ dis e8)] r h
+    c d16([ e)] \tuplet 3/2 8 { f([ e d)] c([ h a)] } \appoggiatura a8 gis4 r8 gis %35
+    a16([ h)] cis([ d)] e([ f)] \tuplet 3/2 8 { g!([ f e)] } f([ e f8)] r a,
+    g16([ a)] h([ c)] d([ e)] \tuplet 3/2 8 { f([ e d)] } e([ d e8)] r g
+    fis a16([ g)] fis8 e dis fis \tuplet 3/2 8 { e16([ d c)] } h([ a)]
+    g4( fis8.)\trill e16 e4 r
+    R1*2 %41
+    r4 r8 fis g16([ a)] h([ c)] d([ e)] \tuplet 3/2 8 { f([ e d)] }
+    e4 r8 a, gis16([ a)] h([ c)] \tuplet 3/2 8 { d([ e f)] } e([ d)]
+    c4 r8 c h16([ c)] d([ e)] \tuplet 3/2 8 { f([ e d)] c([ h a)] }
+    gis8 e gis h e2~ %45
+    e~ e8.[ d32 e] f8 a,
+    gis f' \tuplet 3/2 8 { e16([ d c)] } h([ a)] a4 \appoggiatura c8 h4\trill
+    a2 r\fermata \markDaCapo \bar "||" %48 finis
+  }
+}
+
+A-XAriaSecundaSoliLyrics = \lyricmode {
+  Wer ſich in __ %10
+  Ge -- dult nit weiß -- lich ſchick -- hen
+  kan, der denkh waß
+  er waß er ver -- ſchuld und
+  ſeh den Näch -- ſten an, dan
+  auf der wei -- ten Weld iſt %15
+  nie -- mand oh -- ne Klag, wer
+  diß nit glaubt der fählt und
+  meh -- ret nur die Plag, __ und
+  meh -- ret nur die Plag.
+
+  Wer ſich in die Ge -- dult nit %25
+  weiß -- lich ſchick -- hen kan, der
+  denkh waß er ver -- ſchuld und
+  ſeh den Näch -- ſten an, __ dan
+  auf der wei -- ten Weld iſt
+  nie -- mand oh -- ne Klag, wer %30
+  diß nit glaubt der fählt und
+  meh -- ret nur die Plag.
+  Kein
+  Fürſt iſt ſo ver -- gnügt, kein
+  Kö -- nig ſo con -- tent, daß %35
+  ſich gleich al -- les füegt, daß
+  ſich gleich al -- les füegt nach
+  Wunſch wie ers er -- khennt, nach Wunſch wie
+  ers __ er -- khennt.
+
+  Ein je -- der wer er %42
+  ſey merckh di -- ſe gut -- te
+  Lehr und den -- khe auch an --
+  bey es kombt von o -- %45
+  _ ben
+  her, es kombt von o -- ben
+  her. %48 finis
+}

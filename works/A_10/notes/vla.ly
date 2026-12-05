@@ -121,3 +121,33 @@ A-XAriaPrimaViola = {
     R2\fermata \markDaCapo \bar "||" %88 finis
   }
 }
+
+A-XAriaSecundaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XAriaSecunda
+    R1*5 %5
+    g'8.\fE g16 a h c8~ c h e, a
+    d, g4 fis8 g16 g, h c d8 h
+    c g' f d' g,8. g16 f e f d
+    e d e c a8 d g, c a d~
+    d c4 h8 c4 r %10
+    R1*9 %19
+    r2 c8.\f c16 d e f8~ %20
+    f e4 fis8 g8. g16 f e f d
+    e d e c d8. d16 g,8 e' d4
+    c4. a8 h g a g
+    g c a d~ d c4 h8
+    c4 r r2 %25
+    R1*6 %31
+    r2 e4\f r8 d
+    g, a g g g4\fermataFine r
+    R1*5 %38
+    r2 r8 g'\f a fis
+    e h'4 ais8 h4. a8 %40
+    g8. fis16 e8 a16 g fis8 h4 h,8
+    h4 r r2
+    R1*5 %47
+    R1\fermata \markDaCapo \bar "||" %48 finis
+  }
+}

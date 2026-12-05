@@ -176,3 +176,58 @@ A-XAriaPrimaViolinoII = {
     R\fermata \markDaCapo \bar "||" %88 finis
   }
 }
+
+A-XAriaSecundaViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XAriaSecunda
+    c'8.\f c16 d e f8~ f e a, d
+    g, c4 h8 c g'4 fis8
+    g g, c16 h c a h a h g a8 d
+    h16 a h g a8 h c e f, d'
+    g, e'4 d c8 f16 e d8 %5
+    c d c a d,4 r8 e16 fis
+    g8. a32 h c16 h c a h8 g16 a h c d8
+    g, c4 h8 c4 r
+    r8 e, f16 e f d g8 e'~ e16 d f8
+    h,16 g c f, e8 d c4 r %10
+    r2 c'8.\p c16 d e f8~
+    f e16 d c8 a' d,4 r
+    r8 h' e, a d, g, a d,
+    g c,4 h8 c c'16 d e fis g8
+    d g, r4 r fis'16 e fis8 %15
+    r2 r8 d,16 e fis8 g
+    a16 g a8 r4 r8 d g16 fis g8
+    R1
+    r2 g,8.\f g16 a h c8~
+    c h a d g, c4 h8 %20
+    c e16 d c8 a' d,4 r8 h
+    c8. d32 e f16 e f d e8 e, f d'
+    g, e'4 d c8 f16 e d8~
+    d c4 a8 h16 g c f, e8 d
+    c4 r r r8 e\p %25
+    fis g4 fis8 g4 r8 a
+    h c4 h8 c g g16 fis g8
+    r2 r4 a'16 g a8
+    r2 r8 g, a h
+    c c, r a' d h, r4 %30
+    r2 r4 h''16 a h8
+    r2 c,16\f e d c h a g f
+    \sbOn \tuplet 3/2 8 { e16 f g f e d } \sbOff \appoggiatura c8 h4\trill c\fermataFine r
+    r2 r4 h''16(\pE a) h8
+    r2 r4 gis16( fis?) gis8 %35
+    r2 r4 f16( e) f8
+    r2 r4 e16( d) e8
+    R1
+    r2 e,8.\f e16 fis g a8~
+    a g4 fis16 e fis8. g32 a h16 cis dis8 %40
+    e16 fis g4 fis16 e dis8 e4 dis8
+    e4 r r r8 g,\p
+    e g c,4 r8 h' gis h
+    e,4 r r2
+    r r8 a a16( gis) a8 %45
+    r h h16( a) h8 r2
+    R1
+    R\fermata \markDaCapo \bar "||" %48 finis
+  }
+}

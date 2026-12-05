@@ -1,17 +1,19 @@
 \version "2.26.0"
 
-Assverus = \markup { \override #'(box-padding . 0.5) \box "Aſsverus" }
-Bigthan = \markup { \override #'(box-padding . 0.5) \box "Bigthan" }
-Theres = \markup { \override #'(box-padding . 0.5) \box "Theres" }
-beedeCammerer = \markup { \override #'(box-padding . 0.5) \box "beede Cammerer" }
-% Sohn = \markup { \override #'(box-padding . 0.5) \box "Der verlohrene Sohn" }
-% Vater = \markup { \override #'(box-padding . 0.5) \box "Der mitleidige Vatter" }
+Assverus = \markup { \override #'(box-padding . 0.5) \rounded-box "Aſsverus" }
+Bigthan = \markup { \override #'(box-padding . 0.5) \rounded-box "Bigthan" }
+Esther = \markup { \override #'(box-padding . 0.5) \rounded-box "Esther" }
+Mardocheus = \markup { \override #'(box-padding . 0.5) \rounded-box "Mardocheus" }
+Theres = \markup { \override #'(box-padding . 0.5) \rounded-box "Theres" }
+beedeCammerer = \markup { \override #'(box-padding . 0.5) \rounded-box "beede Cammerer" }
 
 tempoA-XIntro = \tempoMarkup "Larghetto"
   tempoA-XIntroB = \tempoMarkup "Vivace"
   tempoA-XIntroC = \tempoMarkup "Adagio"
 tempoA-XScenaPrima = \tempoMarkup "Recitativo"
 tempoA-XAriaPrima = \tempoMarkup "Molto andante"
+tempoA-XScenaSecunda = \tempoMarkup "Recitativo"
+tempoA-XAriaSecunda = \tempoMarkup "Vivace"
 
 
 % \include "notes/ob.ly"

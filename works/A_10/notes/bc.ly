@@ -399,3 +399,157 @@ A-XAriaPrimaBassFigures = \figuremode {
   <4> <_+>
   r2 %88 finis
 }
+
+A-XScenaSecundaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XScenaSecunda
+    h!2~ h
+    e gis
+    a cis,
+    d e
+    f h,!~ %5
+    h c
+    e fis
+    dis e
+    fis g4 c,
+    d d, dis'2 %10
+    e d
+    c4 cis h2
+    h c
+    h a
+    f' dis %15
+    e e
+    f d
+    g4 f e8 c' a f
+    g4 g, c2\fermata \bar "|." %19 finis
+  }
+}
+
+A-XScenaSecundaBassFigures = \figuremode {
+  <6>2 <5>
+  <6> q
+  r q
+  r <6[!]>
+  r <6> %5
+  <5>1
+  <6>2 q
+  <6 [_+]>1
+  <[6!]>
+  <4>4 <_+> <6 [_+]>2 %10
+  r <4\+ 2>
+  <6>4 <6\\> <[5\+] _+>2
+  <6 _!>1
+  <6\\>
+  r2 <6 [_+]> %15
+  r <6>
+  r1
+  r2 <[6]>
+  <4>4 <3>2. %19 finis
+}
+
+A-XAriaSecundaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XAriaSecunda
+    c8\fE c'4 h8 c4 f,~
+    f8 e d4 c16 d c h a4
+    g r r2
+    r c8. c16 d e f8~
+    f e a, d g, c4 h8 %5
+    c h a4 g8 g' c16 h c a
+    h a h g a4 g4. f8
+    e4 d c d8 h
+    c4 d e f~
+    f8 e16 f g8 g, c c'4\pE h8 %10
+    c4 f,4. e8 d4
+    c8 c'16 h a4 g c,8 c'~
+    c h a4 g4. f8~
+    f e d4 c c'~
+    c8 h a e fis4 d %15
+    g8 g, c e d d' c h
+    a g fis4 g8 g,16 a h8 g
+    c4 d h fis'8 d
+    g c, d d, g\fE g'4 fis8
+    g4. f8 e a d,4 %20
+    c8 c'16 h a4 g r
+    r2 c,8. c16 d e f8~
+    f e a, d g, c4 h8
+    c e f4. e16 f g8 g,
+    c c'4\pE h8 a4 h8 c~ %25
+    c h a4 g4. f8~
+    f e d4 c c'~
+    c8 h a g fis4 d
+    g4. f4 e8 d4
+    c f4. e16 d e4 %30
+    d8 c h a g4 g'
+    c,8 f g g, c4\fE r8 h
+    c f g g, c\fermataFine e16\pE d c8 h
+    a4 a' gis e
+    a d, e8 h' e d %35
+    cis4 a d4. c8
+    h4 g c4. h8
+    a4 r8 c h a g a
+    h a h h, e\fE e'4 dis8
+    e8. d16 cis4 h8. a16 g8 fis %40
+    e4 a h8 e, h4
+    e8 e'\pE d! c h4 g
+    c, a' gis e
+    a, a' d,2
+    e4. d8 c4 r %45
+    gis r a8 a' d, f
+    e d c d e4 e,
+    a2 r\fermata \markDaCapo \bar "||" %48 finis
+  }
+}
+
+A-XAriaSecundaBassFigures = \figuremode {
+  r8 <3> <4 2> <5> <4> <3> <5> <6>
+  <4 2> <6> <7> <6>4. <7>8 <6\\>
+  <4> <3>2..
+  r <6>8
+  <5 2>4 <6 5>q <4 2>8 <6> %5
+  r <[6]> <7> <6\\> <4> <3> <5> <6>
+  q4 <7>8 <6\\>2 <\t>8
+  <6>4 <7>8 <6> <4> <3>4.
+  r4 <7>8 <6> q4 <7>8 <6>
+  <4 2> <[6]> <6 4> <5 3>4 <3>8 <4 2> <5> %10
+  <4> <3> <5> <6> <5 2> <6> <7> <6>
+  <4> <3> <7> <6> <4> <3> <5> <6>
+  <4\+ 2> <6> <7> <6\\><4> <3> <4 2> <6>
+  <4 2> <6> <7> <6> <4> <3>4.
+  <4\+ 2>8 <6>4 q8 <5>4 <7 [_+]> %15
+  r2 <4>8 <_+> <\t> <6>
+  r4 <6>8 <5> <4> <3>4.
+  r4 <6 4>8 <5 _+> \bo <[6]>4 \bc q
+  r8 <6> <4> <_+>4 <3>8 <4 2> <5>
+  <4> <3> <4 2> <6> q4 <7>8 <6> %20
+  <4> <3> <7> <6\\> <4> <3>4.
+  r1
+  <5 2>4 <6 5> q <2>8 <6>
+  <9> <6> <5> <6> <4 2> <[6]> <6 4> <5 3>
+  r <3> <2> <6> <7> <6> <5>4 %25
+  <4\+ 2>8 <6> <7> <6\\> <4> <3> <4 2> <6>
+  <4 2> <6> <7> <6> r2
+  <4\+ 2>8 <6>4. <5>4 <7 [_+]>
+  <5>8 <6> <4 2> <6> <4 2> <6> <7> <6>
+  r4 <5>8 <6> <4 2>4 <6> %30
+  r <5> <7>2
+  r8 <6> <4> <3>2 <[6]>8
+  r4 <4>8 <3>4. <6>8 <6\\>
+  <5> <6> <5>4 <6>2
+  r <_+> %35
+  \bo <[6]>2.. <6>8
+  \bc <[6]>2.. <6>8
+  <6\\>4. <6>8 <[5\+] _+> <6\\> <6>4
+  <6 4> <5[+] _+>4. <3>8 <4 2[+]> <5 [_+]>
+  <4> <3> <7> <6\\> \bo <[5\+] 4> \bc <[\t] _+> <6> <[6\\]> %40
+  r4 <9 7>8 <8 6>16 <[7] 5> <7 _+>4 \bo <[5\+] 4>8 \bc <[\t] _+>
+  r4. <4\+>8 <6>2
+  r <[6]>
+  r <6>4 <5>
+  <_+>2 <6> %45
+  q1
+  <_+>4 <6>8 q <4>4 <_+>
+  r1 %48 finis
+}
