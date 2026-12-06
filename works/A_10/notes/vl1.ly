@@ -318,3 +318,31 @@ A-XAriaTertiaViolinoI = {
     R2\fermata \markAriaDaCapo \bar "||" %96 finis
   }
 }
+
+A-XScenaQuartaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XScenaQuarta
+    R1*27 %27
+    r2 \mvTr d'\p-\markup \remark "stendato"
+    c b4. c8
+    a2 d %30
+    c1
+    f
+    es2 d8. es16 c4\trill
+    b8 r r4 r2
+    r d %35
+    f b,
+    d g,
+    b c
+    g' f
+    es f %40
+    g es
+    R1*3
+    d2 c %45
+    b c
+    e!1
+    d2 b
+    a a4 r \bar "|" %49 finis
+  }
+}

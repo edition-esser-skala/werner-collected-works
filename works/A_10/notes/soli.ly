@@ -568,3 +568,168 @@ A-XAriaTertiaSoliLyrics = \lyricmode {
   noh -- %95
   men. %96 finis
 }
+
+A-XScenaQuintaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaQuinta
+    r8^\Haman c c16 c a c g8 c e16 e d c
+    f8 f, r16 f a b c8. c16 c8 d
+    es es es d b b r g
+    b b d b g g16 g g g b! a
+    f8 f r16 a a d c8. g16 g8 a %5
+    b b d c a a r a
+    d8. d16 d a a b c8 c a16 c es d
+    b8 b r16 b b d f8 b, d as
+    g r16 g g b a b b8 f r4
+    r8 h d16 d f es c8 g g16 g a b %10
+    a8 a r16 a g a f8. f16 f8 a
+    d d f d cis cis r16 a a b
+    c8. c16 c8 e g c, e b
+    a a r16 a a c h8. h16 h8 c
+    d d f e c c8*1/2\( \fC c\)^\Theres c16 c c e %15
+    h8 h8*1/2\( \fC h\)^\Bigthan h16 d c h c8 c \fC r^\Theres c
+    h h fis g a a a16 a g fis!
+    g4 r16 g g h d8 h g f
+    e c' a16 a h c c8 g r4
+    \fC r8^\Bigthan cis cis16 cis d e d8 a c16 c e d %20
+    h8 h h16 h g h h8. fis16 fis8 g
+    a a h fis g g8*1/2\( \fC h\)^\Theres h16 h h e
+    d8 a a16 h c h h8 \fC d^\Bigthan d16 d h d
+    e8 c a g g8. d16 d4
+    R1\fermata \bar "|." %25 finis
+  }
+}
+
+A-XScenaQuintaSoliLyrics = \lyricmode {
+  Die Klueg -- heit iſt der Weg zu ho -- hen Eh -- ren --
+  po -- ſten, wer di -- ſe ſu -- chen will mus
+  bütt -- re Pil -- len ko -- ſten, Er
+  muß in al -- len Din -- gen ſich ſtel -- len und ver --
+  ſtel -- len und gar ein bſon -- dre Arth zu %5
+  le -- ben ſich er -- weh -- len, er
+  trau -- e ja nur nicht zu ſehr dem mün -- dern wie dem
+  höch -- ſten, dan wo die mei -- ſte Gunſt und
+  Ehr, da iſt der Neyd am näg -- ſten.
+  Er muß groß -- mü -- thig ſeyn, offt durch die Fin -- ger %10
+  ſe -- hen, wan es nicht al -- ler -- dings nach
+  ſei -- nen Kopff will ge -- hen, in di -- ſer
+  Schull war ich von Ju -- gend an be --
+  weh -- ret, da -- rum der Kö -- nig mich vor
+  al -- len an -- dren eh -- ret. Was un -- ge -- reimb -- %15
+  tes Pral -- len! Er thut ſich ſelbſt ge -- fal -- len. Die
+  Ehr iſt wie ein Glaß ſo in der Men -- ſchen --
+  hand und kan ſich nie -- mahl vor den
+  Fahl recht ſi -- cher gnug er -- re -- then.
+  Zer -- bri -- chet end -- lich daß, ſo iſt ihr End zur %20
+  Schand, man pflegt ſo -- gar die Scher -- ben all mit
+  Füeſ -- ſen zu zer -- tret -- ten. Wir ha -- ben uns ja
+  auch bei Hoff ver -- dient ge -- macht. Eß iſt des Gli -- ckhes
+  Schuld, daß wir ſo ſchned ge -- acht. %24 finis
+}
+
+A-XAriaQuartaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key g \major \time 3/4 \autoBeamOff \tempoA-XAriaQuarta
+      \once \override Staff.TimeSignature.style = #'single-number
+    R2.*6 %6
+    r4 h4. \tuplet 3/2 8 { h16([ a g)] }
+    d'4 r8 d16([ e)] fis8 \tuplet 3/2 8 { fis16([ e d)] }
+    g4 h,4. \tuplet 3/2 8 { h16([ c d)] }
+    c4 r8 e c a %10
+    \appoggiatura g fis4 d'4. \tuplet 3/2 8 { c16([ h a)] }
+    h4 d fis,
+    g h4. \tuplet 3/2 8 { h16([ c d)] }
+    c4. e8 c a
+    fis4 d' h %15
+    g16([ fis)] g8 e'4 r8 g,
+    \tuplet 3/2 8 { fis16([ g a)] h([ a g)] } fis4( e8.)\trill d16
+    d4 r r
+    R2.*3 %21
+    r4 a'4. \tuplet 3/2 8 { h16([ c! d)] }
+    c8 e \appoggiatura e d4. c8
+    h4 d4. \tuplet 3/2 8 { d16([ e f)] }
+    e4 r8 e c a %25
+    fis!4 g h
+    d fis,4. fis8
+    g4 h4. \tuplet 3/2 8 { h16([ c d)] }
+    c4. e8 c a
+    fis4 d'~ d16[ e] \tuplet 3/2 8 { fis([ e d)] } %30
+    g([ d)] e([ c)] h4( a8.)\trill g16
+    g4 r r
+    R2.*3 %35
+    r4\fermataFine h4. c8
+    c([ h)] r fis'16([ e)] dis([ cis?)] h([ a)]
+    g32([ fis) e8.] gis4. gis8
+    a f' \appoggiatura f e4. d8
+    c32([ h) a8.] d4. c8 %40
+    h32([ a) h8.] cis4 e8([ cis)]
+    \appoggiatura h ais4 h4. h8
+    \tuplet 3/2 8 { g'16([ fis e)] d([ cis h)] } h4( ais8.)\trill h16
+    h4 r r
+    R2.*2 %46
+    r4 dis4. dis8
+    e32([ dis) e8.] r8 h e gis,
+    a4 e'4. h8
+    c16([ d)] e8 \appoggiatura e d4. c8 %50
+    h4 c d
+    e h4. e8
+    c4 a4. a8
+    \tuplet 3/2 8 { f'16([ e d)] c([ h a)] } a4( gis8.)\trill a16
+    a4 c4. c8 %55
+    h4 dis8 cis?16([ dis)] e8([ h)]
+    c([ a)] g4( fis8.)\trill e16
+    e2 r4\fermata \markAriaDaCapo \bar "||" %58 finis
+  }
+}
+
+A-XAriaQuartaSoliLyrics = \lyricmode {
+  Wan der %7
+  Neyd daß Hert -- ze
+  quellt iſt der
+  Leib nur halb be -- %10
+  ſeelt, all ſein
+  Sinn ſteht da --
+  hin, wie er
+  ſei -- nen Feund nach --
+  ſtellt, wie er %15
+  ſei -- nen Feund, er
+  ſei -- nen Feund nach --
+  ſtellt.
+
+  Wan der %22
+  Neyd daß Hert -- ze
+  quellt iſt der
+  Leib nur halb be -- %25
+  ſeelt, all ſein
+  Sinn ſteht da --
+  hin, wie er
+  ſei -- nen Feund nach --
+  ſtellt, wie __ er %30
+  ſei -- nen Feund nach --
+  ſtellt.
+
+  Hat der %36
+  Zohrn die Rach er --
+  füllt, iſt der
+  Eu -- fer zwahr ge --
+  ſtillt, doch die %40
+  Sünd hofft ge --
+  ſchwind nach dem
+  Todt der See -- len
+  zihlt.
+
+  Hat der %47
+  Zohrn die Rach er --
+  füllt, iſt der
+  Eu -- fer zwahr ge -- %50
+  ſtillt, doch die
+  Sünd hofft ge --
+  ſchwind nach dem
+  Todt der See -- len
+  zihlt, nach dem %55
+  Todt, nach dem Todt
+  der See -- len
+  zihlt. %58 finis
+}
