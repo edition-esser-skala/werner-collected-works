@@ -224,3 +224,31 @@ A-XScenaQuartaViola = {
     f e\trill d r \bar "|" %49 finis
   }
 }
+
+A-XAriaQuintaViola = {
+  \relative c' {
+    \clef alto
+    \onehalftime \key d \major \time 1/2 \tempoA-XAriaQuinta
+    R2*24 %24
+    a8\fE a' cis a %25
+    gis fis gis e
+    a h cis d
+    e d e e,
+    a,4 r
+    R2*15 %44
+    d8\fE d d e %45
+    fis fis fis fis
+    g g g g
+    a a a a
+    h h h h
+    cis cis cis cis %50
+    d d, e e
+    fis fis g g
+    a g fis g
+    a a a, a
+    d4\fermataFine r %55
+    \key d \dorian
+    R2*43 %98
+    R2\fermata \markAriaDaCapo \bar "||" %99 finis
+  }
+}

@@ -353,3 +353,107 @@ A-XScenaQuartaViolinoII = {
     d4 cis\trill d r \bar "|" %49 finis
   }
 }
+
+A-XAriaQuintaViolinoII = {
+  \relative c' {
+    \clef treble
+    \onehalftime \key d \major \time 1/2 \tempoA-XAriaQuinta
+    fis8\pE^\conSord d16 e fis8 g~
+    g fis~ fis d'
+    cis16 h a4 g8~
+    g fis16 e fis8 \tuplet 3/2 8 { e16 d cis }
+    d4 r %5
+    d'8 d,16( cis) d( cis) d8
+    e4 r
+    e'8 cis,16 h cis8 d
+    e cis a g'
+    g4\trill fis16( e) fis( d) %10
+    e8 cis a g'
+    g4\trill fis16( e) fis( d)
+    d8 fis4 fis8
+    r h4 h8
+    r16 h' a h gis a fis gis %15
+    e a, a a a8.\trill e'16
+    fis h, h h h8.\trill fis'16
+    gis cis, cis cis cis8.\trill gis'16
+    a d, d d d8.\trill a'16
+    h8. \tuplet 3/2 8 { a32 gis fis } e8 d %20
+    cis8.\trill h32 a gis8 fis
+    e'8.\trill d32 cis h8 a
+    gis e r4
+    R2
+    r16 e'\f e e e e e e %25
+    h' e, e e e e e e
+    cis a e cis a8 fis'
+    cis32( h) a8. h4\trill
+    a r
+    fis'8\p d16 e fis8 g~ %30
+    g \once \tieDashed fis~ fis d'
+    cis16 h a4 g8~
+    g fis16 e fis8 e
+    d4 r8 d16( g)
+    e( d) e8 r d16( fis) %35
+    e8 a16 h cis d e8
+    a,16( g) a( g) fis8 g
+    a d, r c'
+    c4\trill h16( a) h( a)
+    h8 e, r d' %40
+    d4\trill cis!16( h) cis( h)
+    a8 a, r4
+    R2*2
+    r16 a''\f g a fis g e fis %45
+    d d, d d d8.\trill a'16
+    h e, e e e8.\trill h'16
+    cis fis, fis fis fis8.\trill cis'16
+    d g, g g g8.\trill d'16
+    e8.\trill \tuplet 3/2 8 { d32 cis h } a8 g %50
+    fis'8.\trill e32 d cis8 h
+    a'8.\trill g32 fis e8 d
+    cis16 a e' cis a'8 h
+    fis8.\trill e32 d e4\trill
+    d\fermataFine r %55
+    \key d \dorian f,8\p d16 e f e f d
+    e8 cis16 d e d e cis
+    d e fis g a8 fis
+    g d' d,16 c d8
+    r h'! gis16 a h gis %60
+    e8 c'4 a8
+    r gis16 a h c d h
+    c8 a16 h c d e8
+    d a4 fis8
+    d b' g d %65
+    r e16 f g a b8
+    a f c a
+    r4 r8 c
+    d16( c) d( c) b8 d
+    e16( d) e( d) c8 e %70
+    f16( e) f( e) d8 f
+    g16( f) g( f) e8 g
+    a f r4
+    R2
+    r16 c'\f c c c c c c %75
+    g' c, c c c c c c
+    a' f c a f8 d'
+    a32( g) f8. g4\trill
+    f8 a4\p f8
+    e cis16 d e f g e %80
+    fis8 d16 e fis g a8
+    g4 r
+    r8 g16 a b c d8
+    gis,4 r
+    r8 a16 h c d e8 %85
+    e, h'4 h8
+    e,4 r
+    r8 d16 e f g a8
+    b16 c d4 d8
+    f,4 r %90
+    r8 e16 fis gis a h!8
+    e,4 r
+    r8 e'16 fis gis a h8
+    c,4 r
+    r4 e,32( d) e8. %95
+    r4 h''32( a) h8.
+    R2*2
+    R2\fermata \markAriaDaCapo \bar "||" %99 finis
+  }
+}

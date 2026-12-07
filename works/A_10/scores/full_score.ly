@@ -383,36 +383,111 @@
   %     \midi { \tempo 4 = 70 }
   %   }
   % }
+  % \bookpart {
+  %   \section "10" "Aria quarta"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #21
+  %     system-system-spacing.minimum-distance = #21
+  %     systems-per-page = #5
+  %     system-count = #13
+  %     indent = 1.5\cm
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "Bigthan"
+  %           \new Voice = "Soli" { \dynamicUp \A-XAriaQuartaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli \A-XAriaQuartaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "bc"
+  %           % \transpose c c,
+  %           \A-XAriaQuartaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XAriaQuartaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 90 }
+  %   }
+  % }
+  % \bookpart {
+  %   \section "11" "Scena sexta"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #21
+  %     system-system-spacing.minimum-distance = #21
+  %     systems-per-page = #5
+  %     system-count = #14
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "soli"
+  %           \new Voice = "Soli" { \dynamicUp \A-XScenaSextaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli \A-XScenaSextaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "bc"
+  %           % \transpose c c,
+  %           \A-XScenaSextaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XScenaSextaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 70 }
+  %   }
+  % }
   \bookpart {
-    \section "10" "Aria quarta"
+    \section "12" "Aria quinta"
     \addTocEntry
     \paper {
-      system-system-spacing.basic-distance = #21
-      system-system-spacing.minimum-distance = #21
-      systems-per-page = #5
-      system-count = #13
-      indent = 1.5\cm
+      system-system-spacing.basic-distance = #22
+      system-system-spacing.minimum-distance = #22
+      systems-per-page = #3
+      page-count = #5
     }
     \score { %\articulate
       <<
+        \new StaffGroup <<
+          \new GrandStaff \with { \smallGroupDistance } <<
+            \set GrandStaff.instrumentName = "vl"
+            \new Staff {
+              \set Staff.instrumentName = "1"
+              \A-XAriaQuintaViolinoI
+            }
+            \new Staff {
+              \set Staff.instrumentName = "2"
+              \A-XAriaQuintaViolinoII
+            }
+          >>
+        >>
         \new ChoirStaff <<
           \new Staff {
-            \set Staff.instrumentName = "Bigthan"
-            \new Voice = "Soli" { \dynamicUp \A-XAriaQuartaSoli }
+            \set Staff.instrumentName = "Esther"
+            \new Voice = "Soli" { \dynamicUp \A-XAriaQuintaSoli }
           }
-          \new Lyrics \lyricsto Soli \A-XAriaQuartaSoliLyrics
+          \new Lyrics \lyricsto Soli \A-XAriaQuintaSoliLyrics
         >>
         \new StaffGroup <<
           \new Staff {
-            \set Staff.instrumentName = "bc"
+            \set Staff.instrumentName = \markup \center-column { "[vla]" "bc" }
             % \transpose c c,
-            \A-XAriaQuartaContinuo
+            \A-XAriaQuintaContinuo
           }
         >>
-        \new FiguredBass { \A-XAriaQuartaBassFigures }
+        \new FiguredBass { \A-XAriaQuintaBassFigures }
       >>
       \layout { }
-      \midi { \tempo 4 = 90 }
+      \midi { \tempo 4 = 80 }
     }
   }
 }

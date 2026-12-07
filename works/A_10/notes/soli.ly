@@ -733,3 +733,284 @@ A-XAriaQuartaSoliLyrics = \lyricmode {
   der See -- len
   zihlt. %58 finis
 }
+
+A-XScenaSextaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaSexta
+    r8^\Mardocheus c c e h8. h16 h8 c
+    d d e f e8. e16 e8 e
+    c c c h d4 \clef treble r8^\Esther h'
+    h fis a h g g g a
+    h d e h c4 r8 e %5
+    a,8. a16 a8 gis h4 r
+    \clef "treble_8" r8^\Mardocheus g, c16 c d e f8 f r d
+    h d f e e e r e
+    a,8. a16 a8 h g g r cis
+    cis8. cis16 cis8 d e e e16 e g fis %10
+    d8 d h16 h cis d d8 a r4
+    \clef treble r8^\Esther a' a16 a a h c8 a a16 a c h
+    g8 g8*1/2\( \clef "treble_8" h,\)^\Mardocheus h16 h h e d8 a a16 a a h
+    c8 \once \tieDashed c16~ c c c d a h8 h8*1/2\( \clef treble g'\)^\Esther h16 h h c
+    d8 d d16 d e f e8 h8*1/2\( \clef "treble_8" e,\)^\Mardocheus h16 h c d %15
+    c8 a f'16 d c a a8.[ h16] h4\trill
+    a r r8 g c e
+    h8. h16 h8 d f d f e
+    c c r e a,8. a16 a8 h
+    g g16 g g g h a fis8 fis r fis %20
+    ais8. ais16 ais8 h cis cis16 cis cis e d cis
+    d8 h h16 h d h g8 g r16 e' ais, h
+    h8. fis16 fis4 \clef treble r8^\Esther h' h16 fis a! h
+    g8 g r16 g h c d8 d f! e
+    c4 r8 e a, a h c %25
+    c g r4 \clef "treble_8" r8^\Mardocheus a, e'16 e e f
+    d8 d r a c c g b
+    a a r16 c b a d8 d16 d d d e f
+    f8 c r4 \clef treble r8^\Esther a' a d
+    c8. c16 c4 r8 h h16 h e h %30
+    c8 a dis e e8. h16 h4
+    \clef "treble_8" r8^\Mardocheus g, g16 g g c h8 h d16 d f e
+    c4 \clef treble r8^\Esther e' a, a a h
+    g g g16 h a e fis8 fis8*1/2\( \clef "treble_8" a,\)^\Mardocheus a16 a a h
+    cis8 cis cis16 e d cis d8 d \clef treble r8^\Esther d' %35
+    d a c d h h dis16 e fis g
+    e8 e r16 e dis e e8. h16 h4
+    \clef "treble_8" r8^\Mardocheus g, h16 c d f e8 e r e
+    e8. a,16 a8 gis h h16 h h c d e
+    c8 c r16 c e c a8. a16 a8 d %40
+    c e d a h h \clef treble r^\Esther h'
+    h fis a h g8. g16 g8 h
+    a cis e fis d d r a
+    d d fis d h h h16 h e h
+    cis8 e d a h4 g'8[ e] %45
+    d16[ e d e] \appoggiatura fis8 e4\trill d r\fermata \bar "|." %46 finis
+  }
+}
+
+A-XScenaSextaSoliLyrics = \lyricmode {
+  Ge -- lieb -- te Es -- ther mein! Nun
+  leg bey -- ſeit die Trau -- rig -- keit und
+  ſey -- e wohl ge -- tröſt. Diß
+  kan ſo leicht nit ſeyn, es wer -- de
+  dan von ih -- ren Baan gantz %5
+  Is -- ra -- el er -- löſt.
+  Hör nur was ſich be -- ge -- ben, dan
+  da der Kö -- nig e -- ben ſein
+  Vas -- thi wol -- te ſe -- hen, da
+  that ſie ſein Ge -- bott zu pu -- ren Hohn und %10
+  Spoth recht of -- fent -- lich ver -- ſchmä -- hen.
+  Und kun -- te der Mo -- narch ſo groſ -- ſe Un -- bild
+  ley -- den? Diß bil -- de dir nicht ein, ſie mu -- ſte un -- ver --
+  weilt all ſei -- ne Län -- der mey -- den. So würd er dan hin --
+  forth ſich nim -- mer -- mehr ver -- mäh -- len? Nun kom -- ſtu auf die %15
+  Worth die ich dir werd er -- zeh -- _
+  len: Man muſt in
+  gan -- tzen Reich ſich rings -- he -- rumb be --
+  ſchau -- en umb wohl -- ge -- ſtal -- te
+  Mägd -- lein und rei -- ne -- ſte Jung -- frau -- en, daß %20
+  ſich der Kö -- nig weh -- le aus di -- ſer ſchö -- nen
+  Zahl, was ihm aufs beſt ge -- fäl -- le zu ſei -- ner
+  Eh -- ge -- mahl. Diß laß ich gern ge --
+  ſche -- hen, Gott ge -- be nur, daß wir zu --
+  ſamm die Frey -- heit mö -- gen %25
+  ſe -- hen. Wan a -- ber Got -- tes
+  Wil -- len vil -- leicht auff dich möcht
+  zih -- len, daß du vor al -- len dem Kö -- nig thätſt ge --
+  fal -- len. Diß wä -- re
+  wun -- der -- ſamb, der Kö -- nig als ein %30
+  Heyd iſt ja den Ju -- den gram.
+  Dein Glau -- ben mus al -- lein vor ihm ver -- bor -- gen
+  ſeyn. Wie a -- ber wan ich
+  ſolt der Hey -- den Göt -- ter eh -- ren? Laß di -- ſe Forcht bey --
+  ſeit, Gott wirds ſchon weiß -- lich khe -- ren. Wol -- %35
+  lan ich fol -- ge dir, der höch -- ſte geb den
+  See -- gen, und ſey -- e ſtäts bey mir!
+  So wird es auch ge -- ſche -- hen; ſo
+  laſ -- ſe uns dan ge -- hen zur Woh -- nung der Jung --
+  frau -- en, wo -- rinn der Kö -- nig pflegt die %40
+  ſchön -- ſte auß -- zu -- ſchau -- en. Ich
+  will es zwahr mit größ -- ter Gfahr nach
+  dein Gut -- ach -- ten wa -- gen, obs
+  a -- ber mir zur Schmach, der Ju -- den -- ſchafft zur
+  Rach nicht möcht auß -- ſchla -- _ %45
+  _ _ gen. %46 finis
+}
+
+A-XAriaQuintaSoli = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 1/2 \autoBeamOff \tempoA-XAriaQuinta
+    a'4. \tuplet 3/2 8 { g16([ a h)] }
+    h8([ a)] r d
+    cis16([ h] a4) g8
+    g([ fis)] r4
+    a4. d8 %5
+    h32([ a g8.)] g32([ fis e8.)]
+    e'4 d32([ cis h8.)]
+    cis4 r
+    e4. g,8
+    g4\trill fis %10
+    cis'16([ d e d] e8) g,
+    g4\trill fis
+    d'4. d8
+    d h16([ cis)] d8 d
+    d4 r %15
+    e cis32([ h a8.)]
+    fis'4 d32([ cis h8.)]
+    gis4.\trill gis8
+    a4 r
+    e'4. d8 %20
+    cis16([ h cis8)] d16([ cis d8)]
+    e8.([ d32 cis] h8) a
+    gis h a \appoggiatura { h16[ cis] } d8
+    cis32([ h a8.)] h4\trill
+    a r %25
+    R2*4
+    a4. \tuplet 3/2 8 { g!16([ a h)] } %30
+    h8([ a)] r d
+    cis16([ h] a4) g8
+    g([ fis)] r4
+    a4. \tuplet 3/2 8 { h16([ cis d)] }
+    cis4. \tuplet 3/2 8 { d16([ e fis)] } %35
+    e([ d cis h] a8) g
+    g([ fis)] r4
+    a4. c8
+    c4\trill h
+    e,4. d'8 %40
+    d4\trill cis!
+    e e32([ fis g8.)]
+    fis32([ e d8.)] h8([ e)]
+    d4 \appoggiatura d8 e4\trill
+    d r %45
+    R2*9 %54
+    R2\fermataFine %55
+    \key d \dorian a4. b8
+    b([ a)] a([ g)]
+    fis4. fis8
+    g16([ fis g8)] r4
+    h!4. \tuplet 3/2 8 { h16([ c d)] } %60
+    c32([ h a8.)] a8([ f')]
+    f4( e8) d
+    c32([ h a8.)] r4
+    d4. d,8
+    b'16([ a b a)] g4 %65
+    c4. c,8
+    a'16([ g a g)] f4
+    c'16([ b] c4) \tuplet 3/2 8 { c16([ d es)] }
+    d([ c] d4) \tuplet 3/2 8 { d16([ e f)] }
+    e([ d] e4) \tuplet 3/2 8 { e16([ f g)] } %70
+    f([ e f8)] r4
+    g,16([ f] g4) \tuplet 3/2 8 { g16([ a b)] }
+    a8.([ b32 c] d8) c16([ b)]
+    a8([ c)] b32([ a g8.)]
+    f4 r %75
+    R2*4
+    a4. g8 %80
+    fis4. \tuplet 3/2 8 { c'16([ d es)] }
+    \appoggiatura es8 d4. c8
+    b16([ a g8)] r4
+    gis4. \tuplet 3/2 8 { gis16([ a h)] }
+    a4. c8 %85
+    h16([ c] d4) c16([ h)]
+    c4 r
+    f4. d8
+    b4 b
+    b16([ c] d4) a8 %90
+    gis4 gis
+    a16([ gis] a4) \tuplet 3/2 8 { a16([ h c)] }
+    h(_[ a] h4) \tuplet 3/2 8 { h16([ c d)] }
+    c32([ h c8.)] d32([ c d8.)]
+    e32([ d e8.)] r4 %95
+    e,4. \tuplet 3/2 8 { h'16([ c d)] }
+    c8.([ d32 e] f8) e16([ d)]
+    c4 h\trill
+    a r\fermata \markAriaDaCapo \bar "||" %99 finis
+  }
+}
+
+A-XAriaQuintaSoliLyrics = \lyricmode {
+  Zwi -- ſchen
+  Forcht und
+  Hoff -- nung
+  ſeyn
+  bringt dem %5
+  Men -- ſchen
+  ins -- ge --
+  mein
+  vil -- les
+  Pla -- gen %10
+  zum __ Ver --
+  za -- gen
+  und ver --
+  ur -- ſacht groſ -- ſe
+  Peyn, %15
+  und ver --
+  ur -- ſacht
+  groſ -- ſe
+  Peyn,
+  und ver -- %20
+  ur -- ſacht
+  groſ -- ſe
+  Peyn, ver -- ur -- ſacht
+  groſ -- ſe
+  Peyn. %25
+
+  Zwi -- ſchen %30
+  Forcht und
+  Hoff -- nung
+  ſeyn
+  bringt dem
+  Men -- ſchen %35
+  ins -- ge --
+  mein
+  vil -- les
+  Pla -- gen
+  zum Ver -- %40
+  za -- gen
+  und ver --
+  ur -- ſacht
+  groſ -- ſe
+  Peyn. %45
+
+  Jezt ver -- %56
+  hofft man
+  ei -- ne
+  Freud,
+  bald be -- %60
+  ſorgt man
+  Trau -- rig --
+  kheit,
+  ſol -- ches
+  Wan -- khen %65
+  in Ge --
+  dan -- khen
+  ma -- chet
+  ſchwä -- ren
+  Her -- zens -- %70
+  ſtreit,
+  ma -- chet
+  ſchwä -- ren
+  Her -- zens --
+  ſtreit. %75
+
+  Jezt ver -- %80
+  hofft man
+  ei -- ne
+  Freud,
+  bald be --
+  ſorgt man %85
+  Trau -- rig --
+  kheit,
+  ſol -- ches
+  Wan -- khen
+  in __ Ge -- %90
+  dan -- khen
+  ma -- chet
+  ſchwä -- ren
+  Her -- zens --
+  ſtreit, %95
+  ma -- chet
+  ſchwä -- ren
+  Her -- zens --
+  ſtreit. %99 finis
+}

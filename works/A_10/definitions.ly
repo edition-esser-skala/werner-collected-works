@@ -8,6 +8,14 @@ Mardocheus = \role "Mardocheus"
 Theres = \role "Theres"
 beedeCammerer = \role "beede Cammerer"
 
+onehalftime = {
+  \overrideTimeSignatureSettings
+    1/2
+    #1/8
+    #'(4)
+    #'((end . (((1 . 16) . (4 4)))))
+}
+
 tempoA-XIntro = \tempoMarkup "Larghetto"
   tempoA-XIntroB = \tempoMarkup "Vivace"
   tempoA-XIntroC = \tempoMarkup "Adagio"
@@ -20,6 +28,8 @@ tempoA-XAriaTertia = \tempoMarkup "Spiritoso"
 tempoA-XScenaQuarta = \tempoMarkup "Recitativo"
 tempoA-XScenaQuinta = \tempoMarkup "Recitativo"
 tempoA-XAriaQuarta = \tempoMarkup "Tempo giusto"
+tempoA-XScenaSexta = \tempoMarkup "Recitativo"
+tempoA-XAriaQuinta = \tempoMarkup "Andante assai"
 
 
 \include "notes/vl1.ly"
