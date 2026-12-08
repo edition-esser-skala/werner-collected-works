@@ -1179,3 +1179,212 @@ A-XAriaSextaSoliLyrics = \lyricmode {
   weh -- _
   _ _ len. %69 finis
 }
+
+A-XbScenaSecundaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaSecunda
+    r8^\Bigthan c c16 c f c a8 a a16 b c d
+    b8 b r d d g, h d
+    es4 r8 c as4 r16 c h! c
+    c8 g r4 \fC r8^\Theres h h16 h e h
+    c8 c c16 c e c a8 a a16 a c a %5
+    gis8 gis r h a e g a
+    f a a16 a d a b8 b16 b b g cis d
+    d8 a r4 \fC r8^\Bigthan f b16 b b d
+    fis,8 a c16 c b a b8 b8*1/2\( \fC g\)^\Theres b16 b b c
+    d8 d d16 d f es c8 c8*1/2\( \fC g\)^\Bigthan c16 c es c %10
+    a8 a a16 g b a f8 a d16 d f d
+    d8 cis r16 cis d e d8. a16 a8 c
+    b g f d f4 e\trill
+    d8 \fC a'^\Theres d16 d e f c!8 c c16 b d c
+    a8 a8*1/2\( \fC c\)^\Bigthan c16 c f c d8 d d16 d e f %15
+    f8 c r4 r2\fermata \bar "|." %16 finis
+  }
+}
+
+A-XbScenaSecundaSoliLyrics = \lyricmode {
+  Wan ich des Kö -- nigs Worth auf -- merkh -- ſam will be --
+  den -- ckhen, ſo me -- chte ſich mein
+  Seel in Leib zu Tod -- te krän -- ckhen. Es iſt mit uns ver --
+  lohrn, ſo lang der Kö -- nigs -- zohrn und Ha -- mans Geiſt re --
+  gi -- ret, dan di -- ſe rue -- hen %5
+  nicht biß ei -- ner auß uns bey -- den daß Le -- ben noch ver --
+  lieh -- ret. So muß man dan bey --
+  zeit dem Fahl ent -- ge -- gen -- ſte -- hen. Und wie kan di -- ſes
+  wohl am füeg -- lich -- ſten ge -- ſche -- hen? Bey dun -- khel dü -- ſtrer %10
+  Nacht da wir zu -- gleich die Wach nägſt an den Kö -- nig
+  hal -- ten kan man ohn al -- le Scheu ihm
+  ſei -- nen Kopf zer -- ſpal -- _
+  ten. Al -- lein wie kä -- nen wir uns auß den Han -- del
+  zie -- hen? Hier iſt kein böß -- rer Rath als auß den Land ent -- %15
+  flie -- hen. %16 finis
+}
+
+A-XbAriaPrimaSoliA = {
+  \relative c' {
+    \clef "treble_8"
+    \key f \major \time 4/4 \autoBeamOff \tempoA-XbAriaPrima
+    R1*7 %7
+    r2 r4 r8 a16([ b)]
+    c8 c \tuplet 3/2 8 { c16([ d e)] e([ d c)] } f8 f, r c'
+    \tuplet 3/2 8 { d16([ e f)] } c8 \appoggiatura c b8.\trill a16 a4 r %10
+    R1
+    r2 r4 r8 g
+    \tuplet 3/2 8 { a16([ b c)] } c8 c b16([ a)] a([\trill g)] g8 r a
+    \tuplet 3/2 8 { b16([ c d)] } d8 d c16([ b)] b([\trill a)] a8 r b
+    c c b16([ c)] a8 b d c b %15
+    a16([ g)] a([ b)] \appoggiatura a8 g8.\trill f16 f4 r
+    R1*2
+    r2 r4 r8 g
+    a c f16([ c)] b([ a)] a([ g)] g8 r a %20
+    f d'16([ c)] h([ a)] g([ f)] \appoggiatura f8 e4 r
+    R1
+    r2 r4 r8 c'
+    \tuplet 3/2 8 { d16([ es! f)] } f8 f es16([ d)] d([\trill c)] c8 r d
+    b16([ c)] d8 d c16([ b)] b([ a]) a8 r b %25
+    c c b16([ c)] a8 b d c b
+    a16([ g)] a([ b)] \appoggiatura a8 g8.\trill f16 f4 r
+    R1*7 %34
+    r4\fermataFine r8 gis a c h16([ f')] e([ d)] %35
+    c([ h)] a8 r4 r2
+    r4 r8 a b16([ a)] b8 c b
+    b\trill a r b c32([ d16.)] d32([ es16.)] es8 d16([ c)]
+    b[ b c d] es4~ es16[ es d cis] d4~
+    d8[ es16 d] c8[ b]~ b a r c %40
+    d \tuplet 3/2 8 { d16([ es f)] } es8 d d\trill c r d
+    es \tuplet 3/2 8 { es16([ f g)] } f8. es16 d4 r8 f
+    c d16([ es)] \appoggiatura d8 c8.\trill b16 b4 r
+    R1*2 %45
+    r2 r4 r8 a
+    a16([ h)] cis([ d)] \tuplet 3/2 8 { e([ d cis!)] b([ a g)] } f8 d r4
+    r2 r4 r8 g
+    a \tuplet 3/2 8 { a16([ b c)] } c([ b)] b([ a)] a8\trill g r a
+    d4. d8 c d16([ e)] f4~ %50
+    f8[ e16 d] e4. d16[ cis] d4~
+    d8 cis r4 r8 e,16([ fis)] g8 a
+    b16([ c)] d([ c)] b8a  gis4 a8([ h)]
+    \tempoA-XbAriaPrimaB a4( gis8.)\trill a16 a4 r\fermata \markAriaDaCapo \bar "||" %54 finis
+  }
+}
+
+A-XbAriaPrimaSoliALyrics = \lyricmode {
+  Wan %8
+  Gnad und Huld ver -- ſcher -- zet, ſtelt
+  ſich Ver -- zweif -- lung dar. %10
+
+  Biß %12
+  daß die Rach er -- fül -- let, der
+  bütt -- re Wuth ge -- ſtil -- let, dan
+  iſt der Eu -- fer gar, dan iſt, dan %15
+  iſt der Eu -- fer gar.
+
+  Wan %19
+  Gnad und Huld ver -- ſcher -- zet, ſtelt %20
+  ſich Ver -- zweif -- lung dar.
+
+  Biß
+  daß die Rach er -- fül -- let, der
+  bütt -- re Wuth ge -- ſtil -- let, dan %25
+  iſt der Eu -- fer gar, dan iſt, dan
+  iſt der Eu -- fer gar.
+
+  So bleibt es dan be -- %35
+  ſchloſ -- ſen?
+  Daß wir den Kö -- nig
+  töd -- ten, uns von der Straff er --
+  ret -- _ _
+  _ ten, uns %40
+  von der Straff er -- ret -- ten, kein
+  Menſch wird uns ge -- wahr, kein
+  Menſch wird uns ge -- wahr.
+
+  So %46
+  bleibt es dan be -- ſchloſ -- ſen?
+  Daß
+  wir den Kö -- nig töd -- ten, uns
+  auß der Gfahr er -- ret -- %50
+  _ _ _
+  ten, kein Menſch wird
+  uns ge -- wahr, kein Menſch wird
+  uns __ ge -- wahr. %54 finis
+}
+
+A-XbAriaPrimaSoliB = {
+  \relative c' {
+    \clef "treble_8"
+    \key f \major \time 4/4 \autoBeamOff \tempoA-XbAriaPrima
+    R1*9 %9
+    r2 r4 r8 f, %10
+    g g g16([ a)] \tuplet 3/2 8 { h([ a g)] } c8 c, r c'
+    \tuplet 3/2 8 { a16([ h c)] } g8 \appoggiatura g f8.\trill e16 e4 r8 e
+    \tuplet 3/2 8 { f16([ g a)] } a8 a g16([ f)] f([\trill e)] e8 r f
+    \tuplet 3/2 8 { g16([ a b)] } b8 b a16([ g)] g([\trill f)] f8 r g
+    a a g16([ a)] fis8 g4 r8 g %15
+    f16([ e)] f([ g)] \appoggiatura f8 e8.\trill f16 f4 r
+    R1*4 %20
+    r2 r4 r8 g
+    a g16([ f)] c'8 b16([ a)] g8 c, r a'
+    b \tuplet 3/2 8 { b16([ c d)] } \appoggiatura d8 c8.\trill b16 a4 r8 a
+    \tuplet 3/2 8 { b16([ c d)] } d8 d c16([ b)] b([ a)] a8 r a
+    g16([ a)] b8 b a16([ g)] g([ fis)] fis8 r g %25
+    a a g16([ a)] fis8 g4 r8 g
+    f16([ e)] f([ g)] \appoggiatura f8 e8.\trill f16 f4 r
+    R1*7 %34
+    R1\fermataFine %35
+    r4 r8 cis' d8. c32([ b!)] a8 g
+    f16([ e)] d8 r fis g16([ fis)] g8 a g
+    g\trillE fis r g a32([ b16.)] b32([ c16.)] c8 b16([ a)]
+    g4~ g16[ g a b] a4~ a16[ a g fis]
+    g4~ g16[ f \once \tieDashed g8]~ g f r a %40
+    b \tuplet 3/2 8 { b16([ c d)] } c8 b b\trill a r b
+    c b c16([ a)] b([ c]) f,8 f' b,4~
+    b16[ a] b([ c)] \appoggiatura b8 a8.\trill b16 b4 r
+    R1*3 %46
+    r2 r4 r8 a
+    \tuplet 3/2 8 { b16([ a g)] } es'8 \appoggiatura es d8. c16
+    b([ a)] g8 r e
+    f \tuplet 3/2 8 { f16([ g a)] } a([ g)] g([ f)] f8\trill e r4 %50
+    r8 f b b b a16([ g)] a[ c b a]
+    g[ f g8]~ g16[ b a g] f[ e f8]~ f16[ a g f]
+    e8 f16([ g)] a8 h16([ cis)] d4. fis,8
+    g4 r r8 f' e d
+    \tempoA-XbAriaPrimaB c4( h8.)\trill a16 a4 r\fermata \markAriaDaCapo \bar "||" %54 finis
+  }
+}
+
+A-XbAriaPrimaSoliBLyrics = \lyricmode {
+  Der %10
+  Zohrn macht auch be -- her -- zet, und
+  ſcheu -- et kein Ge -- fahr. Biß
+  daß die Rach er -- fül -- let, der
+  bütt -- re Wuth ge -- ſtil -- let, dan
+  iſt der Eu -- fer gar, dan %15
+  iſt der Eu -- fer gar.
+
+  Der %21
+  Zohrn macht auch be -- her -- zet, und
+  ſcheu -- et kein Ge -- fahr. Biß
+  daß die Rach er -- fül -- let, der
+  bütt -- re Wuth ge -- ſtil -- let, dan %25
+  iſt der Eu -- fer gar, dan
+  iſt der Eu -- fer gar.
+
+  Ich bin dein Ayd -- ge -- %36
+  noſ -- ſen. Daß wir den Kö -- nig
+  töd -- ten, uns von der Straff er --
+  ret -- _
+  _ ten, uns %40
+  von der Straff er -- ret -- ten, kein
+  Menſch wird uns ge -- wahr, kein Menſch __
+  wird uns ge -- wahr.
+
+  Ich %47
+  bin dein Ayd -- ge -- noſ -- ſen. Daß
+  wir den Kö -- nig töd -- ten,
+  uns auß der Gfahr er -- ret -- %50
+  _ _
+  ten, kein Menſch wird uns ge --
+  wahr, kein Menſch wird
+  uns __ ge -- wahr. %54 finis
+}

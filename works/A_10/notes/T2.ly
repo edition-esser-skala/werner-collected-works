@@ -52,3 +52,21 @@ A-XScenaSeptimaTenoreIILyrics = \lyricmode {
   Lang le -- be un -- ſre Kö -- ni -- gin die %21
   groſ -- ſe Reichs -- mit -- herr -- ſche -- rin. %22 finis
 }
+
+A-XbScenaPrimaTenoreII = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaPrima
+    R1*11 %11
+    r8^\tutti g g16 g g a h8 h16 h d d h c
+    c8 c r e d d fis, fis
+    e e r4 r2
+    R1*24 \bar "|" %38 finis
+  }
+}
+
+A-XbScenaPrimaTenoreIILyrics = \lyricmode {
+  Lang leb der groſ -- ſe Kö -- nig mit Ha -- man ſein ge -- %12
+  lieb -- ten, wür ghor -- chen un -- ter --
+  thä -- nig. %14 finis
+}

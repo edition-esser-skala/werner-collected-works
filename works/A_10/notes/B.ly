@@ -167,3 +167,89 @@ A-XScenaSeptimaBassoLyrics = \lyricmode {
   Kö -- nig ſelbſt ſie pflegt mit Cro -- nen zu be --
   züh -- ren. %25 finis
 }
+
+A-XbScenaPrimaBasso = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaPrima
+    r8^\Assverus fis h16 h fis a gis8 e gis16 gis a h
+    a8 e16 fis g g h a fis!8 fis r d
+    a'8. a16 a8 h c c16 a fis fis a fis
+    dis8 fis a16 a a g e8 e r g
+    g8. g16 h8 g e e16 g fis cis e fis %5
+    d8 d r a' c! c c h
+    g g16 h e, g fis g g8 d r4
+    r8 e g16 g g a h8. h16 h8 d
+    f,! f a g e e r e
+    g g c c, a'8. a16 a8 f %10
+    h d c a16[ f] g8 g, r4
+    \fC r8^\tutti c c16 c c c' h8 h16 h gis gis gis a
+    a8 a r a, d d dis dis
+    e e r4 r2
+    \clef "treble_8" r8^\Haman c' f16 f f c a8 a16 b c es d a %15
+    b8 b16 b b b d b g8 g16 h d d f e
+    c8 c r g c8. c16 c8 e
+    a, a16 cis e e g f d4 r8 f
+    c8. c16 g8 a b b16 g g b a e
+    f4 r8 a c c d es %20
+    d a16 a c c b a b4 r8 d
+    f b, d b g g r16 b! a b
+    b8. f16 f4 r8 h d16 d f es
+    c8. g16 g8 a b b b a
+    f f r a d d f d %25
+    b8. b16 b4 r8 cis d16 d f d
+    d8 a r4 \tempoA-XbScenaPrimaB \fC r8^\Mardocheus a f'16 f f d
+    d8 a r a c! c es d
+    b4 r8 d d g, g fis
+    a4 r r8 f b16 b c d %30
+    es4 r8 a, c es! g f
+    d d r d d d f es
+    c4 r8 es b8. b16 b8 a
+    f f r a a a c b
+    g4 r8 b gis h d e %35
+    c c r c b b d b
+    gis gis r h a e' f d
+    c4 h\trill a r \bar "|" %38 finis
+  }
+}
+
+A-XbScenaPrimaBassoLyrics = \lyricmode {
+  Weil dan daß gan -- tze Reich durch neu -- e Liebs -- ver --
+  bünd -- nus ge -- wal -- tig un -- ter -- ſtü -- tzet, auch
+  wi -- der die Ver -- derb -- nus und auß -- ge -- ſon’ -- ne
+  Streich der Feun -- de wohl be -- ſchü -- tzet. So
+  will ſich auch ge -- büh -- ren mein al -- ler -- lieb -- ſten %5
+  Ha -- man zum höch -- ſten Eh -- ren --
+  ſtuf -- fen des Glickhs hi -- nan zu füh -- ren.
+  Eß ſey -- e dan nun je -- der -- mann gantz
+  ernſt -- lich an -- be -- foh -- len, daß
+  al -- le di -- ſen Göt -- ter -- ſohn aufs %10
+  höch -- ſte eh -- ren ſol -- len.
+  Lang leb der groſ -- ſe Kö -- nig mit Ha -- man ſein ge --
+  lieb -- ten, wür ghor -- chen un -- ter --
+  thä -- nig.
+  Groß -- mäch -- tig -- ſter Be -- ſi -- ger der menſch -- li -- chen Ge -- %15
+  mü -- ther, du biſt al -- lein vill klü -- ger als al -- le Weld -- ge --
+  bie -- ther. Kein Ju -- pi -- ter dir
+  glei -- chet in ſei -- ner ho -- hen Macht. Mi --
+  ner -- væ Weiß -- heit wei -- chet, und wird vor gring ge --
+  acht. A -- pol -- lo ſelbſt mus %20
+  ſchwei -- gen ſambt ſei -- ner Wiſ -- ſen -- ſchafft. Mars
+  kan die Waf -- fen ney -- gen vor dei -- ner
+  Si -- ges -- krafft. Deins -- glei -- chen fünd man
+  nit für -- wahr die Men -- ſchen zu re --
+  gi -- ren, da -- her ſoll dir die %25
+  Göt -- ter -- ſchaar die O -- ber -- hand ce --
+  di -- ren. Ô ſchmeich -- len -- der O --
+  ra -- tor, du ge -- heſt all -- zu
+  weith mit dei -- ner Bred -- ſam --
+  kheit! Weil dich des Kö -- nigs %30
+  Gunſt ſo mäch -- tig hat er --
+  ho -- ben, ſo pfleg -- ſtu nicht umb --
+  ſonſt ſein Qua -- li -- tæt zu
+  lo -- ben. Ô wie -- vill beſ -- ſer
+  iſt daß bütt -- re Tu -- gend -- %35
+  le -- ben, als ſich dem ſieſ -- ſen
+  Miß -- brauch deß Glick -- hes zu er --
+  ge -- _ ben. %38 finis
+}

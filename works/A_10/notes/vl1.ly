@@ -520,3 +520,83 @@ A-XAriaSextaViolinoI = {
     a r r2\fermata \bar "|." %72 finis
   }
 }
+
+A-XbScenaPrimaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaPrima
+    R1*26 %26
+    r2 \tempoA-XbScenaPrimaB \mvTr d'2~\p-\markup \remark "stendato"
+    d c
+    b4 d2 cis4
+    d f8 c d2 %30
+    c es
+    d d
+    es e
+    d fis
+    g gis %35
+    a f
+    e2. f4
+    e2 e4 r \bar "|" %38 finis
+  }
+}
+
+A-XbAriaPrimaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 4/4 \tempoA-XbAriaPrima
+    R1
+    f'8.\f\trill e32 d c8.\trill b32 a g8 c,~ c16 b' a g
+    a8 c \sbOn f4~ f16. f,32 f16.\trill e64( f) f'16. f,32 f16.\trill e64( f) \sbOff
+    e16 e' e f g8.\trill f32( g) a32( d,16.) f32( a,16.) \appoggiatura c8 h8.\trill c16
+    c4 c'8.\trill b!32 a g16( h,) c8 r4 %5
+    r g8 \tuplet 3/2 8 { a16 b c } c(\trill b) b( d) \appoggiatura d8 c8.\trill b16
+    a8 f16 g a( b) a( b) c8 b a16( g) f( e)
+    \sbThirtyOn f16.( f'32) d64( c b16.) \sbOff a8( g16.)\trill f32 f4 r
+    r2 r8 c'\p \tuplet 3/2 8 { d16 e f } f8
+    r2 r8 f,32( c'16.) c32( b16.) b32( a16.) %10
+    g c,32 c8 r4 r8 c \tuplet 3/2 8 { c'16 d e } e8
+    r2 r16 c e,32( f16.) f32( g16.) g8
+    r2 r16 c e,32( f16.) g32( a16.) a8
+    r2 r8 a a32( b16.) b32( c16.)
+    \tuplet 3/2 8 { c16 b c } a'8 r4 r2 %15
+    R1
+    c8.\f h32 a g( e16.) d32( c16.) h32( c16.) c32( d16.) d32( e16.) e32( f16.)
+    f2~ f8. g32 a g4~
+    g8 f e16( d) c( h) c8 g c,4
+    r2 r8 g''16(\p h,) c( h) c8 %20
+    r2 r16 c' e,32( f16.) f32( g16.) g8
+    r2 r16 c, e,32( f16.) f32( g16.) g8
+    r2 r16 a' a,32( b!16.) b32( c16.) c8
+    r2 r16 f c16. b32 a4
+    r2 r8 a a32( b16.) b32( c16.) %25
+    \tuplet 3/2 8 { c16 b c } a'8 r4 r2
+    R1
+    r2 f8.\trill\f e32 d c8.\trill b32 a
+    g8 c,~ c16 b' a g a8 c f4~
+    \sbThirtyOn f16. f,32 f16.\trill e64( f) f'16. f,32 f16.\trill e64( f) \sbOff e16 e' e f g8.\trill f32( g) %30
+    a( d,16.) f32( a,16.) \appoggiatura c8 h8.\trill c16 c4 c'8.\trill b32 a
+    g16( h,) c8 r4 r g8 \tuplet 3/2 8 { a16 b c }
+    b(\trill a) b d \appoggiatura d8 c8.\trill b16 a8 f16 g a( b) a( b)
+    c8 b a16( g) f( e) \sbOn f16. f'32 \tuplet 3/2 8 { d16 c b } \sbOff \appoggiatura a8 g8.\trill f16
+    f4\fermataFine r r2 %35
+    r8 cis'32(\p d16.) d32( e16.) e32( f16.) f8 d, r4
+    r16 d' d, cis d( fis) a( d) r2
+    r8 fis,32( g16.) a32( b16.) b32( c16.) c8 r r4
+    r8 b'~ b16. es,32 c8 r a'~ a16. d,32 b8
+    r2 r16 f' a,16. b32 c8 f %40
+    r2 r16 a, a32( b16.) c32( d16.) d32( es16.)
+    es16( d) es8 r4 r2
+    r b'8.\trill\f a32 g f( d16.) c32( b16.)
+    a8 f~ f16 c' b a g8 c, e!32( f16.) f32( g16.)
+    g2~ g8 e f32( g16.) g32( a16.) %45
+    a8 b a16( g) f( e) f16. c'32 a'8 r4
+    r2 r16 d,\p fis,32( g16.) g32( a16.) a8
+    r4 r8 a \sbOn b64( a g16.) b64( c d16.) \sbOff \appoggiatura d8 c8.\trill b16
+    \tuplet 3/2 8 { a16 g f } f8 r4 r8 g c4~
+    c8 b16 a b4 r r8 a' %50
+    g4 r8 e a,16( g) a8 r4
+    R1*2
+    \tempoA-XbAriaPrimaB R1\fermata \markAriaDaCapo \bar "||" %54 finis
+  }
+}

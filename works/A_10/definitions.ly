@@ -41,6 +41,12 @@ tempoA-XScenaOctava = \tempoMarkup "Recitativo"
 tempoA-XAriaSexta = \tempoMarkup "Largo"
   tempoA-XAriaSextaB = \tempoMarkup "Allegretto"
 
+tempoA-XbScenaPrima = \tempoMarkup "Recitativo"
+  tempoA-XbScenaPrimaB = \tempoMarkup "Adagio"
+tempoA-XbScenaSecunda = \tempoMarkup "Recitativo"
+tempoA-XbAriaPrima = \tempoMarkup "Andante"
+  tempoA-XbAriaPrimaB = \tempoMarkup "Adagio"
+
 
 \include "notes/vl1.ly"
 \include "notes/vl2.ly"

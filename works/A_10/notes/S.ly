@@ -52,3 +52,21 @@ A-XScenaSeptimaSopranoLyrics = \lyricmode {
   Lang le -- be un -- ſre Kö -- ni -- gin die %21
   groſ -- ſe Reichs -- mit -- herr -- ſche -- rin. %22 finis
 }
+
+A-XbScenaPrimaSoprano = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaPrima
+    R1*11 %11
+    r8^\tutti g' c16 c c e d8 d16 d d d f e
+    c8 c r c a a c a
+    a e r4 r2
+    R1*24 \bar "|" %38 finis
+  }
+}
+
+A-XbScenaPrimaSopranoLyrics = \lyricmode {
+  Lang leb der groſ -- ſe Kö -- nig mit Ha -- man ſein ge -- %12
+  lieb -- ten, wür ghor -- chen un -- ter --
+  thä -- nig. %14 finis
+}

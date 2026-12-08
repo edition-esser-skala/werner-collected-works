@@ -368,3 +368,31 @@ A-XAriaSextaViolaII = {
     R1\fermata \bar "|." %71 finis
   }
 }
+
+A-XbScenaPrimaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XbScenaPrima
+    R1*26 %26
+    r2 \tempoA-XbScenaPrimaB \mvTr f2\p-\markup \remark "stendato"
+    d es
+    d4 b2 g4
+    a b8 f' f2 %30
+    es c
+    f, d'
+    c b
+    a d~
+    d f!4 d %35
+    e2 d4 b
+    gis2 a4 d
+    c h a r \bar "|" %38 finis
+  }
+}
+
+A-XbAriaPrimaViola = {
+  \relative c' {
+    \clef alto
+    \key f \major \time 4/4 \tempoA-XbAriaPrima
+    
+  }
+}

@@ -1682,3 +1682,249 @@ A-XAriaSextaBassFigures = \figuremode {
   <[6]> <6 4>8 <5 _+> %70
   r1 %71 finis
 }
+
+A-XbScenaPrimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaPrima
+    dis2 e
+    cis d
+    fis~ fis~
+    fis e
+    h cis4 ais %5
+    h fis' dis2
+    e4 c d dis
+    e2 d
+    h c
+    e f~ %10
+    f4 e8 f g4 g,
+    c2-\tutti h
+    a d4 dis
+    e e, a a'8-\soloE c
+    f,2 fis %15
+    d h!
+    c e
+    cis f
+    e cis
+    d a' %20
+    fis g
+    d es4 e
+    f es d2
+    e cis
+    d f %25
+    g g?4 f!8 gis!
+    a4 a, \tempoA-XbScenaPrimaB d2-\markup \remark "stendato"
+    fis fis
+    g es
+    d4 d8 f! b,2 %30
+    a1
+    b2 h
+    c cis
+    d c
+    b h %35
+    a d
+    d c4 d
+    e e, a a'8 c \bar "|" %38 finis
+  }
+}
+
+A-XbScenaPrimaBassFigures = \figuremode {
+  <6 [_+]>2 <_+>
+  <6> <_+>
+  <6> <7- 5>
+  r1
+  <6>2 q4 <6 [_+]> %5
+  <[5\+]> <6> <7 5>2
+  r4 <5> <4> <6 3[+]>
+  r2 <6 _!>
+  <5>1
+  r %10
+  <4 2>4 <6> <4> <3>
+  r2 <6\\>
+  r2. <7 5 [_+]>4
+  <4> <_+>2 <6>4
+  r2 <6> %15
+  <6- _!> <6>
+  r q
+  q q
+  q <7- 5>
+  r <6 [_!]> %20
+  <6> <_->
+  <6-> <[5-]>4 <5->
+  <4-> <4 2> <6!>2
+  <6> <7- 5>
+  r <6> %25
+  <_-> <4\+>4 <6>8 <7 5>
+  <4>4 <_+>2.
+  <6>2 <7- 5>
+  <_-> <7>4 <6\\>
+  <_+> <6- _!>2. %30
+  <5->1
+  r2 <6>
+  <_-> <7- 5 [_!]>
+  r <4\+ 2>
+  <6> <6\\ 5> %35
+  r <6->
+  <[6!] 4\+ 2> <6>
+  <6 4>4 <5 _+>2 <6>4 %38 finis
+}
+
+A-XbScenaSecundaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaSecunda
+    f2-\markup \remark "staccato" fis
+    d h!
+    c f4 fis
+    g g, gis'2
+    a f %5
+    e cis
+    d g
+    a4 a, b2
+    a g
+    f'! es %10
+    cis d4 b
+    a2 fis'
+    g4 gis a a,
+    d2 e
+    f4 a b2 %15
+    c4 c, f,2\fermata \bar "|." %16 finis
+  }
+}
+
+A-XbScenaSecundaBassFigures = \figuremode {
+  r2 <6>
+  <6- [_!]> <6>
+  <_-> q4 <7- 5 [_!]>
+  <4>4 <_!> <6>2
+  r <7>4 <6\\> %5
+  <_+>2 <6>
+  r <_->
+  <4>4 <_+> <5>2
+  <6\\> <_->
+  <4!> <6> %10
+  <6 [_!]>2. <6\\>4
+  <_+>2 <6>
+  <_->4 <7[!] 5 [_!]> <6 4> <5 _+>
+  r2 <6[!]>
+  r4 <6>2. %15
+  <4>4 <3>2. %16 finis
+}
+
+A-XbAriaPrimaContinuo = {
+  \relative c {
+    \clef bass
+    \key f \major \time 4/4 \tempoA-XbAriaPrima
+    f,8\fE g a b c d e c
+    f, g a b c d e c
+    f e d c h a h g
+    c c' e, c f d g g,
+    c d e f c d e f %5
+    c d e c d d' e, c
+    f, f'16 e d8 c16 b a8 b c c,
+    d' b c c, f f'16\pE g a8 f
+    e d c b a a'16 g a8 f
+    b a g c, f a g f %10
+    e d c h a a' e c
+    f e d g, c d e c
+    f f, f' b,! c c' b a
+    g g, g' c, d d' c b
+    a a, d d, g f' e c %15
+    d b c c, f\fE g a b
+    c d e f g, g' f e
+    d c h a g' f e d
+    c a' g g, c d e c\pE
+    f f,16 g a8 b! c d e c %20
+    d f g h, c d e c
+    f d a b c d e c
+    d g e c f g a f
+    b b, b' es, f f, a fis
+    g g' g, c d d' c b %25
+    a a, d d, g f'! e c
+    d b c c, f\fE g a b
+    c d e c f, g a b
+    c d e c f e d c
+    h a h g c c' e, c %30
+    f d g g, c d e f
+    c d e f c d e c
+    d d' e, c f, f'16 e d8 c16 b
+    a8 b c c, d' b c c,
+    f\fermataFine f'\pE d e c a' gis e %35
+    a, a'16 g f8 e d f cis a
+    d e fis d g, g' fis! g
+    d d' c b a g fis d
+    g, g' c, c' f, f, b b'
+    es, es, e' c f, f'16 g a8 f %40
+    b, b' a b f, f' es d
+    c g a f b a g d'
+    es c f f, b\fE c d es!
+    f g a b c, c' b a
+    g f e! d c b a g %45
+    f d' c c, f f' e\pE d
+    cis h a cis d e fis d
+    g, g' fis d g, g' e c
+    f, f' e f c c' a f
+    b, b' d, b f f' a, f %50
+    c' c, cis' a d d' f, d
+    a' g f e d c b a
+    g b'16 a g8 f e d c d
+    \tempoA-XbAriaPrimaB e4 e, a r\fermata \markAriaDaCapo \bar "||" %54 finis
+  }
+}
+
+A-XbAriaPrimaBassFigures = \figuremode {
+  r1
+  r
+  r2 <5>
+  <9>8 <8>4. <6 5>4 <_!>
+  r1 %5
+  r4. <6>8 q4 q
+  r2 q8 q <6 4> <5 3>
+  r <6> <6 4> <5 3>r2
+  <[6]> <6>
+  r8 <[6]> <7> q r2 %10
+  \bo <[6]>4. <6> q4
+  r8 \bc <[6]> <7> <7 _!> r2
+  r4. <6>8 \bo <[6 4]> <5 3>4 \bc <[6 _]>8
+  r4. <6>8 \bo <[6 4]> <5 3>4 \bc <[6 _]>8
+  r4 <6 4>8 <5 _+>4 <6>8 q <[7]> %15
+  r <6 5> \bo <[6 4]> \bc <[5 3]> r2
+  r <_!>4 <\t>
+  r <5> <7 _!> \bo <[6 _]>8 \bc <[6 _!]>
+  r <6> <6 4> <5 _!> r2
+  r2 r8 \bo <[6!]> \bc <[6]> <6> %20
+  r4 <_!>2.
+  r4 <6> r4. q8
+  <6>4 \bo <[6 _]>2.
+  r4. <6>8 <6 4> <5 3>4 \bc <[6 _]>8
+  r4. <6 [_-]>8 \bo <[6 4]> <5 _+>4 \bc <[6 _]>8 %25
+  r4 <6 4>8 <5 _+>4 <6>8 q4
+  r <6 4>8 <5 3>r2
+  r1
+  r
+  <5>2 <9>8 <8>4. %30
+  <6 5>4 <_!>2.
+  r2.. <6>8
+  q4 q2.
+  q8 q <6 4> <5 3>4 <6>8 <6 4> <5 3>
+  r4 <6! 5>8 <[5!] _+> <6>4 <6 [_!]> %35
+  <_!>8 <_+> <6> <6\\>4 <6>8 <[6]>4
+  <_!>2 <[_-]>4 <5>
+  <6 4>8 <5 _+>4 <[6]>8 <6\\>4 <7- 5>8 \bo <8 [6 _+]>16 \bc <7 [5 \t]>
+  r4 <_-> <7[-]> <7>
+  q <6>8 <7> <9 4> <8 3>4. %40
+  r4 <5-> <6 4>8 <5 3>4 <[6]>8
+  <_-> <6[-]> <6>4 q4. q8
+  <6 5>4 <6 4>8 <5 3> r2
+  r <_!>
+  r4 <5> <7> <[6]> %45
+  r8 <6> <6 4> <5 3>4 <6>8 <6\\>4
+  <[6]>2 <_!>
+  r8 <6-> <6>2 <[6]>4
+  r2 <6 4>8 <5 3> <[6]>4
+  <9>8 <8> <6>4 <4>8 <3> <6>4 %50
+  <4>8 <3> <6 5>4 <10 9>8 <\t 8> 4.
+  <_+>8 <4\+> <6> <6\\> r <6 4\+> <6> <6\\>
+  r4. \bo <[6]>8 \bc <[5!] _+> <[4\+ _!]> <6> <6!>
+  <6 4>4 <5[!] _+>2. %54 finis
+}
