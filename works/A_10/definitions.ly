@@ -7,6 +7,7 @@ Haman = \role "Haman"
 Mardocheus = \role "Mardocheus"
 Theres = \role "Theres"
 beedeCammerer = \role "beede Cammerer"
+Beede = \role "beede"
 
 onehalftime = {
   \overrideTimeSignatureSettings
@@ -14,6 +15,11 @@ onehalftime = {
     #1/8
     #'(4)
     #'((end . (((1 . 16) . (4 4)))))
+}
+
+sbThirtyOn = {
+  \set subdivideBeams = ##t
+  \set strictBeatBeaming = ##t
 }
 
 tempoA-XIntro = \tempoMarkup "Larghetto"
@@ -30,6 +36,10 @@ tempoA-XScenaQuinta = \tempoMarkup "Recitativo"
 tempoA-XAriaQuarta = \tempoMarkup "Tempo giusto"
 tempoA-XScenaSexta = \tempoMarkup "Recitativo"
 tempoA-XAriaQuinta = \tempoMarkup "Andante assai"
+tempoA-XScenaSeptima = \tempoMarkup "Recitativo"
+tempoA-XScenaOctava = \tempoMarkup "Recitativo"
+tempoA-XAriaSexta = \tempoMarkup "Largo"
+  tempoA-XAriaSextaB = \tempoMarkup "Allegretto"
 
 
 \include "notes/vl1.ly"

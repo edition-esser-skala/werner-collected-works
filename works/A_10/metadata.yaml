@@ -2,7 +2,7 @@ title: Esther
 subtitle: Die glückh-ſeeligſt Vermählte und biß zum höchſten Gipfel der ehren erhobene durchlauchtige Braut Esther mit dem Groſſen Indianerkönig und mächtigen weld Monarchen Assuero oder Der dadurch figurweiß vorgebildte, und mit ſeiner auſerwöhlten Kirch ſich in Geiſt vermählende Liebs- und Blut-Brautigam Christus Jesus
 id: WerW A.10
 genre: oratorio
-scoring: S, 4 T, B (solo), S, 2 T, B (coro), 2 vl, vla, bc
+scoring: S, 4 T, B (solo), S, 2 T, B (coro), 2 vl, 2 vla, bc
 ark: 68748/e1gjwa10
 license: cc-by-sa-4.0
 sources:
@@ -25,6 +25,8 @@ toe: |
                    Moreover, a vla part has been added to the chorus (no. ),
                    where it plays unison with T. \\
   7 & 17, 35 & Haman & rhythm in \B1: 2 × \sixteenthNote-tuplet – \sixteenthNote \\
+  13 & 22 & B & 4th \quarterNote\ in \B1: g8–g8 \\
+  15 & 63 & vl 1 & grace note added by editor \\
 parts:
 commentary: |
   \includepdf[pages=-,link=false,pagecommand={}]{../works/A_10/appendix.pdf}

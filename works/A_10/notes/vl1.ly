@@ -449,3 +449,74 @@ A-XAriaQuintaViolinoI = {
     R2\fermata \markAriaDaCapo \bar "||" %99 finis
   }
 }
+
+A-XAriaSextaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key a \major \time 3/4 \tempoA-XAriaSexta
+    a''4\fE^\conSord e16([ cis8.) d16( h8.)]
+    cis32(\trill h) cis8. a32(\trill gis) a8. e32(\trill d) e8.
+    cis4 r r
+    R2.
+    cis'16([ e8.) d16( h8.) cis16( a8.)] %5
+    h4 r r
+    cis,16([\p e8.) d16( h8.) cis16( a8.)]
+    h4 r r
+    e'16(\f a,8.) a8.( h32 cis) h4
+    gis'16( cis,8.) cis( d32 e) d4 %10
+    h'16([ gis8.) fis16( e8.)] d32( cis) h8.
+    cis4 cis'2
+    \once \slurDashed d32( cis) h8. \appoggiatura a4 gis2\trill
+    a4 cis,2\p
+    d32( cis) h8. \appoggiatura a4 gis2\trill %15
+    a2 r4
+    R2.
+    r8 r16 a' e32(\trill d) e8. cis32(\trill h) cis8.
+    a4 r r
+    R2.*2 %21
+    e'4 gis h
+    a a,16( h cis8) h( a)
+    a4\trill gis r
+    R2.*8 %32
+    e'4\fE h16([ gis8.) a16( fis8.)]
+    gis8. a'16 gis4 fis\trill
+    e8. gis16 e32(\trill dis) e8. h32(\trill a) h8. %35
+    gis4 r r
+    fis'\pE d!16([ h8.) cis16( fis,8.)]
+    d4 h r
+    e16([ gis8.) gis16( h8.)] h cis32 d
+    e4 a, r %40
+    fis'16( d8.) h4 a
+    gis8. a16 h4 cis
+    h2 r4
+    a16([ h8.) h16( cis8.) cis16( d8.)]
+    d4 r r %45
+    cis fis16([ h,8.) d16( a8.)]
+    \appoggiatura a4 gis2 r4
+    R2.
+    a'4 a, a
+    f'32( e) d8. \appoggiatura c4 h2\trill %50
+    a4 r r
+    a e16([ cis!8.) d16( h8.)] \noBreak
+    cis d16 cis4 h\trill
+    \time 4/4 \tempoA-XAriaSextaB \newSpacingSection
+      \sbThirtyOn a4 r r8 cis' a'16. fis32 fis64(\trill eis) fis16. \noBreak
+    gis8 cis,, gis''16. h,32 h64(\trill a) h16. a8 fis d'16. a32 a64(\trill gis) a16.
+    gis16. gis'32 gis64(\trill fis) gis16. eis16. gis32 gis64(\trill fis) gis16. fis fis,32 fis64(\trill e) fis16. cis'8 e,
+    d16. fis'32 fis64(\trill e) fis16. cis fis32 fis64(\trill e) fis16. e e,32 e64(\trill dis) e16. h'8 d,
+    cis16. cis'32 cis64(\trill h) cis16. a e'32 e64(\trill d) e16. fis h,32 h64(\trill a) h16. fis' a,32 a64(\trill gis) a16.
+    gis gis'32 gis64(\trill e) fis16. r16 gis, gis64(\trill fis) gis16. a a'32 a64(\trill gis) a16. r16 a, a64(\trill gis) a16.
+    h h'32 h64(\trill a) h16. r16 h, h64(\trill a) h16. cis e32 e64(\trill d) e16. a a,32 a64(\trill gis) a16. %60
+    a4 r r2
+    r e'16. gis32 gis64(\trill fis) gis16. e gis32 gis64(\trill fis) gis16.
+    e gis32 gis64(\trill fis) gis16. e h'32 h64(\trill a) h16. \tuplet 3/2 8 { cis16 h a gis fis e } \appoggiatura e8 dis4\trill-\critnote
+    e64(\trill dis) e16. h64(\trill a) h16. \sbOff e,4 r8 e' e16 fis g8
+    ais,16 cis fis cis ais8 fis \sbThirtyOn r16 fis' fis64(\trill e) fis16. fis, cis'32 cis64(\trill h) cis16. \sbOff %65
+    d16 h, d fis \sbOn \tuplet 3/2 8 { h cis d d e fis } \sbThirtyOn e16. h'32 h64(\trill a) h16. e,, gis'32 gis64(\trill fis) gis16. \sbOff
+    a16( a,) a( gis) a4 r2
+    r8 a a'16(\trill gis) a8 r2
+    r r16 a, cis e a a a a %70
+    \sbOn \tuplet 3/2 8 { cis h a gis fis e a gis fis e d cis fis e d cis h a } \sbOff \appoggiatura cis8 h4\trill
+    a r r2\fermata \bar "|." %72 finis
+  }
+}

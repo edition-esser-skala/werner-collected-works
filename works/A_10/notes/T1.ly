@@ -35,3 +35,20 @@ A-XScenaQuartaTenoreILyrics = \lyricmode {
   ei -- ge -- nen Be -- lie -- ben ein
   an -- dre auß -- er -- ſe -- hen. %44 finis
 }
+
+A-XScenaSeptimaTenoreI = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaSeptima
+    R1*20 %20
+    r8^\tutti f f16 f c c d8. d16 d8 d
+    a a a a d8. d16 d4
+    R1*2
+    r2 \bar "" %25 finis
+  }
+}
+
+A-XScenaSeptimaTenoreILyrics = \lyricmode {
+  Lang le -- be un -- ſre Kö -- ni -- gin die %21
+  groſ -- ſe Reichs -- mit -- herr -- ſche -- rin. %22 finis
+}

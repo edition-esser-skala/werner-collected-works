@@ -252,3 +252,119 @@ A-XAriaQuintaViola = {
     R2\fermata \markAriaDaCapo \bar "||" %99 finis
   }
 }
+
+A-XAriaSextaViolaI = {
+  \relative c' {
+    \clef alto
+    \key a \major \time 3/4 \tempoA-XAriaSexta
+    R2.*2
+    a'4\fE^\conSordE e16([ cis8.) d16( h8.)]
+    cis32(\trill h) cis8. e32(\trill d) e8. a32(\trill gis) a8.
+    cis4 r r %5
+    r8 r16 e h32(\trill a) h8. gis32(\trill fis) gis8.
+    e4 r r
+    r8 r16 e\p h32(\trill a) h8. gis32(\trill fis) gis8.
+    r4 e'16(\f fis8.) fis4
+    r gis16( a8.) a4 %10
+    r h gis
+    e a2
+    r8 d, cis4 h\trill
+    a a'2\p
+    r8 d, cis4 h\trill %15
+    a2 r4
+    R2.*3
+    r8 r16 a' e32(\trill d) e8. cis32(\trill h) cis8. %20
+    a4 r r
+    R2.*2
+    r8 r16 e' h32(\trill a) h8. gis32(\trill fis) gis8.
+    e4 r r %25
+    r8 r16 h'' fis32(\trill e) fis8. d32(\trill cis) d8. %
+    h4 r r
+    r8 r16 a' e32(\trill d) e8. cis32(\trill h) cis8.
+    a4 r r
+    R2.*2 %31
+    e''4\fE h16([ gis8.) a16( fis8.)]
+    gis2 fis4
+    e8. cis16 h4 h
+    h r r %35
+    h\p e d!16( cis8.)
+    d4 h r
+    fis' e e16( a8.)
+    \appoggiatura a4 gis2 r4
+    e16( cis8.) a4 g %40
+    fis2 r4
+    R2.
+    r8 r16 e' h32(\trill a) h8. gis32(\trill fis) gis8.
+    e4 r r
+    r8 r16 gis' h32(\trillE a) h8. h,32(\trillE a) h8. %45
+    cis4 r r
+    r8 r16 h e32(\trillE d) e8. gis32(\trillE fis) gis8.
+    a4 r r
+    R2.*2 %50
+    a4 e16( cis!8.) d16( h8.)
+    cis2 h4 \noBreak
+    a8. fis'16 e4 e
+    \time 4/4 \tempoA-XAriaSextaB
+      e4 r r2 \noBreak
+    R1*16 %70
+    R1\fermata \bar "|." %71 finis
+  }
+}
+
+A-XAriaSextaViolaII = {
+  \relative c' {
+    \clef alto
+    \key a \major \time 3/4 \tempoA-XAriaSexta
+    R2.*2
+    e,8(\fE^\conSordE a) cis16([ a8.) h16( gis8.)]
+    a32(\trill gis) a8. cis32(\trill h) cis8. e32(\trill d) e8.
+    a4 r r %5
+    r8 r16 h gis32(\trill fis) gis8. e32(\trill d) e8.
+    cis4 r r
+    r8 r16 h\p gis32(\trill fis) gis8. e32(\trill d) e8.
+    r4 cis'\f h
+    r e d %10
+    r gis h
+    a cis, e
+    r8 fis e4 e
+    \after 4 \p cis2 a4
+    r8 fis e4 e %15
+    e2 r4
+    R2.*3
+    r8 r16 cis'' a32(\trill gis) a8. e32(\trill d) e8. %20
+    cis4 r r
+    R2.*2
+    r8 r16 h gis32(\trill fis) gis8. e32(\trill d) e8.
+    a4 r r %25
+    r8 r16 fis' d32(\trill cis) d8. h32(\trill ais) h8.
+    d4 r r
+    r8 r16 e cis32(\trill h) cis8. a32(\trill gis) a8.
+    cis4 r r
+    R2.*2 %31
+    gis8\fE e' gis16([ e8.) fis16( dis8.)]
+    e2 dis4
+    h8. a16 h4 h
+    gis r r %35
+    gis4.\p cis8 h16( ais8.)
+    h4 fis r
+    fis h a!16( cis8.)
+    \appoggiatura cis4 h2 r4
+    a e e %40
+    d r r
+    R2.
+    r8 r16 h' gis32(\trill fis) gis8. e32(\trill d) e8.
+    a4 r r
+    r8 r16 h' gis32(\trillE fis) gis8. d32(\trillE cis) d8. %45
+    cis4 r r
+    r8 r16 gis h32(\trillE a) h8. h'32(\trillE a) h8.
+    e,4 r r
+    R2.*2 %50
+    e,8( a) cis!16( a8.) h16( gis8.)
+    a2 gis4 \noBreak
+    e8. d'16 e4 h
+    \time 4/4 \tempoA-XAriaSextaB
+      cis r r2 \noBreak
+    R1*16 %70
+    R1\fermata \bar "|." %71 finis
+  }
+}

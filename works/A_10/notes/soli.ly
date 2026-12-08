@@ -1014,3 +1014,168 @@ A-XAriaQuintaSoliLyrics = \lyricmode {
   Her -- zens --
   ſtreit. %99 finis
 }
+
+A-XScenaOctavaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XScenaOctava
+    \partial 2 r8^\Haman f, b16. b32 b16 d a8 a r a c c c16 c es d
+    b8 b r16 b b d f8 d f es
+    c c r g b16 b b b d8 b
+    g b b16 b es b c8 c r c
+    f, a c es d8. d16 d8 b %5
+    es b c as g4 f\trill
+    es r \fC r8^\Bigthan c' c16 c a c
+    d8 d a16 a c d b8 b8*1/2\( \fC b\)^\Theres b16 b d b
+    g8 g c16 c e c a8 a \fC a16^\Bigthan a a h
+    cis8 cis e16 e e f d8 d16 \fC a^\Theres a a a d %10
+    c8 g b16 d c g a8 a16\( \clef bass f8*1/2\)^\markup \remark "furioso"^\Assverus a16 a a c
+    f,8 c f16 f a f d8 d16 \clef "treble_8" f^\Bigthan b8 b16 \fC d^\Theres
+    g,8 g16 \clef bass d^\markup \remark "furioso"^\Assverus g g h g e8 e gis16 a h d,
+    << \context Voice = "Soli" {
+      c8 c8*1/2^\( \clef "treble_8" \voiceOne c'\)^\Beede c16 c c e d8 \oneVoice
+     } \\ { \autoBeamOff
+      s16*3 e,8*1/2 a16 a a e g8
+    } >> \clef bass d^\markup \remark "furioso"^\Assverus g16 g h g
+    e8 e16 g g g c g a16. a32 a16 f a a h c %15
+    c8 g r4 \clef "treble_8" r^\Beede << \context Voice = "Soli" { \voiceOne e'8 c gis gis \oneVoice } \\ { \autoBeamOff g e d d } >>
+    \fC r8^\Bigthan d'16 e c8 c \fC e^\Theres c
+    a4 r16 a gis a a8 e r4\fermata \bar "|." %18 finis
+  }
+}
+
+A-XScenaOctavaSoliLyrics = \lyricmode {
+  Groß -- mäch -- tig -- ſter Be --
+  herr -- ſcher! Du ſolſt hin -- führ mit Er -- ben
+  pran -- gen, ſo vill der Stern am Him -- mel
+  fan -- gen, dein Ma -- je -- stæt mus wie die
+  Sonn in mit -- te de -- rer ſte -- hen, die
+  Nach -- weld ſoll dein Eh -- ren Cron auf %5
+  ih -- ren Haüb -- tern ſe -- _
+  hen. Seht wie der Hoff -- arts --
+  geiſt ſo un -- ver -- ſchambt kan heich -- len. Die Weld liebt al -- ler --
+  meiſt daß hö -- nig -- ſieſ -- ſe Schmeich -- len. Ha -- man ſucht für --
+  wahr ſich hö -- her zu er -- ſchwin -- gen. Vil -- leicht ver -- hofft er %10
+  gar die Cron an ſich zu brin -- gen. Was ma -- chet ihr al --
+  hier und wie lauth eur Ge -- ſprä -- che? Ich frag -- te. Ich
+  ſag -- te. Daß ihr Ver -- leumb -- der ſeyt und ich eur Boß -- heit
+  rä -- che. Der Kö -- nig hat nit Recht. Er hat gar wohl ge --
+  hö -- ret, daß ihr ſeyt in der Eu -- fer -- ſucht boß -- haff -- tig -- lich be -- %15
+  thö -- ret. Ô der
+  Pla -- gen! Ich ver -- za -- ge! Mei -- ne
+  Noth den Göt -- tern kla -- ge. %18 finis
+}
+
+A-XAriaSextaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key a \major \time 3/4 \autoBeamOff \tempoA-XAriaSexta
+    R2.*16 %16
+    a4 e'16([ cis8.)] d16([ h8.)]
+    cis4 r r
+    a e h'32([ cis d8.)]
+    \appoggiatura d4 cis2 r4 %20
+    e, a cis
+    h8([ dis)] e4 gis,
+    a4. cis8 h a
+    a4\trill gis r
+    e'8([ cis)] \appoggiatura h ais4.\trill h8 %25
+    h2 r4
+    d8([ h)] \appoggiatura a! gis4.\trill a8
+    a2 r4
+    cis h16([ a8.)] gis16([ fis8.)]
+    e4 e' cis16([ a8.)] %30
+    gis16([ fis8.)] e4( fis)\trill
+    e r r
+    R2.*3 %35
+    h'4 e16([ cis8.)] h16([ ais8.)]
+    h2 r4
+    d16([ fis8.)] e16([ h8.)] cis16([ a!8.)]
+    h2 r4
+    e16([ cis8.)] a4 g %40
+    fis8([ d')] h4 a
+    gis!8.([ a16] h4) cis
+    h8([ gis)] e4 r
+    a16([ h8.)] h16([ cis8.)] cis16([ d8.)]
+    d4 r r %45
+    cis fis16([ h,8.)] d16([ a8.)]
+    \appoggiatura a4 gis2 r4
+    a a a
+    a2.
+    d32([ c) h8.] \appoggiatura a4 gis!2 %50
+    a r4
+    R2.*2
+    \time 4/4 \tempoA-XAriaSextaB
+      r4 r8 cis cis16([ h)] a([ h)] cis8 d \noBreak
+    d cis16([ his)] cis8 h a h16([ cis)] d8 fis, %55
+    fis eis r eis' fis fis,16([ gis)] ais([ h)] \tuplet 3/2 8 { cis([ d e)] }
+    \appoggiatura e8 d8. cis16 h8 dis e e,16([ fis)] gis([ a)] \tuplet 3/2 8 { h([ cis d)] }
+    \appoggiatura d8 cis8. h16 a8 cis h16([ cis)] d([ e)] fis8 a,
+    \sbOn gis16[ h h64(\trill a) h16.] cis16[ gis gis64(\trill fis) gis16.] a16[ cis cis64(\trill h) cis16.] d16[ a a64(\trill gis) a16.]
+    h16[ dis dis64(\trill cis) dis16.] e16[ h h64(\trill a) h16.] cis8 a r cis \sbOff %60
+    h16([ dis)] fis([ e)] dis([ cis)] h([ a)] gis[ e h' gis] e'4~
+    e16[ cis h a] gis8[ fis]\trill e4 r
+    R1
+    r4 r8 gis a16([ cis)] e([ d!)] cis8 h
+    ais8. ais16 ais8 ais \tuplet 3/2 8 { h16([ cis d)] d([ cis h)] cis([ d e)] e([ d cis)] %65
+    d([ cis h)] } h8 r h e h gis e
+    cis'8. h16 a!8 cis \tuplet 3/2 8 { fis,16([ gis a)] h([ cis d)] gis,([ a h)] cis([ d e)] }
+    a,2~ a16[ h cis d] \tuplet 3/2 8 { \sbOn e16[ d cis d cis h] \sbOff }
+    a8.[ h16] h4\trill a r
+    R1 %70
+    R\fermata \bar "|." %71 finis
+  }
+}
+
+A-XAriaSextaSoliLyrics = \lyricmode {
+  Ein klu -- ger %17
+  Mann
+  ſo vill er __
+  kann %20
+  muß ſei -- nen
+  Wil -- len, muß
+  ſei -- nen Wil -- len
+  bre -- chen,
+  biß daß die %25
+  Zeit
+  gibt Gle -- gen --
+  heit
+  als -- dan mag
+  er, mag er %30
+  ſich rä --
+  chen.
+
+  Ein klu -- ger %36
+  Mann
+  ſo vill er
+  kann
+  muß ſei -- nen, %40
+  muß ſei -- nen
+  Wil -- len
+  bre -- chen,
+  biß daß die
+  Zeit %45
+  gibt Gle -- gen --
+  heit
+  als -- dan mag
+  er
+  ſich rä -- %50
+  chen.
+
+  Ver -- ſchwi -- gen ſeyn und %54
+  auf den Schein ſich mei -- ſter -- lich ver -- %55
+  ſtel -- len, diß iſt ein Kunſt die
+  nit umb -- ſonſt, diß iſt ein Kunſt die
+  nit umb -- ſonſt die wei -- ſe -- ſte er --
+  weh -- _ _ _
+  _ _ _ len, die %60
+  wei -- ſe -- ſte er -- weh -- _
+  _ len.
+
+  Ver -- ſchwi -- gen ſeyn und %64
+  auf den Schein ſich mei -- ſter -- lich ver -- %65
+  ſtel -- len, diß iſt ein Kunſt die
+  nit umb -- ſonſt die wei -- ſe -- ſte er --
+  weh -- _
+  _ _ len. %69 finis
+}
