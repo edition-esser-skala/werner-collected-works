@@ -1388,3 +1388,241 @@ A-XbAriaPrimaSoliBLyrics = \lyricmode {
   wahr, kein Menſch wird
   uns __ ge -- wahr. %54 finis
 }
+
+A-XbScenaTertiaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaTertia
+    r8^\Mardocheus g h16 c d e c8 c r e
+    a, a f' a, h4 r
+    r8 g c16 c d e h8 d f f,
+    e8. e16 e4 r8 a a16 a a h
+    cis8 a e'16 e e a, f'8 f r d %5
+    c a c b g4 r8 d'
+    h d f e c c r c
+    c8. c16 f8 c c g b16 d c g
+    a8 a r c d8. d16 d8 b
+    g d' f16 f f e c8 c r g %10
+    b b b a f f r a
+    c8. c16 c8 es d a16 a c c b a
+    b8 b r b c c f c
+    d d c16 g b c a4 r8 a
+    cis cis cis d e e16 e e cis! a g %15
+    f8 a a16 a a d c8 c r16 c gis a
+    a8. e16 e4 \clef treble r8^\Esther e'' e16 e c e
+    a,8 a a16 a g f c'8 c16 c c c d e
+    f8 a, h!16 h d f, g8 g r c
+    gis h d c a a a16 e g a %20
+    f8 a a16 a d a b4 r16 f' cis d
+    d8. a16 a4 \clef "treble_8" r8^\Mardocheus b, b16 b d b
+    g16. g32 g16 h d d e f e8 e r g,
+    c c c e h h h16 h d c
+    a8 a cis16 d e f d8 d r16 d a b %25
+    c8. g16 g8 a b8. d16 c8 g
+    a a r c d8. d16 e8 f
+    f c \clef treble r^\Esther a' f'8. f16 f8 d
+    b b16 b b b d b gis8 gis8*1/2\( \clef "treble_8" h,\)^\Mardocheus d16 d d e
+    c16. c32 c16 g! h h fis a g8 g16 \clef treble e''^\Esther c a dis e %30
+    e8 h r4 \clef "treble_8" r8 h,^\Mardocheus e16 h d! e
+    c8. c16 c8 e a,4 r16 c es c
+    c8 g r4 r2 \bar "|" %33 finis
+  }
+}
+
+A-XbScenaTertiaSoliLyrics = \lyricmode {
+  Glickh zue due Ed -- le Es -- ther zu
+  dei -- nen ho -- hen Stand!
+  Er -- ken -- neſt du nun -- mehr die groſ -- ſe
+  Got -- tes -- hand wie ſie pflegt aus den
+  Staub die Ar -- me zu er -- he -- ben, auch %5
+  ih -- nen Gwald und Macht in
+  ih -- re Händ zu ge -- ben; Ge --
+  brau -- che dich dem -- nach der Got -- tes -- forcht vor
+  al -- len, ſo wir -- ſtu je -- der --
+  zeit dem Him -- mel wohl ge -- fal -- len; Sie %10
+  wird dich weiß -- lich leh -- ren die
+  Tu -- gen -- den zu ſchü -- tzen und auf die La -- ſter
+  pli -- tzen. Wil -- ſtu dem -- nach al --
+  lein die höchſt be -- glickh -- te ſeyn, ſo
+  wiſ -- ſe daß der See -- gen nur je -- nem wird zu -- %15
+  theil, der Gott von Her -- tzen förch -- tet und würckht daß
+  See -- len -- heyll. Dein Lehr iſt wie der
+  Thau ſo al -- les Graß er -- qui -- ckhet, da -- mit es nit ver --
+  welckht, in ih -- ren Safft er -- ſti -- ckhet. Ich
+  fol -- ge dei -- nen Rath! und laſ -- ſe nie -- mahls %20
+  ab, Gott ſe -- ye ſelbſt der Zeug waß ich ge --
+  ſchwo -- ren hab. Nun hö -- re mei -- ne
+  Kö -- ni -- gin waß ich dir muß er -- zeh -- len; zwey
+  Böß -- wicht hiel -- ten Rath in ei -- ner üb -- len
+  Thatt und ſeynd ſchon ei -- nig wor -- den, wie ſie den %25
+  Kö -- nig ſelbſt mit lü -- ſti -- gen Nach --
+  ſtel -- len noch di -- ſe Nacht er --
+  mor -- den. Ô Him -- mel was iſt
+  di -- ſes! Und wer ſein die Ver -- ra -- ther? Die kö -- nig -- li -- che
+  Cäm -- me -- rer ſeynd ſol -- che U -- bel -- thät -- ter. Hier iſt nicht lang zu %30
+  fey -- ren. Für -- wahr man mus in
+  ſol -- cher Gfahr zu -- gleich dem Ü -- bel
+  ſteu -- ren. %33 finis
+}
+
+A-XbScenaQuartaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaQuarta
+    r8^\Haman c c16 c f c b8 b b16 b b d
+    a8 a r a cis cis d e
+    g, g16 g g g g a b8 b16 g e' cis b! a
+    f8 f r4 r8 f b16 b c d
+    g,8 h d16 d f e c8 c r16 g g a %5
+    h8 fis a h g4 r16 d' f e
+    c8. c16 c4 r8 d d16 d f e
+    c8 c r e c g b a
+    f f r c' f c a f
+    d d r f'^\markup \remark "ariosè" e c f, \tuplet 3/2 8 { b16[ a g] } %10
+    f8.[ g16] g4\trill f \fC a16^\Mardocheus a a b
+    c8 c a16 c es d b8 r16 f b b d b
+    a8 a16 cis e e e f d8 \fC a^\Haman a b
+    c4 r16 c d es d8 a r16 a a b
+    c8 es d a b b8*1/2\( \fC g\)^\Mardocheus g16 g g a %15
+    h8 h h16 a c h g8 \fC h^\Haman h16 h h cis
+    d8 d r16 h d h h8. fis16 fis4
+    \fC \tempoA-XbScenaQuartaB r4^\Mardocheus d' d8 c16[ h] \tuplet 3/2 8 { c16[ d e] } d[ c]
+    h4~ h8.[ c32 d] e8 c a g
+    \tempoA-XbScenaQuartaC g fis16 \fC a^\markup \remark "furioso"^\Haman a a a h cis8 r16 e g g g fis %20
+    d8 d r4 r8 a d16 d fis d
+    c!8 r16 c c a c h g8 g16 h d d f e
+    c8 c16 e g e dis e e8 h r4
+    R1\fermata \bar "|." %24 finis
+  }
+}
+
+A-XbScenaQuartaSoliLyrics = \lyricmode {
+  Der mei -- ſten Men -- ſchen Arth iſt gmei -- nig -- lich be --
+  ſtel -- let, daß ſie mit vol -- len
+  Hauf -- fen in ihr ſelbſt eig -- nes Un -- glickh mit ſchnel -- len Füeſ -- ſen
+  lauf -- fen. Ein ſolch ver -- ſtockh -- ter
+  Mann be -- fünd ſich an der Por -- then, der ge -- gen %5
+  mir nicht nach Ge -- bühr ſein Hertz be --
+  mei -- ſtern kan; wo doch an al -- len
+  Or -- then ſich al -- les vor mir
+  ney -- get, die Knie zur Er -- de
+  beu -- get von hoch und nie -- dren %10
+  Sor -- _ then. Di -- ſe Ehr al --
+  lein ge -- bührt dem höch -- ſten Gott, wie kan ich wi -- der --
+  ſtre -- ben ſein mäch -- ti -- gen Ge -- bott? Du ſolſt in
+  mir den Kö -- nig eh -- ren, und nicht ſo
+  ſchned den Ru -- ckhen khe -- ren. Ich bin ein Is -- rae -- %15
+  lit, und halt mich deß Ge -- ſätz. Du wirſt mir nit ent --
+  rin -- nen auß mein ver -- ſtrickh -- ten Netz.
+  Mein Gott kann al -- les
+  wen -- _ den, al -- les
+  wen -- den. Der Böß -- wicht trach -- tet mich auffs euſ -- ſer -- ſte zu %20
+  ſchän -- den. Feur, Schwer -- der, Galgn und
+  Rad ſoll dir daß Le -- ben kür -- tzen und dich ſambt dei -- nen
+  An -- fang in daß Ver -- der -- ben ſtür -- tzen. %23 finis
+}
+
+A-XbAriaSecundaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key g \major \time 12/8 \autoBeamOff \tempoA-XbAriaSecunda
+    R1.*9 %9
+    r4 r8 r r g16([ a)] h4. d8([ cis)] d %10
+    g4. g,4 g'8 \appoggiatura { fis16[ e] } d4 \appoggiatura { c16[ d] } e8 \appoggiatura { d16[ c] } h4 \appoggiatura { a16[ h] } c8
+    h g r r r h a4. d4 h8
+    gis4. d'8([ e)] f e4. gis,!8([ h)] d
+    c4. r8 r e d16([ c] d4) d,8([ a')] c
+    h4. c4 g8 d'4. g,8([ a)] f %15
+    f e r r r e' \appoggiatura { d16[ c] } d4. g4 g,8
+    \appoggiatura { c16[ h] } c4. c8[( d]) e d4. d,8([ a')] c
+    h4. r8 r d e([ d c)] h([ a)] g
+    fis16[ e d e fis g] a[ g a h c a] d[ c h c d h] c[ h c d e fis]
+    g4 r8 r r g a,4. g8([ fis)] g %20
+    fis4. r8 r d' g,([ a h)] a([ g)] a
+    d,4. r4 r8 r2*3/2
+    r r4 r8 r r g
+    h4. d8([ cis)] d g4. g,4 g'8
+    \appoggiatura { fis16[ e] } d4 \appoggiatura { c16[ d] } e8 \appoggiatura { d16[ c] } h4 \appoggiatura { a16[ h] } c8 h g r r r h %25
+    c4. d8([ e)] f e4. gis,8([ h)] d
+    c4. d,8([ a')] c h4. r8 r d
+    g4. g,4 g8 g([ fis g)] g4 g'8
+    f4. f,4 f8 f([ e f)] f4 f'8
+    e4. d4 g,8 c4. c8([ d)] e %30
+    d4. c8([ h)] c h4. r8 r d
+    e([ d c)] h([ a)] g fis16[ e d e fis g] a[ g a h c a]
+    d[ c h c d h] c[ h c d e fis] g4. r8 r g,
+    c([ d e)] d([ c)] d g,4. r4 r8
+    R1.*8 %42
+    r2*3/2 r4 r8 r\fermataFine r h
+    c4. d8([ e)] f e2.~
+    e8 d c d c h c16[( h c h)] a8 r r c %45
+    h([ cis dis)] e4 gis,8 a4. a4 f'8
+    gis,4. a8([ gis)] a gis4. r8 r h
+    c4. cis4 cis8 d4. dis4 dis8
+    e([ d c)] c([ h]) a g([ fis)] e r r h'
+    c4.~ c8 h a h4.~ h8 a g %50
+    a4.~ a8 g fis g16[ fis e fis g a] h[ a h c d h]
+    e4.~ e8[ d] c h([ c16 h a8)] g([ a16 g)] fis8
+    e4. r4 r8 r2*3/2
+    r r4 r8 r r fis
+    g4. a8([ h)] c h4. h8([ cis)] d %55
+    d([ cis)] e d([ cis)] h h4.\trill ais4 cis8
+    h4. cis8([ h)] cis dis4. e8([ dis)] e
+    fis([ e dis)] c([ h)] a g4 r8 r r gis
+    a([ h)] c c([ h)] a h([ c)] d d([ c)] h
+    c([ h)] a g!([ fis)] g g4. fis4 a8 %60
+    e'4. a,4 e'8 d4. g,4 d'8
+    cis([ d e)] d([ cis)] h ais([ h)] cis h4.~
+    h cis8([ h)] cis h4. r4 r8\fermata \markAriaDaCapo \bar "||" %63 finis
+  }
+}
+
+A-XbAriaSecundaSoliLyrics = \lyricmode {
+  Be -- ley -- dig -- te %10
+  Hoch -- heit ge -- züh -- met ſich zu
+  rä -- chen, da -- mit ſie durch
+  Schrö -- ckhen die Ehr -- forcht er --
+  halt, ver -- ſtockh -- ten Ge --
+  mü -- thern die Kö -- pffe zu %15
+  bre -- chen auff daß man ſich
+  ſcheu -- he vor ih -- rer Ge --
+  wald, vor ih -- rer Ge --
+  wa -- _ _ _
+  ld, vor ih -- rer Ge -- %20
+  wald, vor ih -- rer Ge --
+  wald.
+  Be --
+  ley -- dig -- te Hoch -- heit ge --
+  züh -- met ſich zu rä -- chen, da -- %25
+  mit ſie durch Schrö -- ckhen die
+  Ehr -- forcht er -- halt, ver --
+  ſtockh -- ten Ge -- mü -- thern die
+  Kö -- pffe zu bre -- chen auff
+  daß man ſich ſcheu -- he vor %30
+  ih -- rer Ge -- wald, vor
+  ih -- rer Ge -- wa -- _
+  _ _ ld, vor
+  ih -- rer Ge -- wald.
+
+  Wo %43
+  Für -- ſten und Cro --
+  nen ge -- lin -- de re -- gi -- ren da %45
+  ge -- hen die greu -- lich -- ſte
+  La -- ſter in Schwang, es
+  laſt ſich kein De -- muth noch
+  Ghor -- ſam ver -- ſpüh -- ren, ein
+  je -- der der ſue -- chet vor %50
+  an -- dern den Rang, __ _
+  _ vor  an -- dern den
+  Rang.
+  Wo
+  Für -- ſten und Cro -- nen ge -- %55
+  lind und ſanfft re -- gi -- ren da
+  ge -- hen die greu -- lich -- ſte
+  La -- ſter in Schwang, es
+  laſ -- ſet ſich kein De -- muth noch Ge --
+  hor -- ſam mehr ver -- ſpüh -- ren, ein %60
+  je -- der der ſue -- chet vor
+  an -- dern den Rang, vor an --
+  dern den Rang. %63 finis
+}

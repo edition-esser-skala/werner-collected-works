@@ -600,3 +600,102 @@ A-XbAriaPrimaViolinoI = {
     \tempoA-XbAriaPrimaB R1\fermata \markAriaDaCapo \bar "||" %54 finis
   }
 }
+
+A-XbScenaTertiaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaTertia
+    g''4\p r e16. c32 g'16. e32 c'8 c,
+    r2 r8 e16. h32 gis8 e
+    c4 r r h''
+    r16 c-! g-! e-! c-! g-! e-! c-! a4 r
+    r16 a'' cis,16. e32 a,4 r16 f8 a16~ a d f a %5
+    c4 r r16 g,,-! b-! d-! g-! b-! d-! g-!
+    r f f8 r16 gis, gis8 r16 c'-! a-! c-! e,-! a-! c,-! e-!
+    a,4 r r16 g'8 g16 g8 r
+    r16 a( f16.) c32( a16.) c32( a16.) \once \slurDashed f32( d4) r
+    r16 d'' d8 r16 h! h8 \sbOn r16 g e32( g) c,( e) \sbOff g,16 e8 c16 %10
+    r e' e16. e32 g4 r16 f d16.^\critnote a32 f8 d
+    r16 f' f8\trill r16 f, f8\trill r16 d' d8\trill r16 d, d8\trill
+    \sbOn r32 b' d g b g d b \sbOff g8 r r16 c c32( d16.) d32( es16.) es8
+    r16 d d8\trill r16 g g8\trill r16 c,8 c16~ c c-! c-! c-!
+    e g8 g16 g8 r r16 a,8 a16 a4 %15
+    r16 f'8 f16 f8 r r c c c
+    c4 h\trill a r
+    r16 c f16. c32 a'4 r16 g8 g16 g8 c,
+    r f f,32(\trill e16.) f8 r16 e-! g-! c-! e-! g-! c-! g-!
+    r d d16. d32 f8 r r16 e e16. cis32 a4 %20
+    r8 f' r d r16 d d16. d32 d4
+    R1*12 \bar "|" %33 finis
+  }
+}
+
+A-XbAriaSecundaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key g \major \time 12/8 \tempoA-XbAriaSecunda
+    g'16\f a h a g8 d'16 e fis e d8 g16 a h a g8 d' h g
+    e c a fis a c, h16 c d c h a g4 r8
+    h'4. g'~ g~ g8 e cis
+    a4. fis'~ fis a
+    h8 d, g fis g e d a fis d4 r8 %5
+    d'16 e f e d8 d16 e f e d8 e c g e4 r8
+    e'16 fis g fis e8 e16 fis g fis e8 fis d a fis4 r8
+    c''\p d, c' c d, c' c d, c' c4.\trill
+    h16\f c h c d8 d( c) a h h,16 c d8 d( c) a
+    g d h g4 r8 r h'\p h r d d %10
+    r g g r h h r2*3/2
+    h,16 c d c h8 h16 c d c h8 r a a r d d
+    r h' h r gis, gis a16 h c h a8 r4 r8
+    c16 d e d c8 c16 d e d c8 r d d r a' a
+    r h, h r c c d16 e f e d8 r4 r8 %15
+    e,16 f g f e8 e16 f g f e8 r g g r g' g
+    r c, c r c c r a' a r d,, d
+    h'16 c d c h8 g' d h r2*3/2
+    R1.
+    g'8\f d h g4 r8 r2*3/2 %20
+    d8\f d' a fis d r r2*3/2
+    d16\f e fis e d8 a'16 h cis h a8 d16 e fis e d8 d' a fis
+    h g e cis e g, fis16 g a g fis e d4 r8
+    r h'\p h r d d r g g r h h
+    r2*3/2 h,16 c d c h8 h16 c d c h8 %25
+    r c c r d d r e e r gis, gis
+    r a a r a' a r h, h r d d
+    g,16 a h a g8 g16 a h a g8 r g g r g g
+    f16 g a g f8 f16 g a g f8 r f f r f f
+    e16 f g f e8 g16 a h a g8 c16 d e d c8 c16 d e d c8 %30
+    r a' a r c, c h16 c d c h8 g' d h
+    R1.
+    r2*3/2 g'8\f d h g g, r
+    r2*3/2 g'16\f a h a g8 d'16 e fis e d8
+    g16 a h a g8 d'h  g e c a fis a c, %35
+    h16 c d c h a g4 r8 h'4. g'~
+    g~ g8 e cis a4. fis'~
+    fis a h8 d, g fis g e
+    d a fis d4 r8 d'16 e f e d8 d16 e f e d8
+    e c g e4 r8 e'16 fis g fis e8 e16 fis g fis e8 %40
+    fis d a fis4 r8 c'' d, c'~ c d, c'~
+    c\p d, c' c4.\trill h16\f c h c d8 d( c) a
+    h h,16 c d8 d( c) a g d h g4\fermataFine r8
+    R1.
+    r2*3/2 a'8\pE c' a e c a %45
+    r4 r8 e4 e'8~ e d cis d4.~
+    d8 c h c h c h e h gis e r
+    R1.
+    r2*3/2 r4 r8 g16 a h a g8
+    r r e' fis4.~ fis8 e dis e4.~ %50
+    e8 dis cis dis4. r8 e e r h h
+    e,16 fis g8 a h4 r8 r2*3/2
+    e16\f fis g fis e8 e,16 fis gis fis e8 a16 h c h a8 e'16 fis g fis e8
+    c' h a g a16 g fis8 e h g e4 r8
+    r2*3/2 h''8\pE d, c h4 r8 %55
+    r2*3/2 cis8 fis cis ais cis fis,
+    R1.
+    r2*3/2 g16 a h a g8 h16 c d c h8
+    r e e r e, e r h'' h r d, d
+    r c c e,( dis) e r h' h, dis! fis h %60
+    e2. d!
+    cis8 d e d cis h ais4 r8 r4 r8
+    R1.\fermata \markAriaDaCapo \bar "||" %63 finis
+  }
+}

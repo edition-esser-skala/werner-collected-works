@@ -17,9 +17,9 @@ sources:
 tocstyle: default
 toe: |
   –  & –  & vla  & In \B1, a staff for vla only appears
-                   in movements~1, 5, 8, 15, 16.
+                   in movements~1, 5, 8, 15, 16, 19.
                    Here, a vla part has been added by the editor
-                   also to most of the remaining arias (no.~3, 7, 12, 18; but not for no.~10),
+                   also to most of the remaining arias (no.~3, 7, 12, 18, 21; but not for no.~10),
                    where it plays unison with bc whenever the voice pauses
                    during the first section.
                    Moreover, a vla part has been added to the chorus (no. ),
@@ -27,6 +27,7 @@ toe: |
   7 & 17, 35 & Haman & rhythm in \B1: 2 × \sixteenthNote-tuplet – \sixteenthNote \\
   13 & 22 & B & 4th \quarterNote\ in \B1: g8–g8 \\
   15 & 63 & vl 1 & grace note added by editor \\
+  19 & 11 & vl 1 & 11th \sixteenthNote\ in \B1: c″16. \\
 parts:
 commentary: |
   \includepdf[pages=-,link=false,pagecommand={}]{../works/A_10/appendix.pdf}

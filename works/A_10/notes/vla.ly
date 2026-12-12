@@ -393,6 +393,92 @@ A-XbAriaPrimaViola = {
   \relative c' {
     \clef alto
     \key f \major \time 4/4 \tempoA-XbAriaPrima
-    
+    f,8\fE g a b c d e c
+    f, g a b c d e c
+    f e d c h a h g
+    c c' e, c f d g g,
+    c d e f c d e f %5
+    c d e c d d' e, c
+    f, f'16 e d8 c16 b a8 b c c,
+    d' b c c, f4 r
+    R1*7 %15
+    r2 f8\fE g a b
+    c d e f g, g' f e
+    d c h a g' f e d
+    c a' g g, c4 r
+    R1*7 %26
+    r2 f,8\fE g a b
+    c d e c f, g a b
+    c d e c f e d c
+    h a h g c c' e, c %30
+    f d g g, c d e f
+    c d e f c d e c
+    d d' e, c f, f'16 e d8 c16 b
+    a8 b c c, d' b c c,
+    f4\fermataFine r r2 %35
+    R1*18 %53
+    \tempoA-XbAriaPrimaB R1\fermata \markAriaDaCapo \bar "||" %54 finis
+  }
+}
+
+A-XbScenaTertiaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XbScenaTertia
+    g'4\p r g r
+    r2 gis4 r
+    g r r d
+    r8 g e c e4 r
+    e cis a r %5
+    a r b r
+    h r c r
+    c r r16 c8 c16 b8 r
+    a4 r f r
+    d' r e r %10
+    r16 b b16. b32 g4 r8 a a f
+    r16 a a8\trill r16 c c8\trill r16 fis fis8\trill r16 a a8\trill
+    d,4 r r8 f f a,
+    r16 f' f8\trill r16 c c8\trill r16 f8 f16~ f f-! f-! f-!
+    cis cis8 cis16 cis8 r r16 cis8 cis16 cis4 %15
+    r16 d8 d16 d8 r r fis fis fis
+    e2 e4 r
+    r8 c c4 r16 e8 e16 e8 g
+    r c, h h r c c e
+    r16 gis gis16. gis32 gis8 r r16 e e16. e32 e4 %20
+    r8 d r d r16 g g16. g32 f4
+    R1*12 \bar "|" %33 finis
+  }
+}
+
+A-XbAriaSecundaViola = {
+  \relative c' {
+    \clef alto
+    \key g \major \time 12/8 \tempoA-XbAriaSecunda
+    g8\fE g' g fis fis fis e, e' e h h h
+    c c c d d d g d'16 c h a g8 d h
+    g'16 a h a g8 e16 fis g fis e8 cis16 d e d cis8 a16 h cis h a8
+    fis'16 g a g fis8 d16 e fis e d8 h16 cis d cis h8 fis16 g a g fis8
+    g'4 e8 a4 a,8 d4 r8 d d' c! %5
+    h4 r8 g4 r8 c,16 d e d c8 c16 d e d c8
+    cis4 r8 a4 r8 d16 e fis e d8 d16 e fis e d8
+    d16\pE e fis e d8 d16 e fis e d8 d16 e fis e d8 d16 e fis e d8
+    g4\fE h,8 c4 d8 g4 h,8 c4 d8
+    g,4 r8 r4 r8 r2*3/2 %10
+    R1.*11 %21
+    d'8\fE d' d cis cis cis h h h fis fis fis
+    g g g a a a d, a'16 g fis e d4 r8
+    R1.*10 %34
+    r2*3/2 g,8\fE g' g fis fis fis
+    e, e' e h h h c c c d d d %35
+    g d'16 c h a g8 d h g'16 a h a g8 e16 fis g fis e8
+    cis16 d e d cis8 a16 h cis h a8 fis'16 g a g fis8 d16 e fis e d8
+    h16 cis d cis h8 fis16 g a g fis8 g'4 e8 a4 a,8
+    d4 r8 d d' c! h4 r8 g4 r8
+    c,16 d e d c8 c16 d e d c8 cis4 r8 a4 r8 %40
+    d16 e fis e d8 d16 e fis e d8 d16 e fis e d8 d16 e fis e d8
+    d16\p e fis e d8 d16 e fis e d8 g4\fE h,8 c4 d8
+    g4 h,8 c4 d8 g,4. g4\fermataFine r8
+    R1.*19 %62
+    R1.\fermata \markAriaDaCapo \bar "||" %63 finis
   }
 }
