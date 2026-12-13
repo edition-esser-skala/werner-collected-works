@@ -51,6 +51,8 @@ tempoA-XbScenaQuarta = \tempoMarkup "Recitativo"
   tempoA-XbScenaQuartaB = \tempoMarkup "Ariose"
   tempoA-XbScenaQuartaC = \tempoMarkup "Recitativo"
 tempoA-XbAriaSecunda = \tempoMarkup "Vivace"
+tempoA-XbScenaQuinta = \tempoMarkup "Recitativo"
+tempoA-XbAriaTertia = \tempoMarkup "Vivace"
 
 
 \include "notes/vl1.ly"

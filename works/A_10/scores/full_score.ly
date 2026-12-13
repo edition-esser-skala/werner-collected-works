@@ -872,13 +872,89 @@
   %     \midi { \tempo 4 = 70 }
   %   }
   % }
+  % \bookpart {
+  %   \section "21" "Aria secunda"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #22
+  %     system-system-spacing.minimum-distance = #22
+  %     systems-per-page = #3
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new GrandStaff \with { \smallGroupDistance } <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XbAriaSecundaViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XbAriaSecundaViolinoII
+  %           }
+  %         >>
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "Haman"
+  %           \new Voice = "Soli" { \dynamicUp \A-XbAriaSecundaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli \A-XbAriaSecundaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "[vla]" "bc" }
+  %           % \transpose c c,
+  %           \A-XbAriaSecundaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XbAriaSecundaBassFigures }
+  %     >>
+  %     \layout { \override Score.SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/8) }
+  %     \midi { \tempo 4. = 80 }
+  %   }
+  % }
+  % \bookpart {
+  %   \section "22" "Scena quinta"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #21
+  %     system-system-spacing.minimum-distance = #21
+  %     systems-per-page = #5
+  %     system-count = #8
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new ChoirStaff \with { \smallGroupDistance } <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "soli"
+  %           \new Voice = "Soli" { \dynamicUp \A-XbScenaQuintaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli\A-XbScenaQuintaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "bc"
+  %           % \transpose c c,
+  %           \A-XbScenaQuintaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XbScenaQuintaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 70 }
+  %   }
+  % }
   \bookpart {
-    \section "21" "Aria secunda"
+    \section "23" "Aria tertia"
     \addTocEntry
     \paper {
       system-system-spacing.basic-distance = #22
       system-system-spacing.minimum-distance = #22
       systems-per-page = #3
+      system-count = #20
+      indent = 1.5\cm
     }
     \score { %\articulate
       <<
@@ -887,32 +963,32 @@
             \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
-              \A-XbAriaSecundaViolinoI
+              \A-XbAriaTertiaViolinoI
             }
             \new Staff {
               \set Staff.instrumentName = "2"
-              \A-XbAriaSecundaViolinoII
+              \A-XbAriaTertiaViolinoII
             }
           >>
         >>
         \new ChoirStaff <<
           \new Staff {
-            \set Staff.instrumentName = "Haman"
-            \new Voice = "Soli" { \dynamicUp \A-XbAriaSecundaSoli }
+            \set Staff.instrumentName = "Aſsverus"
+            \new Voice = "Soli" { \dynamicUp \A-XbAriaTertiaSoli }
           }
-          \new Lyrics \lyricsto Soli \A-XbAriaSecundaSoliLyrics
+          \new Lyrics \lyricsto Soli \A-XbAriaTertiaSoliLyrics
         >>
         \new StaffGroup <<
           \new Staff {
             \set Staff.instrumentName = \markup \center-column { "[vla]" "bc" }
             % \transpose c c,
-            \A-XbAriaSecundaContinuo
+            \A-XbAriaTertiaContinuo
           }
         >>
-        \new FiguredBass { \A-XbAriaSecundaBassFigures }
+        \new FiguredBass { \A-XbAriaTertiaBassFigures }
       >>
-      \layout { \override Score.SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/8) }
-      \midi { \tempo 4. = 80 }
+      \layout { }
+      \midi { \tempo 4 = 105 }
     }
   }
 }

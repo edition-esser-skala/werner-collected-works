@@ -1626,3 +1626,163 @@ A-XbAriaSecundaSoliLyrics = \lyricmode {
   an -- dern den Rang, vor an --
   dern den Rang. %63 finis
 }
+
+A-XbScenaQuintaSoli = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaQuinta
+    r8^\Esther g' c16 c d e h8 h d16 d d e
+    f8. f16 f8 d h g d' f,
+    e8. e16 e8 g fis a c h
+    h h16 \clef bass g,^\Assverus g g a h h8 fis16 g a a h fis
+    g8. g16 g8 h e, e g e %5
+    e dis8*1/2\( \clef treble h''\)^\Esther h16 dis fis a, g8. g16 g8 h
+    a a cis a fis fis r fis
+    a a d a h8. h16 h4
+    r8 h d16 h ais h h8 fis r4
+    \clef bass r8^\Assverus fis, h16 h fis h g8 g16 g g g h g %10
+    e8 e a16 a e g fis8 fis8*1/2\( \clef treble cis''\)^\Esther cis16 cis fis cis
+    d8 d16 d d d fis d a8 h c16 e d a
+    h8 h8*1/2\( \clef bass g,\)^\Assverus h16 h a g c8 c16 g g g a b
+    a8 r16 f a16. a32 h16 c c8 g r4
+    r8 g g16 g b a f8 f16 f a a a b! %15
+    c8 r16 f, f f a f d8 d r16 gis a h
+    a8. e16 e4 r8 a c16 a gis a
+    a8 e r4 \clef "treble_8" r8^\Haman ais cis16 cis e d
+    h8 h16 h d d fis d h8. h16 h8 h
+    d h ais h h fis r4 %20
+    \clef bass fis8.^\Assverus fis16 h8 fis g r16 e g e ais h
+    h8 fis r4 r2\fermata \bar "|." %22 finis
+  }
+}
+
+A-XbScenaQuintaSoliLyrics = \lyricmode {
+  Durch -- lauch -- tig -- ſter Ge -- mahl, ich mus dir ei -- ne
+  groſ -- ſe Sach, die vol -- ler Boß -- heit,
+  Liſt und Rach, an -- je -- zo gleich ent --
+  deck -- hen! Wie -- ſo ge -- lieb -- te Es -- ther, ſag
+  an und laß mich
+  nicht ſo lang in di -- ſen Arg -- wohn %5
+  ſte -- ckhen! Die zwey er -- boß -- te Cäm -- mer -- ling ſeynd
+  würckh -- lich ei -- nig wor -- den, daß
+  ſie dich wol -- len in ge -- heim
+  noch di -- ſe Nacht er -- mor -- den.
+  Wie iſt dan diß zu glau -- ben, und wer iſt di -- ſer %10
+  Man der ſol -- che Gſpunſt ver -- ra -- then? Sein Nahm iſt Mar -- do --
+  che -- us, der hör -- te al -- les an wie ſie den An -- ſchlag
+  that -- ten. So muß man ih -- me mel -- den, daß ich werd ſei -- ne
+  Treu recht kö -- nig -- lich ver -- gel -- den.
+  Du a -- ber lieb -- ſter Ha -- man mach ih -- nen je -- zo %15
+  kund ihr ei -- ge -- nes Ver -- der -- ben, und daß ſie
+  gleich zur Stund des bit -- tern Tod -- tes
+  ſter -- ben. Er -- ſchröck -- li -- ches Ver --
+  bre -- chen! Ich wer -- de es an Kö -- nigs ſtatt aufs
+  al -- ler -- grau -- ſambſt rä -- chen. %20
+  Ha -- man iſt ge -- treu, und hal -- tet ſein Ver --
+  ſpre -- chen. %22 finis
+}
+
+A-XbAriaTertiaSoli = {
+  \relative c {
+    \clef bass
+    \key d \major \time 4/4 \autoBeamOff \tempoA-XbAriaTertia
+    R1*11 %11
+    a'4. h16([ cis)] d4 d,
+    g16([ a h8)] a([ g)] fis4 r
+    a4. h16([ cis)] d8 h, h' d,
+    cis a r4 fis' r8 d' %15
+    e,4 cis' d,8([ h'16 a] h8) d,
+    cis4 cis8 d e fis16([ gis)] a8 h
+    gis([ e16 fis] gis[ a h8] a[ e)] a,4
+    fis'4. h8 gis16([ fis gis8)] r cis
+    a a4 d8 h16([ a h8)] e, h' %20
+    cis h16([ a)] gis8 fis e4. d8
+    cis([ a')] fis([ d)] e4. e8
+    a,4 r r2
+    R1
+    r2 a'4. h16([ cis)] %25
+    d4 d, g16([ a h8)] a([ g)]
+    fis4 r a4. h16([ cis)]
+    d2~ d8 cis16([ h)] a8 g
+    fis4 d g e'
+    fis,16([ e fis8)] d'4 g,8([ a16 h] a8) g %30
+    fis d16([ e fis8)] gis a4 h8([ cis)]
+    d([ h)] gis([ e)] cis4 a
+    fis' r8 d' e,4 cis'
+    d,8 g!4 h8 cis,4 d8 fis
+    a4. h16([ cis)] d8([ cis16 h] a8) g %35
+    fis d g h a4 a,
+    d r r2
+    R1*3 %40
+    r2\fermataFine g4 a
+    h2~ h8 a16([ g)] a8 g16([ fis)]
+    g4 r cis! e,
+    dis4. cis16([ h)] e4 fis16([ g a8)]
+    g4 e d a'16([ h c8]) %45
+    h4 g e c'16([ h a8)]
+    \appoggiatura g8 fis4 fis8 a g h a16([ h)] c8\trill
+    h8([ d,)] g,4 e' c'8([ a)]
+    fis4 d'8([ h)] g([ fis16 e] d8) c'
+    h4 g8 h a([ cis,!)] d([ h')] %50
+    a,4. a8 d4 r
+    R1*2
+    fis4 cis' d2~
+    d8 cis16([ h)] a8 g fis4 fis8 d' %55
+    cis16([ h)] ais([ gis)] fis8 e d h dis fis
+    e16([ fis)] g([ a)] fis([ g)] a([ h)] g4 e8 g
+    d!16([ e)] fis([ g)] a([ h)] \tuplet 3/2 8 { c([ h a)] } h8 g, g' h
+    e, c'16([ h)] a([ g)] fis([ e)] dis4 e8 fis
+    g4 r8 g fis16([ gis ais8)] h([ e,)] %60
+    fis4. fis8 h,4 r\fermata \markAriaDaCapo \bar "||" %61 finis
+  }
+}
+
+A-XbAriaTertiaSoliLyrics = \lyricmode {
+  Ce -- der -- bau -- me %12
+  ob ſie ſchon
+  auf den Ber -- gen herr -- lich
+  ſte -- hen, und mit %15
+  Luſt von je -- der --
+  man lieb -- reich wer -- den an -- ge --
+  ſe -- hen,
+  ſeynd ſie doch zu
+  ma -- ni -- cher Zeit von den %20
+  Sturm -- wind nit be -- freyt, den
+  Sturm -- wind nit be --
+  freyt.
+
+  Ce -- der -- %25
+  beu -- me ob ſie
+  ſchon auff den
+  Ber -- gen herr -- lich
+  ſte -- hen, und mit
+  Luſt von je -- der -- %30
+  man lieb -- reich wer -- den
+  an -- ge -- ſe -- hen,
+  ſeynd ſie doch zu
+  ma -- ni -- cher Zeit von den
+  Sturm -- wind nicht be -- %35
+  freyt, von Sturm -- wind nit be --
+  freyt.
+
+  Glei -- cher -- %41
+  wei -- ſe pflegt es
+  offt ho -- hen
+  Cro -- nen zu be --
+  geg -- nen, da zu -- %45
+  weil -- len un -- ver --
+  hofft ih -- nen boß -- hafft von ver --
+  weg -- nen Ertz -- ver --
+  ra -- thern nach -- ge --
+  tracht, ſie umb Leib und %50
+  Leb’n ge -- bracht.
+
+  Glei -- cher -- wei -- %54
+  ſe pflegt es offt ho -- hen %55
+  Cro -- nen zu be -- geg -- nen, da zu --
+  weil -- len un -- ver -- hofft ih -- nen
+  boß -- hafft von ver -- weg -- nen Ertz -- ver --
+  rä -- thern nach -- ge -- tracht, ſie umb
+  Leib, um Leib und %60
+  Leb’n ge -- bracht. %61 finis
+}

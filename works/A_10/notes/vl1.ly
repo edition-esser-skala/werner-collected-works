@@ -699,3 +699,69 @@ A-XbAriaSecundaViolinoI = {
     R1.\fermata \markAriaDaCapo \bar "||" %63 finis
   }
 }
+
+A-XbAriaTertiaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key d \major \time 4/4 \tempoA-XbAriaTertia
+    R1*2
+    a''8\f a,16 h cis d e8 fis gis a cis,
+    d16 e fis8 e d \sbOn cis16 e e16.\trill d64 e fis8 cis
+    d16 fis fis16.\trill e64 fis g8 d e16 gis gis16.\trill fis64 gis a8 e \sbOff %5
+    fis d'4 cis8 h a16 g fis g a8
+    h d, cis16 d e8 r d16 e fis g a8
+    r e16 fis g a h8 r cis,16 d e fis g8
+    a32 a16. a8\trill a32 a16. a8\trill d8.\trill cis32 h a8. g16
+    fis32( a16.) h,32( e16.) \appoggiatura d8 cis8.\trill e16 d8.\trill cis32 h a8.\trill g16 %10
+    fis32( a16.) h,32( e16.) \appoggiatura d8 cis4\trill d r
+    r2 d'8\p d,16 e fis g a8
+    r2 d,8 a'16 g fis e d fis
+    e8 a, r4 r2
+    r8 a'16 h cis d e8 r h16 cis d e fis8 %15
+    r a,16 h cis d e8 r gis,16 a h cis d8
+    r a' e d cis16 h a8 r4
+    r2 r8 e'16 d cis h a8
+    r fis'16 e d cis h8 r gis'16 fis e d cis8
+    r a'16 gis fis e d8 r h'16 a gis! fis e8 %20
+    R1*2
+    a8\f a,16 h cis d e8 fis h,16 cis d e fis8
+    gis8.\trill fis32 gis a8 d, cis4 h\trill
+    a8 e'16\p d cis h a8 r2 %25
+    R1
+    d,8 a'16 g! fis e d fis e8 a, r4
+    R1
+    r4 r8 fis'' h, g' r g,
+    a fis' r fis, g e' r e, %30
+    fis d' r4 r2
+    r r8 a16 h cis d e8
+    r h16 cis d e fis8 r a,16 h cis d e8
+    r g,16 a h cis d8 r2
+    r8 e16 d cis h a8 r2 %35
+    R1
+    r8 d16\f e fis g a8 r e16 fis g a h8
+    r cis,16 d e fis g8 a32 a16. a8\trill a32 a16. a8\trill
+    d8.\trill cis32 h a8.\trill g16 fis32( a16.) h,32( e16.) \appoggiatura d8 cis8.\trill e16
+    d8.\trill cis32 h a8.\trill g16 fis32( a16.) h,32( e16.) \appoggiatura d8 cis4\trill %40
+    d\fermataFine r r2
+    R1
+    r4 r8 e'16\p d cis h a8 r4
+    r8 h16 cis dis e fis8 r h,,16 cis dis e fis8
+    g4 r8 g a16 g a8 r a %45
+    h16 a g8 r g e'16 d c8 r4
+    r8 fis,16 g a h c8 d32 d16. d8\trill d32 d16. d8\trill
+    r8 d~ d32 d16. d8\trill r8 e~ e32 e16. e8\trill
+    r8 fis~ fis32 fis16. fis8\trill r2
+    r8 g,16 a h cis d8 e4 r %50
+    r2 r8 a,\f a32 a16. a8\trill
+    a32 a16. a8\trill a32 a16. a8\trill d8.\trill cis32 h a8.\trill g16
+    fis32( a16.) h,32( e16.) \appoggiatura d8 cis8.\trill d16 d4 r
+    r2 r8 h'16\p cis d e fis g
+    a32 a16. a8\trill a,32 a16. a8\trill r2 %55
+    r8 fis16 gis ais h cis8 r4 r8 h
+    h32 h16. h8\trill h32 h16. h8\trill r2
+    r8 d16 e fis g a8 r2
+    r8 e16 d c h a8 r2
+    r8 h e16 d e8 r2 %60
+    R1\fermata \markAriaDaCapo \bar "||" %61 finis
+  }
+}

@@ -482,3 +482,33 @@ A-XbAriaSecundaViola = {
     R1.\fermata \markAriaDaCapo \bar "||" %63 finis
   }
 }
+
+A-XbAriaTertiaViola = {
+  \relative c' {
+    \clef alto
+    \key d \major \time 4/4 \tempoA-XbAriaTertia
+    d8\fE d'4 cis8 h a16 g fis8 e16 d
+    e8 d cis4 d d'~
+    d8 cis4 a8 d,4 cis
+    h8 a gis4 a r
+    R1 %5
+    d'8 d,16 e fis g a8 h cis d fis,
+    g16 a h8 a g fis d r fis
+    g e r gis a e cis a
+    fis' d' cis a fis d cis a
+    d g a g fis d cis a %10
+    d g a a, d4 r
+    R1*11
+    a4\fE a' d,2~
+    d4 cis8 d e d e e,
+    a4 r r2 %25
+    R1*11 %36
+    r4 r8 fis'\fE g e r gis
+    a e cis a fis' d' cis a
+    fis d cis a d g a g
+    fis d cis a d g a a, %40
+    d4\fermataFine r r2
+    R1*19 %60
+    R1\fermata \markAriaDaCapo \bar "||" %61 finis
+  }
+}
