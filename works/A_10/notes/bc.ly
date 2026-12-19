@@ -822,7 +822,7 @@ A-XScenaQuartaContinuo = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \tempoA-XScenaQuarta
-    f2-\markup \remark "staccato" fis~
+    f2-\staccato fis~
     fis g
     es d
     d e
@@ -849,7 +849,7 @@ A-XScenaQuartaContinuo = {
     h c~ %25
     c d
     es4 as g8 as b b,
-    es4 d8 f \mvTr b,2\p-\markup \remark "stendato"
+    es4 d8 f \mvTr b,2\p-\stendato
     a g4 es'
     d2 d %30
     e! f
@@ -930,7 +930,7 @@ A-XScenaQuintaContinuo = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \tempoA-XScenaQuinta
-    f2-\markup \remark "staccato" e
+    f2-\staccato e
     d a
     fis g
     d' e!4 cis
@@ -1713,7 +1713,7 @@ A-XbScenaPrimaContinuo = {
     e cis
     d f %25
     g g?4 f!8 gis!
-    a4 a, \tempoA-XbScenaPrimaB d2-\markup \remark "stendato"
+    a4 a, \tempoA-XbScenaPrimaB d2-\stendato
     fis fis
     g es
     d4 d8 f! b,2 %30
@@ -1773,7 +1773,7 @@ A-XbScenaSecundaContinuo = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \tempoA-XbScenaSecunda
-    f2-\markup \remark "staccato" fis
+    f2-\staccato fis
     d h!
     c f4 fis
     g g, gis'2
@@ -2462,7 +2462,7 @@ A-XbScenaSeptimaContinuo = {
   \relative c {
     \clef bass
     \key c \major \time 4/4 \tempoA-XbScenaSeptima
-    e2\p^\markup \remark "stendato" f
+    e2\p^\stendato f
     dis e4 r
     fis r g r
     e r d2
@@ -2477,8 +2477,8 @@ A-XbScenaSeptimaContinuo = {
     a g fis r
     d r e! r
     f cis d r %15
-    dis2-\markup \remark "stendato" e4 e,
-    a f'8-\markup \remark "staccato" c a2
+    dis2-\stendato e4 e,
+    a f'8-\staccato c a2
     b4 fis' g2
     d h!
     c d %20
@@ -2728,4 +2728,209 @@ A-XbAriaQuartaBassFigures = \figuremode {
   r
   <6 4>4 <5[!] _+>
   r2 %88 finis
+}
+
+A-XbScenaOctavaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaOctava
+    b2 g'
+    e1
+    f2 b
+    c4 c, cis2
+    c h! %5
+    gis1
+    a2 e'
+    fis dis
+    e4 a h a
+    gis2 e %10
+    cis d4 g
+    a a, b2
+    c a
+    d h!
+    c cis %15
+    d1
+    e
+    f2 fis
+    g h,
+    a fis' %20
+    dis1
+    e2 gis
+    a a4 g8 a
+    h4 h, e e8 g \bar "|" %24 finis
+  }
+}
+
+A-XbScenaOctavaBassFigures = \figuremode {
+  r2 <_!>
+  <6>1
+  r
+  <4>4 <3> <6>2
+  <4\+ 2> <6> %5
+  <7 5>1
+  r2 <6 [_!]>
+  <6> <6 [_+]>
+  r \bo <[5\+] 4>4 \bc <[6\\] 4\+>
+  <6>2 <6 [_!]> %10
+  <6>2. <_->4
+  <4> <_+>2.
+  <6 _->2 <5->
+  <6-> <6>
+  <_-> <7- 5 [_!]> %15
+  r1
+  <6[!]>2 <6 5>
+  r <7->
+  <_-> <6\\>
+  r <6> %20
+  <6 [_+]>2 <5>
+  r <6>
+  r <[6\\] 4\+ 2>4 <6>
+  <6 4> <5[+] _+>4 <6>4 %24 finis
+}
+
+A-XbScenaNonaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaNona
+      \set Staff.timeSignature = 4/4
+    \mvTr c1\pE-\stendato
+    d2 e
+    cis d
+    dis e4 h-\staccato
+    c2 e %5
+    f4 r dis r
+    e2-\stendato cis4-\staccatoE r
+    a2-\stendato fis
+    g4 r gis-\staccatoE r
+    a r r8 \mvTr g'!\p-\stendatoE g g %10
+    f4 r r8 dis dis dis
+    r e e e fis\pp fis fis fis
+    r dis dis dis r ais ais ais
+    r h h h \mvTr e2~\f-\staccato
+    e a, %15
+    b2 c4 b!
+    a2 g4 d'
+    es2 h!
+    c cis
+    d a %20
+    b4 d es e
+    f f, h!2
+    c cis
+    d a4 fis'
+    g f e d %25
+    c h a2
+    f' e4 h
+    c2 cis
+    d dis
+    d c %30
+    d e4 e,
+    a2 r\fermata \bar "|." %32 finis
+  }
+}
+
+A-XbScenaNonaBassFigures = \figuremode {
+  r1
+  <6>2 q
+  q1
+  <7 5 [_+]>2. <6 [_!]>4
+  r2 <6> %5
+  r <7 5 [_+]>
+  \bo <[6] 4>4 \bc <[5] _+> <6>2
+  <6 [_!]>2 <7->
+  <_-> <7[!] 5 [_-]>
+  r r8 <4\+ _->4. %10
+  <6>2 r8 <7 5 [_+]>4.
+  r8 <5 4> <\t _+>4 <6\\ 5>2
+  r8 <7 5 [_+]>2 <7 5 [_+]>4.
+  r8 <6 4> <5[+] _+>4 r2
+  <6>2 q %15
+  r <4>4 q
+  <6\\>2 <_->4 <6- [_!]>
+  <[5-]>2 <6>
+  <_-> <7- 5 [_!]>
+  r <6 [_!]> %20
+  r4 <6[-]> <[5-]> <7- 5[-]>
+  <4[-]> <3> <6>2
+  <_-> <7- [_!]>
+  r <6 [_!]>4 <6>
+  <_-> <[4!] 2> <_+> <\t> %25
+  <6> <6\\>2.
+  <7>4 <6\\> <_+> <6[!] [_!]>
+  r2 <6>
+  r <7 5 [_+]>
+  <4\+ 2> <6> %30
+  r <4>4 <_+>
+  r1 %32 finis
+}
+
+A-XbAriaQuintaContinuo = {
+  \relative c {
+    \clef bass
+    \key a \major \time 4/4 \tempoA-XbAriaQuinta
+    \partial 8 r8 a\fE a' gis e a a, cis a
+    d4 dis8 h e fis gis e
+    a, a' gis e a, a' gis e
+    a gis fis e d h e e,
+    a cis'\pE gis e fis, fis' cis a %5
+    h d e gis a a, a' fis
+    gis e fis h, e fis gis e
+    a fis h a gis e dis h
+    e dis cis gis' a fis h h,
+    e\fE e' dis h e e, fis gis %10
+    a cis\pE gis e fis, fis' cis a
+    h d e gis a a, cis a
+    d d' dis, h e fis gis e
+    a fis cis d e e' d cis
+    h a gis e a gis fis cis %15
+    d h e e, a\fE a' cis, a
+    d, d' e, e' fis, fis' gis, gis'
+    a, a' gis e a, a' gis e
+    a gis fis e d h e e,
+    a\fermataFine cis'16\pE h a8 g fis d cis a %20
+    d e fis fis, g e' g e
+    fis gis ais fis h, h' cis cis,
+    d e fis d g? h a a,
+    d\fE d' cis a d, d' h e
+    cis a gis! e a, a' gis fis %25
+    eis fis cis' cis, fis a\pE eis! cis
+    fis gis a fis cis d e gis,
+    a h cis a d h' d, h
+    cis dis eis cis fis e dis! cis
+    his gis cis fis gis4 gis, %30
+    cis2 r\fermata \markAriaDaCapo \bar "||" %31 finis
+  }
+}
+
+A-XbAriaQuintaBassFigures = \figuremode {
+  r8 r4 <[6]>2.
+  <5>8 <6>2..
+  r8 <6> q4. q8 q4
+  r2 q4 <4>8 <_+>
+  r4 <[6]>8 <6\\>4. <[6]>8 <6> %5
+  r2.. <6\\>8
+  <[6]> <6> <7> <7 _+> r2
+  r4 <_+> <6> \bo <[6]>
+  r8 <6>4 \bc <[6]>4. <6 4>8 <5 _+>
+  r4 <[6]>2 <6[!]>4 %10
+  r \bo <[6]>8 <6>4. \bc <[6]>4
+  r <7>8 <6> r2
+  <9>4 <6> <9> <6>
+  r <6>8 q16 <5> r2
+  r8 <6> q4. \bo <[6]>4 \bc q8 %15
+  r4 <6 4>8 <5 _+> r2
+  r8 <6> <5> <6> <5> <6> <5> <6>
+  <[5]> <6> q4. q8 q4
+  r8 <\t>4. <6>4 <4>8 <_+>
+  r4. <\t>8 \bo <[6]>4 <6>8 <7!> %20
+  r2 r8 \bc <[_!]> <6> <6 [_!]>
+  <_+>2. <[6!]>4
+  r2 r8 <6[!]> <6 4> <5 _+>
+  r4 <[6]>2 <6\\>8 <_+>
+  <6>4 <[6]>2 <6\\>4 %25
+  <[6 5]> <6 4>8 <5 _+>4. <[6]>4
+  r2 <6 [_!]>8 <6>4.
+  r2. <6>8 q
+  <_+>2. <\t>4
+  <6\\ [_+]>4. <6\\ 5>8 \bo <[5\+] 4>4 \bc <[\t] _+> %30
+  r1 %31 finis
 }

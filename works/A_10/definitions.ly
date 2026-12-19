@@ -9,6 +9,11 @@ Theres = \role "Theres"
 beedeCammerer = \role "beede Cammerer"
 Beede = \role "beede"
 
+stendato = \markup \remark "stendato"
+stendatoE = \markup \remarkE "stendato"
+staccato = \markup \remark "staccato"
+staccatoE = \markup \remarkE "staccato"
+
 onehalftime = {
   \overrideTimeSignatureSettings
     1/2
@@ -56,6 +61,9 @@ tempoA-XbAriaTertia = \tempoMarkup "Vivace"
 tempoA-XbScenaSexta = \tempoMarkup "Recitativo"
 tempoA-XbScenaSeptima = \tempoMarkup "Recitativo"
 tempoA-XbAriaQuarta = \tempoMarkup "[no tempo]"
+tempoA-XbScenaOctava = \tempoMarkup "Recitativo"
+tempoA-XbScenaNona = \tempoMarkup "Recitativo"
+tempoA-XbAriaQuinta = \tempoMarkup "Largo"
 
 
 \include "notes/vl1.ly"

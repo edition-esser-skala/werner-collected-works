@@ -331,7 +331,7 @@ A-XScenaQuartaViolinoII = {
     \clef treble
     \key c \major \time 4/4 \tempoA-XScenaQuarta
     R1*27 %27
-    r2 \mvTr f\p-\markup \remark "stendato"
+    r2 \mvTr f\p-\stendato
     fis g
     fis f %30
     g a
@@ -534,7 +534,7 @@ A-XbScenaPrimaViolinoII = {
     \clef treble
     \key c \major \time 4/4 \tempoA-XbScenaPrima
     R1*26 %26
-    r2 \tempoA-XbScenaPrimaB \mvTr a'2~\p-\markup \remark "stendato"
+    r2 \tempoA-XbScenaPrimaB \mvTr a'2~\p-\stendato
     a1
     g
     fis4 d'8 a b4 f %30
@@ -794,7 +794,7 @@ A-XbScenaSeptimaViolinoII = {
     r r16 a' cis16. e32 d4 r
     f r c r
     a e f r %15
-    fis2-\markup \remark "stendato" e
+    fis2-\stendato e
     e4 r r2
     R1*20 %37
     R1\fermata \bar "|." %38 finis
@@ -891,5 +891,28 @@ A-XbAriaQuartaViolinoII = {
     r d d16( c) d8 %85
     R2*2
     R2\fermata \markAriaDaCapo \bar "||" %88 finis
+  }
+}
+
+A-XbScenaNonaViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaNona
+    \mvTr e2\p-\markup \remark "stendato, con sordino" g
+    f g
+    a1~
+    a2 g4 r
+    R1 %5
+    r2 fis'4 r
+    a, gis\trill a r
+    r a c2
+    b4 r r2
+    r r8 \mvTr cis\p-\stendato cis cis %10
+    d4 r r8 a a a
+    r a gis gis a\pp dis, dis dis
+    r fis fis fis r e e e
+    r e dis dis e4 r
+    R1*17 %31
+    R1\fermata \bar "|." %32 finis
   }
 }

@@ -324,7 +324,7 @@ A-XScenaQuartaViolinoI = {
     \clef treble
     \key c \major \time 4/4 \tempoA-XScenaQuarta
     R1*27 %27
-    r2 \mvTr d'\p-\markup \remark "stendato"
+    r2 \mvTr d'\p-\stendato
     c b4. c8
     a2 d %30
     c1
@@ -526,7 +526,7 @@ A-XbScenaPrimaViolinoI = {
     \clef treble
     \key c \major \time 4/4 \tempoA-XbScenaPrima
     R1*26 %26
-    r2 \tempoA-XbScenaPrimaB \mvTr d'2~\p-\markup \remark "stendato"
+    r2 \tempoA-XbScenaPrimaB \mvTr d'2~\p-\stendato
     d c
     b4 d2 cis4
     d f8 c d2 %30
@@ -785,7 +785,7 @@ A-XbScenaSeptimaViolinoI = {
     r16 a' cis16. a32 e'16. cis32 e16. cis32 a'4 r
     b r g r
     c, e a, r %15
-    a2.-\markup \remark "stendato" gis4\trill
+    a2.-\stendato gis4\trill
     a r r2
     R1*20 %37
     R1\fermata \bar "|." %38 finis
@@ -883,5 +883,66 @@ A-XbAriaQuartaViolinoI = {
     r h h16( a) h8 %85
     R2*2
     R2\fermata \markAriaDaCapo \bar "||v" %88 finis
+  }
+}
+
+A-XbScenaNonaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaNona
+    \mvTr g'2\p-\markup \remark "stendato, con sordino" c
+    h c
+    e d
+    c h4 r
+    R1 %5
+    r2 a'4 r
+    c, h\trill a r
+    r f' es2
+    d4 r r2
+    r r8 \mvTr e\p-\stendato e e %10
+    a,4 r r8 c c c
+    r h h h r a\pp a a
+    r a a a r g g g
+    r g fis fis e4 r
+    R1*17 %31
+    R1\fermata \bar "|." %32 finis
+  }
+}
+
+A-XbAriaQuintaViolinoSolo = {
+  \relative c' {
+    \clef treble
+    \key a \major \time 4/4 \tempoA-XbAriaQuinta
+    \partial 8 e'8\fE cis32( h) a8 cis'16 h32( e,16.) gis32( d16.) \sbOn cis32( h a16) e16 cis a16. e''32 e16.\trill d64( e)
+    fis32( h,16.) h\trill a64( h) fis'32( a,16.) a\trill gis64( a) \sbOff \tuplet 3/2 8 { gis16 h dis, } e8~ e16 gis h d
+    cis32( h) a8 fis'16 \appoggiatura fis8 e8. d'16 cis32( h) a8 fis16 \appoggiatura fis8 e8. d16
+    cis cis8 cis16 cis cis8 cis16 fis32( h,16.) d32( fis,16.) \appoggiatura a8 gis8.\trill a16
+    a4 r a'~\p a32( e16.) fis32( cis16.) %5
+    d32(\trill cis16.) h32(\trill a16.) gis32(\trill fis16.) e32(\trill d16.) \tuplet 3/2 8 { cis16 h a } a8 r4
+    r2 r16 e''8 e16 e e8 e16
+    e, a'8 a16 fis, h'8 h16 h, h8 h16 h4
+    r2 r4 r8 h\f
+    gis32( fis) e8 gis'16 fis32( h,16.) dis32( a16.) \sbOn gis64( fis e16.) e'16. fis32 \sbOff \appoggiatura e8 d8.\trill e16 %10
+    cis4 r a'~\p a32( e16.) fis32( cis16.)
+    d8 h'32( a16.) gis32( fis16.) e32( d16.) cis64( h a16.) a8 r4
+    fis fis'~ fis8 e16 dis e4
+    r16 a8 a16 a a,8 a16 gis64( fis e16.) e8 r4
+    r2 r4 r8 a'~ %15
+    a32( fis16.) e32(\trill d16.) cis32(\trill h16.) a32(\trill gis16.) a4 \sbOn r16 e'\f e16.\trill d64 e
+    fis16. h,32 h16.\trill a64( h) gis'16. cis,32 cis16.\trill h64( cis) a'16. d,32 d16.\trill cis64( d) h'16. e,32 e16.\trill d64( e) \sbOff
+    cis32( h) a8 fis'16 \appoggiatura fis8 e8. d'16 cis32( h) a8 fis16 \appoggiatura fis8 e8. d16
+    cis cis8 cis16 cis cis8 cis16 fis32( h,16.) d32( fis,16.) \appoggiatura a8 gis8.\trill a16
+    a4\fermataFine r r2 %20
+    r4 a'16\p d,8 cis16 h4 r
+    \sbOn cis16. fis,32 fis16.\trill e64( fis) fis'16. cis32 cis16.\trill \once \slurDashed h64( cis) d16. fis,32 h,8 r4 \sbOff
+    a''!32( fis16.) d32( cis16.) d32( a16.) fis32( d16.) r4 r8 a'\f
+    fis32( e) d8 fis'16 e32( a,16.) cis32( g16.) \appoggiatura g8 fis8.\trill a16 \appoggiatura a8 gis8. h16
+    \appoggiatura h8 a8. cis16 \appoggiatura cis8 h8. d16 cis2 %25
+    gis'32( h,16.) a32( fis'16.) a,8 gis\trill fis4 r16 cis'8\p cis16
+    cis fis,8 eis16 fis8 a~ a32( cis16.) h32( a16.) gis32( fis16.) e32( d16.)
+    cis64( h) a16. a8 r4 r2
+    r16 cis'8 cis16 cis cis8 cis16 a64( gis) fis16. fis8 r4
+    R1 %30
+    R\fermata \markAriaDaCapo \bar "||" %31 finis
   }
 }

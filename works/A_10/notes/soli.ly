@@ -2077,3 +2077,196 @@ A-XbAriaQuartaSoliLyrics = \lyricmode {
   Tods -- ge --
   fahr. %88 finis
 }
+
+A-XbScenaOctavaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaOctava
+    r8^\Haman b d16 d f d h8 h16 h h c d e
+    c8 c r g c c e c
+    a8. a16 a8 f' d r r16 b b a
+    f8 f r4 r8 a e'16 e e f
+    d8 d16 a a a c b g8 g16 g h c d e %5
+    f8. f16 f8 d h h d c
+    a a r a c c e c
+    a8. a16 a8 c h fis a h
+    g16. g32 g16 h c e dis e e8 h r4
+    r8 e h16 c d e c8 c e16 c g b %10
+    a8 a a16 g b a f8 r16 d' b! g g' f
+    d8 d r4 \fC r8^\Mardocheus f, b16 b d f
+    es8. es16 es8 a, c c es! d
+    b b r b d d f es
+    c8. c16 c8 es b8. b16 b8 a %15
+    f f r a f' f f d
+    c8. g16 g8 a b4 r16 d c g
+    a8 a r c es8. es16 es8 d
+    b8. b16 b8 d gis,8 f' f e
+    c c r a d d a c %20
+    h!8. h16 h8 dis fis a, c h
+    g g r h h h e h
+    c8. c16 c8 a dis fis e16([ h)] \tuplet 3/2 8 { c[ h a] }
+    g4 fis\trill e r \bar "|" %24 finis
+  }
+}
+
+A-XbScenaOctavaSoliLyrics = \lyricmode {
+  Nun iſt der Stoltz ge -- ro -- chen den Mar -- do -- che -- us
+  zeig -- te, da Er vor mei -- nen
+  An -- ge -- ſicht ſich nicht zur Er -- de
+  neyg -- te. Der Stab iſt schon ge --
+  bro -- chen, daß Ur -- theil auch er -- gan -- gen, Er ſoll bey funf -- zig %5
+  E -- len hoch an ei -- nen Gal -- gen
+  han -- gen, wie auch die gan -- tze
+  Ju -- den -- ſchafft muß durch die Schwer -- der
+  hin -- ge -- rafft in ei -- nen Tag er -- li -- gen.
+  Auff ſol -- che Arth und Weiß er -- lang ich Ehr und %10
+  Preys und kan deß Men -- ſchen Hertz mit Lieb und Forcht be --
+  ſi -- gen. Ô ey -- tel ſtol -- tzer
+  Hoff -- arts -- geiſt! Seht wie er ſich noch
+  rüh -- met, und ſei -- ne Boß -- heit
+  al -- ler -- meiſt vor je -- der -- man ver -- %15
+  blüe -- met, der Hoch -- muth hat der
+  See ihr Arth, wan ſie in Sturm er --
+  boſ -- ſet, gantz grim -- mig an die
+  Klip -- pen farth, ſich an daß U -- fer
+  ſtoſ -- ſet, zu -- lezt fünd man ein %20
+  läh -- ren Schaum da al -- les ſchon ge --
+  ſtil -- let, ſo iſt der eyt -- le
+  Hoff -- arths -- traum wan ſei -- ne Zeit er --
+  fül -- _ let. %24 finis
+}
+
+A-XbScenaNonaSoli = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaNona
+      \set Staff.timeSignature = 4/4
+    r8^\markup \remark "lamentabile"^\Esther g' c g e8. e16 e8 c'
+    h d f e c4 r8 e
+    a, a e g f8. f16 f8 a
+    c c c h g4 \clef bass r8^\Assverus g,16 h
+    e,8. e16 e4 r8 g g16 g c g %5
+    a16. a32 a8 \clef treble c'4^\markup \remark "lamentuoso"^\Esther r c16 a gis a
+    a8. e16 e4 \clef bass r^\Assverus a,16 a e g
+    f8 f \clef treble r^\markup \remark "lamentuoso"^\Esther a' c c es d
+    b b16 \clef bass d,,^\Assverus g g b g f8 d h'16 h d c
+    a8 a8*1/2\( \clef treble a'\)^\markup \remark "lamentuoso"^\Esther a8 a b4. b8 %10
+    a a f' d c4 r8 a
+    a e r4 dis'\p r8 fis
+    a,4 r g r
+    g( fis8.)\trill e16 e8 \clef bass e,^\markup \remark "ardito"^\Assverus g16 g h g
+    c16. c32 c16 g e g b a f8 f r16 f a f %15
+    d d d f b g e f f8 c r4
+    r8 fis a16 a b c b8 b16 b b f as g
+    es8 es r g g d f g
+    es es r g g8. g16 b8 a
+    f f16 f a a a b c8 f, f16 es g f %20
+    d4 r8 b' g es r16 b' a b
+    b8 f r4 \clef treble r8^\markup \remark "lamentabile"^\Esther g' d'16 d f es
+    c8. c16 c8 es b8. b16 b8 a
+    f f8*1/2\( \clef bass a,\)^\Assverus a16 a a b c8 f, a16 c b! a
+    b8 \clef treble g'^\Esther h16 h d h gis8 gis16 a h h d c %25
+    a8 a16 a d d f e c8 r16 c c c e c
+    a8 a16 a a a a gis h8 h8*1/2\( \clef bass e,,\)^\Assverus g16 g h g
+    e8 e16 e g g c g a16. e32 e16 f g b a e
+    f8 f8*1/2\( \clef treble a'\)^\Esther a16 a f' d c8 r16 a c c c h
+    gis8 gis16 gis gis a h c a8. a16 a8 e %30
+    f a d h a a r4
+    R1\fermata \bar "|." %32 finis
+  }
+}
+
+A-XbScenaNonaSoliLyrics = \lyricmode {
+  Ô Herr, Gott Is -- ra -- el! nun
+  ſtär -- ckhe dei -- ne Magd, daß
+  ſie nit werd mit Angſt be -- ſchwährt er --
+  ſchro -- ckhen und ver -- zagt. Wie was
+  ſe -- he ich! Diß iſt ja mei -- ne %5
+  Kö -- ni -- gin. Ach! mir ent -- fal -- let
+  Hertz und Sinn. Es -- ther mein Ge --
+  lieb -- te! Hier ligt dein todt -- be --
+  trüb -- te. Mein Freun -- din re -- de doch wie iſt dir dan ge --
+  ſche -- hen? Nun wird die Tod -- tes -- %10
+  ſtraff bald ü -- ber mich er --
+  ge -- hen. Ach! Ich
+  ſter -- be
+  ſchon __ da -- hin. Nicht ſo mein lie -- be
+  Kö -- ni -- gin, du ſolſt noch fehr -- ner le -- ben, vor dich iſt %15
+  daß Ge -- ſatz nicht wie vor an -- dre ge -- ben.
+  Diß neh -- me dir zum Zei -- chen, daß ich den Scep -- ter
+  nei -- ge, hie -- mit dir Gnad er --
+  zei -- ge, laß dei -- ne Forcht nun
+  wei -- chen, be -- geh -- re auch zu -- gleich mein hal -- bes Kö -- nig -- %20
+  reich, ich wer -- de dir nichts ver --
+  ſa -- gen. Nun mün -- dern ſich gleich
+  ſanff -- tig -- lich die vor -- ge -- hab -- te
+  Pla -- gen. So mel -- de mir dan frey was dein Ver -- lan -- gen
+  sey? Ich fle -- he un -- ter -- thä -- nig, daß ſich mein Herr und %25
+  Kö -- nig mit Ha -- man ſei -- nen Rath bey mir nicht wol -- te
+  ſchä -- men die Mal -- zeit ein -- zu -- neh -- men. Mein Schö -- ne kan be --
+  feh -- len, ich wer -- de mich gantz wil -- lig -- lich ſambt mein Ge -- treu -- en
+  ſtel -- len. Jezt iſt bey -- na -- he ſchon der hal -- be Theill ge --
+  won -- nen, die -- weil der Kö -- nig ge -- gen mir ſo %30
+  gnä -- dig iſt ge -- ſon -- nen. %31 finis
+}
+
+A-XbAriaQuintaSoli = {
+  \relative c' {
+    \clef treble
+    \key a \major \time 4/4 \autoBeamOff \tempoA-XbAriaQuinta
+    \partial 8 r8 R1*4
+    e'4~ e32([ h16.)] cis32([ gis16.)] a16([ gis)] a4. %5
+    d32([\trill cis16.)] h32([\trill a16.)] gis32([\trill fis16.)] e32([\trill d'16.)] \appoggiatura d8 cis4 cis16([ dis)] dis([ e)]
+    \tuplet 3/2 8 { h([ cis dis)] } e([ cis)] \appoggiatura h8 a8.\trill gis16 gis4 h8 \tuplet 3/2 8 { h16([\trill a h)] }
+    cis8 \tuplet 3/2 8 { cis16([\trill h cis)] } dis8 \tuplet 3/2 8 { dis16([\trill cis dis)] } e4 fis32([ h,16.)] dis32([ a16.)]
+    gis8 h e4~ e32([ cis16.)] h32([\trill a16.)] gis32([\trill fis16.)] e32([\trill dis16.)]
+    e4 r r2 %10
+    e'4~ e32([ h16.)] cis32([ gis16.)] a16([ gis)] a4.
+    d4~ \tuplet 3/2 8 { d16[ e fis] } e32([ d16.)] cis4 e~
+    e8 d16([ cis)] h8 a gis4 h8 \tuplet 3/2 8 { h16([ cis d)] }
+    cis8 h16([ a)] e'8 d16([ cis)] h4 h16([ cis)] cis([ d)]
+    d8 e16([ fis)] \appoggiatura fis8 e8.\trill d16 cis8 e a,4~ %15
+    a32([ fis'16.)] e32([\trill d16.)] cis32([\trill h16.)] a32([\trill gis16.)] a4 r
+    R1*3
+    r2\fermataFine d8. cis32([ h)] a16([ cis)] e([ g)] %20
+    fis8. e16 d8 r h g'16([ fis)] e([ d)] cis([ h)]
+    ais4 fis8 cis' d cis16([ h)] e([ cis)] a([ g)]
+    fis4 d'~ d32([ h16.)] a32([\trill g16.)] fis32([\trill e16.)] d32([\trill cis16.)]
+    d4 r r2
+    R1 %25
+    r2 cis'8 cis gis'64([ fis eis16.)] d!64([ cis h16.)]
+    a8. gis16 fis8 a~ a16[ cis] h32([\trill a16.)] gis32([\trill fis16.)] e16([ d')]
+    \appoggiatura d8 cis4 a8 cis fis, d'32([ cis16.)] h32([\trill a16.)] gis32([\trill fis16.)]
+    eis4 r a4. a8
+    gis4 e'!16([ cis)] dis([ e)] \appoggiatura cis8 his4. cis8 %30
+    cis4 r r2\fermata \markAriaDaCapo \bar "||" %31 finis
+  }
+}
+
+A-XbAriaQuintaSoliLyrics = \lyricmode {
+  La -- ſter -- le -- ben %5
+  dau -- ret, dau -- ret nur ei -- ne,
+  ei -- ne kur -- tze Zeit, kom -- met
+  je -- mand auf die Spuhr iſt die
+  Straf -- fe, Straf -- fe ſchon be --
+  reith. %10
+  La -- ſter -- le -- ben
+  dau -- ret nur ei --
+  ne kur -- tze Zeit, kom -- met
+  je -- mand auf die Spuhr iſt die
+  Straf -- fe ſchon be -- reith, die Straf -- %15
+  fe ſchon be -- reith.
+
+  Tu -- gend blüe -- het %20
+  im -- mer -- forth ob mans auch ver --
+  hönnt, wird ſie doch an je -- nem
+  Orth e -- wig -- lich ge --
+  crönt.
+  %25
+  Tu -- gend blüe -- het
+  im -- mer -- forth ob mans auch ver --
+  hönnt, wird ſie doch an je -- nem
+  Orth e -- wig --
+  lich, e -- wig -- lich ge -- %30
+  crönt. %31 finis
+}

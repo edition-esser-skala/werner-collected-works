@@ -202,7 +202,7 @@ A-XScenaQuartaViola = {
     \clef alto
     \key c \major \time 4/4 \tempoA-XScenaQuarta
     R1*27 %27
-    r2 \mvTr b\p-\markup \remark "stendato"
+    r2 \mvTr b\p-\stendato
     c d4. c8
     d2 b %30
     c1
@@ -374,7 +374,7 @@ A-XbScenaPrimaViola = {
     \clef alto
     \key c \major \time 4/4 \tempoA-XbScenaPrima
     R1*26 %26
-    r2 \tempoA-XbScenaPrimaB \mvTr f2\p-\markup \remark "stendato"
+    r2 \tempoA-XbScenaPrimaB \mvTr f2\p-\stendato
     d es
     d4 b2 g4
     a b8 f' f2 %30
@@ -532,7 +532,7 @@ A-XbScenaSeptimaViola = {
     r8 e' cis a a4 r
     d r g r
     f a, a r %15
-    c2.-\markup \remark "stendato" h4\trill
+    c2.-\stendato h4\trill
     a4 r r2
     R1*20 %37
     R1\fermata \bar "|." %38 finis
@@ -580,5 +580,28 @@ A-XbAriaQuartaViola = {
     d4\fermataFine r
     R2*28 %87
     R2\fermata \markAriaDaCapo \bar "||" %88 finis
+  }
+}
+
+A-XbScenaNonaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XbScenaNona
+    \mvTr c1\pE-\stendato
+    d2 e
+    cis d
+    dis e4 r
+    R1 %5
+    r2 dis4 r
+    e2 cis4 r
+    a2 fis
+    g4 r r2
+    r r8 \mvTr g'!\p-\stendatoE g g %10
+    f4 r r8 dis dis dis
+    r e e e fis\pp fis fis fis
+    r dis dis dis r ais ais ais
+    r h h h e4 r
+    R1*17 %31
+    R1\fermata \bar "|." %32 finis
   }
 }
