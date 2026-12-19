@@ -605,3 +605,30 @@ A-XbScenaNonaViola = {
     R1\fermata \bar "|." %32 finis
   }
 }
+
+A-XbScenaDuodecimaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XbScenaDuodecima
+    R1*35 %35
+    b4 r8 r16 as as4 r
+    g r c r
+    b r as r
+    fis' r g es
+    f fis g g, %40
+    c r8 r16 as' as4 r
+    f a,! b r
+    c r des r
+    h! r c r
+    f fis g f %45
+    e! r a,! r
+    a r b r
+    h r gis r
+    gis r a r
+    f' r8 r16 es es4 r %50
+    cis r c r
+    b r8 r16 as' as4 r
+    g f8 g a4 a,
+    d1\fermata \bar "|." %54 finis
+  }
+}

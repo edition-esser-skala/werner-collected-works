@@ -916,3 +916,30 @@ A-XbScenaNonaViolinoII = {
     R1\fermata \bar "|." %32 finis
   }
 }
+
+A-XbScenaDuodecimaViolinoII = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaDuodecima
+    R1*35 %35
+    r8 r16 f' f8. h,!16 h4 r
+    r16 g-! h!-! d-! f-! d-! h-! d-! g,4 r
+    c r r16 f c16. as32 f8 as
+    c,4 r r16 h! g'16. h32 c4
+    r16 c as16. f32 es8 r c8. d16 h!4\trill %40
+    c16. c32 c16. es32 es16. g32 g16. es32 es16-! c-! c-! as-! r4
+    r16 a'! a8 r16 es' es8 r16 des des8 r32 b b b b16 b
+    as4 r \sbOn r16 f32 as! des16 as32 des f16 des32 f as16 f \sbOff
+    d4 r r16 es-! c-! g-! es-! g-! es-! c-!
+    as4 r r r16 d d16. h!32 %45
+    g'4 r r16 a'!( f16.) c32( a16.) c32( a16.) f32(
+    c4) r r32 b''\ff a g f es d c b a g f es d c b
+    g4 r r8 e''16. h32 gis8 h16. gis32
+    e4 r r16 c''( a) e( c) a( e) c(
+    a4) r8 r16 fis' fis4 r %50
+    g r fis r
+    g r8 r16 h! h4 r
+    r16 a cis8 d, r r2
+    R1\fermata \bar "|." %54 finis
+  }
+}

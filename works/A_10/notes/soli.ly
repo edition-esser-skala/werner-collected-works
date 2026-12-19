@@ -2270,3 +2270,237 @@ A-XbAriaQuintaSoliLyrics = \lyricmode {
   lich, e -- wig -- lich ge -- %30
   crönt. %31 finis
 }
+
+A-XbScenaDecimaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaDecima
+    r8^\Mardocheus a a16 a d fis, g8 g r cis
+    e a, cis a fis fis r fis
+    ais8. ais16 h8 cis d4 r8 fis
+    h, h e h cis cis r4
+    \clef bass r8^\Assverus a a16 a d a fis8 fis8*1/2\( \clef treble a'\)^\Esther a16 a c! h %5
+    g8 g16 g h h cis d d8 a r4
+    \clef bass r8^\Assverus fis, fis16 e g fis d8 d fis16 fis fis h
+    a8. e16 e8 fis g g h a
+    fis fis r d fis8. g16 a8 h
+    g g16 g g g h g e8 r16 e c' a fis g %10
+    g8 d r4 r8 e g16 g g h
+    a8 d, fis16 a c h g8 \clef treble d''^\Esther d16 d e f!
+    e8 h h16 d f e c8 \clef bass a,^\Assverus c16 c g b
+    a8. a16 a8 a a e g a
+    f f16 f f f g a g8. d16 d8 e %15
+    f f g d e e r g
+    c a f a d, d16 d g d f g
+    e8. e16 e8 g f a d, f
+    f c r4 \bar "|" %19 finis
+  }
+}
+
+A-XbScenaDecimaSoliLyrics = \lyricmode {
+  Ô daß ich dich nur kön -- te mit
+  mei -- ner Freun -- din ſprä -- chen! Es
+  möcht ſich ja mein Hertz in
+  tau -- ſend Stuckh zer -- bre -- chen.
+  Glickh zue mein ſchö -- ne Es -- ther! Ô du mein See -- len -- %5
+  trö -- ſter! Wie hat mein Herr ge -- ſchlaf -- fen?
+  Nicht auf daß al -- ler -- böſt, ich mach -- te mir zum
+  Zeit -- ver -- treib in ei -- nen Buech zu
+  ſchaf -- fen, und al -- da fund ich
+  e -- ben wie Mar -- do -- che -- us mich er -- huel -- te bey den %10
+  Le -- ben. Al -- lein nun iſt die
+  Frag, was wur -- de ihm zum Lohn? So vill mir wiſ -- ſend
+  iſt, er true -- ge nichts dar -- von. Sieh Ha -- man komt zu
+  gleg -- ner Zeit, der kan in di -- ſen
+  Sa -- chen mit ſein Ver -- nunfft und Bred -- ſam -- kheit den %15
+  rech -- ten Auß -- ſpruch ma -- chen, als --
+  dan ſoll auch ge -- ſche -- hen, daß ich bey mei -- ner
+  Kö -- ni -- gin zur Mal -- zeit wer -- de
+  ge -- hen. %19 finis
+}
+
+A-XbScenaUndecimaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaUndecima
+    \partial 2 r8^\Haman a a16 a d a b8 b16 b b b d b g8. g16 g8 c
+    a c b \tuplet 3/2 8 { es16[ d c] } b8.[ c16] c4\trill
+    b \clef bass f16^\Assverus f b f d8 d g16 d f g
+    es8 es r g f b b, as'
+    g b c16 as f es es8 b r4 %5
+    \clef "treble_8" r8^\Haman g' c16 c g c as8 as as16 as c as
+    f8 \clef bass b^\Assverus b16 b f as g8 g g16 f as g
+    es8 \clef "treble_8" g^\Haman c16 c c d e!8 e e16 e d c
+    f8 f r16 c c d h!8. h16 h8 d
+    d h g f e e r e' %10
+    gis, h d e f d d16 d f d
+    c4 r8 c g'! g, g a
+    b b b16 d c g a8 a r c
+    d8. d16 h8 d g, h d16 d h g
+    e'8 e r e e h d e %15
+    cis cis16 a cis d e fis d8 d16 d a h c h
+    h8 h r h dis dis fis a,
+    g g r16 h e h c8. c16 c8 a
+    dis fis e^\markup \remark "ariose" e, g4 fis\trill
+    e8 \clef bass g^\Assverus c16 c c g e8 e a16 g a e %20
+    f8 f r16 a a b c8. g16 g8 a
+    b b c g a4 r8 c
+    d,4 r16 b' e, f f8 c \clef "treble_8" r^\markup \remark "lamentuoso"^\Haman c'
+    f8. f16 f8 c a8. a16 a8 a
+    c c es d h!8. h16 h4 %25
+    r8 g c16 c es c a!8 a a16 a g a
+    f8 r16 a a a a d c8 c16 a c c c h
+    gis8. gis16 gis4 r8 a c16 c h a
+    dis8 r16 fis e h c e e8. h16 h4 \bar "|" %29 finis
+  }
+}
+
+A-XbScenaUndecimaSoliLyrics = \lyricmode {
+  Mein Her -- ſcher ſol -- le
+  le -- ben, die Göt -- ter müeſ -- ſten oh -- ne Zahl die
+  Jah -- re hier -- zue ge -- _
+  ben. Ha -- man ſa -- ge an! wie ſoll man di -- ſen
+  eh -- ren? dem ſelbſt der Kö -- nig
+  will die grö -- ſte Gnad be -- ſche -- ren. %5
+  Diß zih -- let un -- fahl -- bar ſchon wi -- de -- rumb auf
+  mich. Gib dei -- ne Mei -- nung dar, wa -- rumb be -- ſinn -- ſtu
+  dich? Man ſol -- le al -- ſo gleich daß bö -- ſte Pferd be --
+  rei -- then, und mit den Pur -- pur -- rockh den --
+  ſel -- bi -- gen ge -- klei -- den, die %10
+  Cronn auf ſei -- nen Haubt ſey ih -- me auch er --
+  laubt, der grö -- ſte Fürſt und
+  Herr mues ihm aufs präch -- tigſt züh -- ren, und
+  in der Statt um -- her wie ei -- nen Kö -- nig
+  füh -- ren. Dem Volckh ſoll er ver -- %15
+  mel -- den an all und je -- den Or -- then mit hell und kla -- ren
+  Wor -- then, ſo muß man di -- ſen
+  eh -- ren, dem ſelbſt der Kö -- nig will die
+  höch -- ſte Ehr ge -- weh -- _
+  ren. Wol -- lan! hier iſt der Man, dem ſol -- che Ehr ge -- %20
+  büh -- ret, du a -- ber nihm in acht, daß
+  al -- les wohl -- be -- dacht von
+  dir werd auß -- ge -- füh -- ret! Ô
+  Him -- mel hilff was hö -- re ich, diß
+  iſt ein ſcharf -- fer Her -- tzens -- ſtich, %25
+  ich glaubt daß di -- ſe Ehr vor mich be -- ſtim -- met
+  wär, nun a -- ber mus ich hö -- ren, daß es mein ärg -- ſten
+  Feund be -- trüfft, wo ich den Kö -- nig
+  ſelbſt zu ſein Ver -- der -- ben an -- ge -- ſtüfft. %29 finis
+}
+
+A-XbScenaDuodecimaSoli = {
+  \relative c' {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaDuodecima
+    r4^\Assverus g16 g c g e8 e e16 f g a
+    f8 f8*1/2\( \clef treble c''\)^\Esther c16 c f c d8 d a16 b c d
+    b8 b16 b b b d b g8 g16 g g b! a b
+    b8 f r4 r8 f b!16 b b c
+    d8 d d16 d f es c8 c16 c a a e! g %5
+    f8 f8*1/2\( \clef bass a,\)^\Assverus a16 a f a b8 b16 b b f g as
+    g8 g r16 g g a h8. h16 h8 f
+    as8 as as g es \once \phrasingSlurDashed es8*1/2\( \clef "treble_8" g\)^\Haman es'16 es es c
+    as8 as16 as as as c as f8 b d16 d f as,!
+    g8 g8*1/2\( \clef bass es\)^\Assverus g16 g b g c8 c,8*1/2\( \clef treble g''^\)^\Esther b16 b des c %10
+    a!8 a \clef "treble_8" r^\Haman c, b b b16 b d b
+    g8 g \clef treble r8^\Esther d'' es8. c16 c8 g
+    as4 r8 c c g r4
+    \clef bass g,8.^\Assverus g16 c8 g e e g16 g b a
+    f8 f8*1/2\( \clef treble a'\)^\Esther a8 h! c!8. c16 c8 a %15
+    dis dis fis a, g g16 \clef "treble_8" h,^\Haman d d f e
+    c8 c16 \clef bass g^\Assverus e g b a f8 f \clef treble c''16^\Esther c f c
+    a8 a16 \clef "treble_8" d,^\Haman d a a \clef treble a'^\Esther c8^\critnote c es d
+    b b16 \clef "treble_8" d,^\Haman g, g g fis a8 a \clef bass b^\markup \remark "furioso" ^\Assverus f
+    r f16 a c f, a f d8 d8*1/2\( \clef treble f'\)^\Esther b16 b b c %20
+    d8 d d16 d d e cis8 cis16 e g, g b a
+    f8 f16 a a a a b c8 c r16 a c a
+    g8 b d b gis h d16 d f e
+    c8 c \clef bass a,^\markup \remark "furioso"^\Assverus c c16 g! g a b b c g
+    a8 a g16 d f g e8 e16 c e f g a %25
+    b8. b16 b8 g cis g b! a
+    f f8*1/2\( \clef treble a'\)^\Esther d16 d d e f8 f16 c! a c es d
+    b8 b8*1/2\( \clef bass f,\)^\Assverus f16 f b f g8 g h16 g d f
+    e8 e8*1/2\( \clef treble g'\)^\Esther c16 c c d e8 h d16 d c h
+    c8 e a,16 a d a h8 h \clef bass r16 e,,^\Assverus gis h %30
+    a8. e16 e8 f g g f e
+    f d b'16 g f d d8 a r4
+    \clef "treble_8" r8^\Mardocheus f' b16 b b c d8 d16 d d d h g
+    es'8 es c16 c a f d'8 d16 b b b d b
+    g8 g es'16 c a b b8 f r4 %35
+    \fC r^\markup \remark "desperato"^\Haman d' r d16 d f d
+    h!8. h16 h4 r8 c c16 c c d
+    e! e e f g g, b as f8 f r as
+    c c c16 c es c h!8 h r c
+    as4 r16 es' h! c c8 g r4 %40
+    r2 r4 c16 c es c
+    a!16. a32 a8 c16 c es f des16. des32 des8 f b,
+    r es16. c32 as16 c as es f8 f r4
+    r8 d'!16 d f8 es c16. c32 c8 es! g,
+    r as'16. f32 es16. c32 h!16 c c8. g16 g4 %45
+    r8 g c16 c e c f8. f,16 f4
+    r8 f'16 c a c f, a d,8^\critnote d r4
+    r8 g d' e16 f e8. h!16 h4
+    r8 e16 h gis h e, gis c,8 c r4
+    r c' r es8 es %50
+    r g, b g fis16 fis fis a c d es fis,!
+    g8 g d'4 r f!8. gis,16
+    a4 r16 d cis d d8. a16 a4
+    R1\fermata \bar "|." %54 finis
+  }
+}
+
+A-XbScenaDuodecimaSoliLyrics = \lyricmode {
+  Es -- ther mei -- ne Freud laß dich von mir um --
+  fan -- gen! Nun wei -- chet al -- les Leyd, die -- weill mein Herr ſich
+  zei -- get gantz wil -- lig und ge -- ney -- get nach ſei -- ner Magd Ver --
+  lan -- gen. Al -- lein wie ich ver --
+  merckh ſo kom -- met e -- ben Ha -- man zu uns an -- her ge -- %5
+  gan -- gen. Wie iſt mit Mar -- do -- che -- o der Tri -- umph ab -- ge --
+  laſ -- ſen? Hat wohl auch in der That mein
+  Wil -- len ein -- ge -- trof -- fen? Ja höch -- ſter Herr und
+  Kö -- nig! Daß Volckh er -- zeig -- te ſich vor ihm gantz un -- ter --
+  thä -- nig. So wird die Treu ge -- crö -- net. Und Falſch -- heit auß -- ge -- %10
+  hön -- net. Mein Hertz will mir nichts gut -- tes
+  ſa -- gen. Nun iſt be -- que -- me
+  Zeit zu kla -- gen.
+  Es -- ther ſa -- ge an, was iſt wohl dein Be --
+  geh -- ren? Mein Kö -- nig zöhr -- ne nicht, ich %15
+  muß mich höchſt be -- ſchwä -- ren. Ô Kö -- ni -- gin halt
+  in -- nen! Solſt du dich ſo er -- khün -- nen? Ha -- man di -- ſer
+  Böß -- "wicht …" Ach re -- de nicht! "… hat" dich mit Lüſt ge --
+  fan -- gen. Sonst werd ich gwiß ge -- han -- gen. Schwei -- ge!
+  dei -- ner Frau Re -- spect er -- zei -- ge! Er hat mein lie -- bes %20
+  Volkh die Ju -- den -- ſchafft ver -- lo -- gen, den Ma -- je -- stæt be --
+  tro -- gen, als wä -- ren ſie Re -- bel -- len, und thät -- ten
+  dir mit Un -- ge -- bühr nach Cron und Scep -- ter
+  ſtel -- len. Wie was hö -- re ich, ſolſt du ſo un -- ver --
+  ſchamt den Kö -- nig hin -- ter -- ge -- hen, und mei -- ne Gna -- den %25
+  ins -- ge -- ſambt ſo la -- ſter -- hafft ver --
+  ſchmä -- hen? Er ließ ein ho -- hen Gal -- gen dem Mar -- do -- che -- o
+  bau -- en. Der ſoll ein Luſt -- haus ſeyn wo er ſich mag be --
+  ſchau -- en. Die gan -- tze Ju -- den -- gmein wolt er in ei -- nen
+  Tag er -- wür -- gen und ver -- ſchar -- ren. Zu mehr und %30
+  größ -- rer Peyn ſoll al -- le di -- ſe
+  Plag ſein Freund -- ſchafft nun er -- fah -- ren.
+  Der Kö -- nig ur -- theilt weiß -- lich, weil er mit ſei -- nen
+  Gſchlecht ver -- ſucht zu ſein da -- ro -- ben, ſo wird er nur mit
+  Recht bey funff -- zig Elln er -- ho -- ben. %35
+  Wie, träu -- me o -- der
+  wa -- che ich? Ich als ein Jo -- vis
+  Sohn, ein mäch -- tig groſ -- ſer Glickhs -- ge -- bie -- ther, ein
+  Her -- ſcher vil -- ler Men -- ſchen -- gmie -- ther, ſoll
+  nun zum Schau -- ſpill wer -- den? %40
+  Plu -- to ſchwar -- zer
+  Höl -- len -- hund! Kom -- me gleich zu di -- ſer Stund, raf -- fe
+  raf -- fe mich von Kreys der Er -- den.
+  Clo -- tho ſchneid den Fa -- den ab, ſtür -- tze
+  ſtür -- tze mich doch in daß küh -- le Grab. %45
+  Wo ſeynd dan al -- le Don -- ner -- keul?
+  daß ſie mich zu Bo -- den ſchla -- gen.
+  Iſt dan kein ver -- giff -- ter Pfeil,
+  der mich könt in Ab -- grund ja -- gen?
+  Todt! Teuf -- fel! %50
+  und Höl -- len -- ra -- chen, thut mit mir ein En -- de
+  ma -- chen! Ach! ach die
+  Schmach iſt ü -- ber al -- le Rach. %53 finis
+}

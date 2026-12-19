@@ -22,7 +22,7 @@ toe: |
                    also to most of the remaining arias (no.~3, 7, 12, 18, 21, 23, 26; but not for no.~10 and~29),
                    where it plays unison with bc whenever the voice pauses
                    during the first section;
-                   and to accompagnatos (no. 28), where
+                   and to accompagnatos (no. 28, 32), where
                    it plays unison with bc.
                    Moreover, a vla part has been added to the chorus (no. ),
                    where it plays unison with T. \\
@@ -30,6 +30,8 @@ toe: |
   13 & 22 & B & 4th \quarterNote\ in \B1: g8–g8 \\
   15 & 63 & vl 1 & grace note added by editor \\
   19 & 11 & vl 1 & 11th \sixteenthNote\ in \B1: c″16. \\
+  32 & 18 & Esther & rhythm of 2nd \halfNote\ in \B1: 4×\sixteenthNote \\
+     & 47 & Haman & 3rd \quarterNote\ in \B1 2 × d+f8 \\
 parts:
 commentary: |
   \includepdf[pages=-,link=false,pagecommand={}]{../works/A_10/appendix.pdf}

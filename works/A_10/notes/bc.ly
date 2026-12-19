@@ -2934,3 +2934,237 @@ A-XbAriaQuintaBassFigures = \figuremode {
   <6\\ [_+]>4. <6\\ 5>8 \bo <[5\+] 4>4 \bc <[\t] _+> %30
   r1 %31 finis
 }
+
+A-XbScenaDecimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaDecima
+    d2 e
+    cis d
+    cis h
+    g' fis4 fis8 a
+    d,2 c! %5
+    h a4 a'
+    ais,2 h
+    cis cis
+    d c
+    h c %10
+    d4 dis e2
+    fis h,
+    gis a4 e'
+    f2 cis
+    d h %15
+    h c
+    a b4 h
+    c2 a4 b
+    c cis \bar "|" %19 finis
+  }
+}
+
+A-XbScenaDecimaBassFigures = \figuremode {
+  <_+>2 <6\\>
+  <6> <_+>
+  <6\\> <[5\+]>
+  <7>4 <6> <[5\+] _+>4 <6 _!>8 <_+>
+  q2 <4\+ 2> %5
+  <6> <4>4 <_+>
+  <6 [_+]>2 <[5\+]>
+  <6[!]> <5>
+  <_+> <4\+ 2>
+  <6>1 %10
+  <4>4 <6 3[+]>2.
+  <6[!]>2 <6>
+  q2. <6 [_!]>4
+  r2 <6>
+  r q %15
+  <5>1
+  <6>2. q4
+  r2 q
+  <4>4 <6 3> %19 finis
+}
+
+A-XbScenaUndecimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaUndecima
+    \partial 2 d2 d es~
+    es4 d8 es f4 f,
+    b2 h
+    c d
+    es4 as b b, %5
+    e!2 c
+    d h!
+    c b
+    a d
+    h! c %10
+    h gis
+    a e'
+    e f
+    h,!1
+    c2 gis' %15
+    g fis
+    g fis
+    e a~
+    a4 g8^\markup \remark "ariose" a h4 h,
+    c2 cis %20
+    d e
+    e f4 a,
+    b2 c4 b
+    as2 fis
+    fis' f %25
+    es cis
+    d dis
+    d c
+    h4 g8 a h4 h' \bar "|" %29 finis
+  }
+}
+
+A-XbScenaUndecimaBassFigures = \figuremode {
+  <_+>2 <6- 3[!]> <[5-]>
+  <4 2>4 \bo <[6-]>8 \bc <[5-]> <4[-]>4 <3>
+  r2 <6>
+  <_-> <6->
+  \bo <[5-]>4 \bc q <4-> <3> %5
+  <6>2 <6- _->
+  <6-> <6>
+  <_-> <4! 2>
+  <6> <6!>
+  <6>1 %10
+  <6\\>2 <7 5>
+  r <6 [_!]>
+  <5->1
+  <6>
+  r2 <6> %15
+  <[4\+] 2> <6>
+  r <6\\>
+  r1
+  <4\+ 2>4 <6> \bo <[6] 4> \bc <[5\+] _+>
+  r2 <6> %20
+  r <6[!]>
+  <5->2. <6>4
+  r2 <4>4 <[4]>
+  <6>2 <7- 5 [_!]>
+  <7- 5> <4! _-> %25
+  <6> <6[!] [_!]>
+  r <7[!] 5 [_+]>
+  <4\+ 2> <6>
+  <[5\+] _+>4 <6> \bo <[5\+] 4> \bc <[\t] _+> %29 finis
+}
+
+A-XbScenaDuodecimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaDuodecima
+    e2 cis
+    a fis'
+    g es
+    f4 f, b2
+    h c4 cis %5
+    d2 d
+    es d
+    h! c
+    c d
+    es e %10
+    es d
+    h! c
+    f4 fis g f
+    e!2 cis
+    d dis~ %15
+    dis e4 h
+    e2 a,
+    fis'~ fis
+    g4 es d b
+    a2 b %20
+    h e
+    d c
+    b h
+    a e'
+    f4 h,! c2 %25
+    cis1
+    d2 a
+    d h!
+    c gis
+    a4 f' e d %30
+    cis2~ cis
+    d4 g a a,
+    d2 h!
+    c4 a b2
+    es f4 f, %35
+    b r8 r16 as as4 r
+    g r c r
+    b r as r
+    fis' r g es
+    f fis g g, %40
+    c r8 r16 as' as4 r
+    f a,! b r
+    c r des r
+    h! r c r
+    f fis g f %45
+    e! r a,! r
+    a r b r
+    h r gis r
+    gis r a r
+    f' r8 r16 es es4 r %50
+    cis r c r
+    b r8 r16 as' as4 r
+    g f8 g a4 a,
+    d1\fermata \bar "|." %54 finis
+  }
+}
+
+A-XbScenaDuodecimaBassFigures = \figuremode {
+  <6>2 q
+  <6 _!> <6>
+  <_-> <[5-]>
+  <4[-]>4 <3>2.
+  <6>2 <_->4 <6 [_!]> %5
+  r2 <6->
+  <[5-]> <6!>
+  <7- 5> <_->
+  <6- [_-]> <6->
+  <[5-]> <6> %10
+  <4! 2> <6->
+  <6> <_->
+  q4 <7- 5 [_!]> <4> <4!>
+  <6>2 q
+  r <7 5 [_+]> %15
+  r2. <6 [_!]>4
+  <6>2 q
+  q <7- 5>
+  <_->4 <7>8 <6\\> <_+>4 <5[!]>
+  <6>1 %20
+  q2 <6\\>
+  r <4\+ _->
+  <6> <6\\>
+  r <6 [_!]>
+  r4 <6>2. %25
+  <7- 5>1
+  r2 <6 [_!]>
+  <6-> <6>
+  r q
+  r4 <7>8 <6> <_+>4 <4\+ 2> %30
+  <6>2 <5[!]>
+  r4 <_-> <4> <_+>
+  <6->2 <6>
+  <_->4 <6>2.
+  <[5-]>2 <4[-]>4 <3> %35
+  r4.. <4 2!>16 <\t \t>2
+  <7 _!> <_->
+  <4! 2> <6>
+  <7- 5> <_!>4 <6>
+  <_-> <7- 5 [_!]> <6- 4> <5 _!> %40
+  <_->4.. <5[-]>16 r2
+  <_!>4 <6 5-> <_->2
+  <6- _-> <[5-]>
+  <7- 5 [_!]> <_->
+  q4 <7- 5 [_!]> <4> <4!> %45
+  <6>2 q
+  <\t>1
+  <6>2 <6 [_!]>
+  <\t>1
+  <5>4.. <4 2\+>16 <\t \t>2 %50
+  <7- 5 [_!]> <4\+ _->
+  <6>4.. <4 2!>16 <\t \t>2
+  <4\+ 2>4 <6>8 <[_-]> <4>4 <_+>
+  r1 %54 finis
+}

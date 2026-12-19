@@ -946,3 +946,30 @@ A-XbAriaQuintaViolinoSolo = {
     R\fermata \markAriaDaCapo \bar "||" %31 finis
   }
 }
+
+A-XbScenaDuodecimaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaDuodecima
+    R1*35 %35
+    r8 r16 b'' b8. d,16 d4 r
+    r16 h!-! d-! f-! as-! h-! d-! f,-! es4 r
+    e r r16 as f16. c32 as8 f
+    es4 r r16 g h!16. d32 g4
+    r16 as f16. as32 c,8 r es,8. f16 d4\trill %40
+    c16. es32 es16. g32 g16. b32 b16. c32 c16-! as-! es-! c-! r4
+    r16 f' f8 r16 c' c8 r16 f, f8 r32 des des des des16 des
+    es4 r \sbOn r16 as,32 des f16 des32 f as16 f32 as des16 as \sbOff
+    f4 r r16 c'-! g-! es-! c-! g-! es-! c-!
+    as4 r r r16 h'! h16. d32 %45
+    c4 r r16 c'( a!16.) f32( c16.) f32( c16.) a32(
+    f4) r r32 b'\ff a g f es d c b a g f es d c b
+    g4 r r8 h''16. gis32 e8 gis16. e32
+    h4 r r16 c'( a) e( c) a( e) c(
+    a4) r8 r16 a' a4 r %50
+    b r a r
+    d, r8 r16 f' f4 r
+    r16 cis e8 a r r2
+    R1\fermata \bar "|." %54 finis
+  }
+}
