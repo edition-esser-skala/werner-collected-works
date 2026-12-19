@@ -512,3 +512,73 @@ A-XbAriaTertiaViola = {
     R1\fermata \markAriaDaCapo \bar "||" %61 finis
   }
 }
+
+A-XbScenaSeptimaViola = {
+  \relative c' {
+    \clef alto
+    \key c \major \time 4/4 \tempoA-XbScenaSeptima
+    h2\pE^\markup \remark "stendato, con sordino" h
+    fis' h,4 r
+    r2^\senzaSord r8 g h g
+    e'4 r f2
+    e a,4 r %5
+    f' r f r
+    c r d r
+    r f r8 d d4
+    r8 h h h c4 r
+    a r a b8 d %10
+    cis4 r a r
+    a r g r
+    r8 e' cis a a4 r
+    d r g r
+    f a, a r %15
+    c2.-\markup \remark "stendato" h4\trill
+    a4 r r2
+    R1*20 %37
+    R1\fermata \bar "|." %38 finis
+  }
+}
+
+A-XbAriaQuartaViola = {
+  \relative c' {
+    \clef alto
+    \twofourtime \key d \minor \time 2/4 \tempoA-XbAriaQuarta
+    \partial 8 r8 r d\fE d( cis)
+    r d d( cis)
+    r b' b( a)
+    r g g( f)
+    r e e( d) %5
+    r cis cis a
+    r d r gis,
+    r a a( h)
+    r cis cis( d)
+    r a\p a( h) %10
+    r cis cis( d)
+    r a\f a'( g)
+    r f f( e)
+    r d b' f
+    g b a a, %15
+    d a d,4
+    R2*15 %31
+    r8 f'\fE f( g)
+    r a a( b)
+    r a \once \slurDashed a( g)
+    f b c c, %35
+    f,4 r
+    R2*11 %47
+    r8 d''\fE d( c!)
+    r b b( a)
+    r g g( f) %50
+    r e e( d)
+    r cis cis( d)
+    r a\p a( h)
+    r cis cis( d)
+    r a\f a'( g) %55
+    r f f( e)
+    r d b' f
+    g b a a,
+    d4\fermataFine r
+    R2*28 %87
+    R2\fermata \markAriaDaCapo \bar "||" %88 finis
+  }
+}

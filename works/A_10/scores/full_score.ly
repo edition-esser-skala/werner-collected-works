@@ -946,14 +946,143 @@
   %     \midi { \tempo 4 = 70 }
   %   }
   % }
+  % \bookpart {
+  %   \section "23" "Aria tertia"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #22
+  %     system-system-spacing.minimum-distance = #22
+  %     systems-per-page = #3
+  %     system-count = #20
+  %     indent = 1.5\cm
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup <<
+  %         \new GrandStaff \with { \smallGroupDistance } <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XbAriaTertiaViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XbAriaTertiaViolinoII
+  %           }
+  %         >>
+  %       >>
+  %       \new ChoirStaff <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "Aſsverus"
+  %           \new Voice = "Soli" { \dynamicUp \A-XbAriaTertiaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli \A-XbAriaTertiaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = \markup \center-column { "[vla]" "bc" }
+  %           % \transpose c c,
+  %           \A-XbAriaTertiaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XbAriaTertiaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 105 }
+  %   }
+  % }
+  % \bookpart {
+  %   \section "24" "Scena sexta"
+  %   \addTocEntry
+  %   \paper {
+  %     system-system-spacing.basic-distance = #21
+  %     system-system-spacing.minimum-distance = #21
+  %     systems-per-page = #5
+  %     system-count = #12
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new ChoirStaff \with { \smallGroupDistance } <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "soli"
+  %           \new Voice = "Soli" { \dynamicUp \A-XbScenaSextaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli\A-XbScenaSextaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "bc"
+  %           % \transpose "c c,
+  %           \A-XbScenaSextaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XbScenaSextaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 70 }
+  %   }
+  % }
+  % \bookpart {
+  %   \section "25" "Scena septima"
+  %   \addTocEntry
+  %   \paper {
+  %     top-system-spacing.basic-distance = #10
+  %     top-system-spacing.minimum-distance = #10
+  %     top-markup-spacing.basic-distance = #0
+  %     top-markup-spacing.minimum-distance = #0
+  %     markup-system-spacing.basic-distance = #10
+  %     markup-system-spacing.minimum-distance = #10
+  %     system-system-spacing.basic-distance = #17
+  %     system-system-spacing.minimum-distance = #17
+  %     systems-per-page = #3
+  %     system-count = #14
+  %   }
+  %   \score { %\articulate
+  %     <<
+  %       \new StaffGroup \with { \setGroupDistance #11 #11 } <<
+  %         \new GrandStaff \with { \setGroupDistance #11 #11 } <<
+  %           \set GrandStaff.instrumentName = "vl"
+  %           \new Staff {
+  %             \set Staff.instrumentName = "1"
+  %             \A-XbScenaSeptimaViolinoI
+  %           }
+  %           \new Staff {
+  %             \set Staff.instrumentName = "2"
+  %             \A-XbScenaSeptimaViolinoII
+  %           }
+  %         >>
+  %         \new Staff {
+  %           \set Staff.instrumentName = "vla"
+  %           \A-XbScenaSeptimaViola
+  %         }
+  %       >>
+  %       \new ChoirStaff \with { \setGroupDistance #12 #13 } <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "soli"
+  %           \new Voice = "Soli" { \dynamicUp \A-XbScenaSeptimaSoli }
+  %         }
+  %         \new Lyrics \lyricsto Soli \A-XbScenaSeptimaSoliLyrics
+  %       >>
+  %       \new StaffGroup <<
+  %         \new Staff {
+  %           \set Staff.instrumentName = "bc"
+  %           % \transpose c c,
+  %           \A-XbScenaSeptimaContinuo
+  %         }
+  %       >>
+  %       \new FiguredBass { \A-XbScenaSeptimaBassFigures }
+  %     >>
+  %     \layout { }
+  %     \midi { \tempo 4 = 70 }
+  %   }
+  % }
   \bookpart {
-    \section "23" "Aria tertia"
+    \section "26" "Aria quarta"
     \addTocEntry
     \paper {
       system-system-spacing.basic-distance = #22
       system-system-spacing.minimum-distance = #22
       systems-per-page = #3
-      system-count = #20
       indent = 1.5\cm
     }
     \score { %\articulate
@@ -963,32 +1092,32 @@
             \set GrandStaff.instrumentName = "vl"
             \new Staff {
               \set Staff.instrumentName = "1"
-              \A-XbAriaTertiaViolinoI
+              \A-XbAriaQuartaViolinoI
             }
             \new Staff {
               \set Staff.instrumentName = "2"
-              \A-XbAriaTertiaViolinoII
+              \A-XbAriaQuartaViolinoII
             }
           >>
         >>
         \new ChoirStaff <<
           \new Staff {
-            \set Staff.instrumentName = "Aſsverus"
-            \new Voice = "Soli" { \dynamicUp \A-XbAriaTertiaSoli }
+            \set Staff.instrumentName = "Mardocheus"
+            \new Voice = "Soli" { \dynamicUp \A-XbAriaQuartaSoli }
           }
-          \new Lyrics \lyricsto Soli \A-XbAriaTertiaSoliLyrics
+          \new Lyrics \lyricsto Soli \A-XbAriaQuartaSoliLyrics
         >>
         \new StaffGroup <<
           \new Staff {
             \set Staff.instrumentName = \markup \center-column { "[vla]" "bc" }
             % \transpose c c,
-            \A-XbAriaTertiaContinuo
+            \A-XbAriaQuartaContinuo
           }
         >>
-        \new FiguredBass { \A-XbAriaTertiaBassFigures }
+        \new FiguredBass { \A-XbAriaQuartaBassFigures }
       >>
       \layout { }
-      \midi { \tempo 4 = 105 }
+      \midi { \tempo 4 = 70 }
     }
   }
 }

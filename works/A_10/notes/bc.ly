@@ -2384,3 +2384,348 @@ A-XbAriaTertiaBassFigures = \figuremode {
   r <5>8 <6> q4 q %60
   <4> <_+>2. %61 finis
 }
+
+A-XbScenaSextaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaSexta
+      \set Staff.timeSignature = 4/4
+    h2 e
+    cis1
+    cis2 c4 h
+    c2 d4 a
+    \time 2/4 \markTimeSig #'(2 4) h2 %5
+    \time 4/4 \markTimeSig #'(4 4) c ais
+    h4 e fis fis,
+    << { g' f } \\ { g,2 } >> e'
+    f4 fis dis2
+    h cis %10
+    c b4 cis
+    d d, dis'2
+    e fis~
+    fis g4 f
+    \time 2/4 \markTimeSig #'(2 4) e cis %15
+    \time 4/4 \markTimeSig #'(4 4) d cis h2~
+    h e4 cis
+    d2 h
+    ais h4 e
+    fis cis dis2 %20
+    h c4 e
+    f2 fis
+    g4 g, cis2
+    cis fis
+    g c, %25
+    d4 c h2
+    c d4 dis
+    e e, a g'!
+    f e d b
+    a fis' dis2 %30
+    e4 a8 ais h4 h, \bar "|" %31 finis
+  }
+}
+
+A-XbScenaSextaBassFigures = \figuremode {
+  <6>2 q
+  q1
+  <5>2 <4\+ 2>4 <6>
+  r2 <4>4 <6\\>
+  q2 %5
+  <6> <7[!] 5 [_+]>
+  \bo <[5\+]> <5\+ 4>4 \bc <[\t] _+>
+  r <2> <6>2
+  r4 <5> \bo <6 [_+]>2
+  \bc <6 [_!]> <6> %10
+  <4\+ 2> <6>4 <7- 5>
+  <4> <_+> <6 [_+]>2
+  r <6>
+  <5>2. <2>4
+  <6> q %15
+  <_+> <6\\> <[5\+]>2
+  <6> q4 q
+  <_+>2 <5\+>
+  <6\\ [_+]> <[5\+]>
+  <[5\+] 4>4 <6\\> <6 [_+]>2 %20
+  <6 _!>2. <6>4
+  r2 <7- 5>
+  <4>4 <3> <6>2
+  <5> <6>
+  r1 %25
+  <4>4 <4\+ 2> <6\\>2
+  <6>2. <7 5 [_+]>4
+  <4> <_+>2 <4\+ 2>4
+  <6> <6\\ 5->2 <7>8 <6\\>
+  <_+>4 <6> <7 5 [_+]>2 %30
+  r4. <7[!] 5 [_+]>8 \bo <[5\+] 4>4 \bc <[\t] _+> %31 finis
+}
+
+A-XbScenaSeptimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaSeptima
+    e2\p^\markup \remark "stendato" f
+    dis e4 r
+    fis r g r
+    e r d2
+    e4 cis d r %5
+    a r b r
+    a r g r
+    d' r h! r
+    h r c r
+    cis r d b %10
+    a r cis r
+    d r g r
+    a g fis r
+    d r e! r
+    f cis d r %15
+    dis2-\markup \remark "stendato" e4 e,
+    a f'8-\markup \remark "staccato" c a2
+    b4 fis' g2
+    d h!
+    c d %20
+    es as
+    b4 b, es2
+    d4 h! c2
+    cis d
+    e f4 es %25
+    d2 cis
+    d e
+    e f4 es
+    d2 a
+    b h %30
+    h e
+    dis e
+    a h4 h,
+    c2 d
+    h! h %35
+    c4 e cis d
+    e2 f4 b,
+    c c, f2\fermata \bar "|." %38 finis
+  }
+}
+
+A-XbScenaSeptimaBassFigures = \figuremode {
+  r2 <6 4 2\+>
+  <7 5 [_+]> <[_!]>
+  <6>1
+  q2 <7>4 <6>
+  <6\\> <7- 5>2. %5
+  <6 [_!]>1
+  <6\\>2 <_->
+  <6- [_!]> <6>
+  <5>1
+  <6>2. <7>8 <6\\> %10
+  <_+>2 <6>
+  r <_->
+  <4>4 <4\+> <6>2
+  <6- _!> <6>
+  r4 <6>2. %15
+  <7 5 [_+]>2 <6 4>4 <5 _+>
+  r <5> <6>2
+  r4 <6> <_->2
+  <6- [_!]> <7- 5>
+  <_-> <6-> %20
+  \bo <[5-]> \bc q
+  <4[-]>4 <3> <[5-]>2
+  <6!>4 <6 5> <_->2
+  <7- 5 [_!]>1
+  <6[!]>2. <2>4 %25
+  <_+>2 <7- [_!]>
+  <[_!]> <6[!]>
+  <5->2. <2>4
+  <6->2 <6>
+  r <6> %30
+  <5> <6>
+  <6 [_+]>1
+  r2 \bo <[5\+] 4>4 \bc <[\t] _+>
+  r2 <6!>
+  <5> <6> %35
+  r4 <6> q2
+  <6[!]>1
+  <4>4 <3>2. %38 finis
+}
+
+A-XbAriaQuartaContinuo = {
+  \relative c {
+    \clef bass
+    \twofourtime \key d \minor \time 2/4 \tempoA-XbAriaQuarta
+    \partial 8 r8 r d\fE d( cis)
+    r d d( cis)
+    r b' b( a)
+    r g g( f)
+    r e e( d) %5
+    r cis cis a
+    r d r gis,
+    r a a( h)
+    r cis cis( d)
+    r a\p a( h) %10
+    r cis cis( d)
+    r a\f a'( g)
+    r f f( e)
+    r d b' f
+    g b a a, %15
+    d a d,4
+    r8 d'\pE d( cis)
+    r d d( c)
+    r b' \slurDashed a( gis)
+    r a a,( h) \slurSolid %20
+    r cis cis( d)
+    r e e( d)
+    r cis cis( a)
+    r d d( c)
+    r b' b( a) %25
+    r g g( f)
+    r e e( d)
+    r c! c( b)
+    r a a( g)
+    f d' a b %30
+    r c c c,
+    f f'\fE f( g)
+    r a a( b)
+    r a \once \slurDashed a( g)
+    f b c c, %35
+    f, f'\pE e d
+    r cis \slurDashed cis( e)
+    r d d( c)
+    b g' a, fis'
+    r g g( f) %40
+    r e e( d)
+    r cis cis( a) \slurSolid
+    r gis gis gis
+    r a a' g!
+    r f r b %45
+    r f b g
+    a g a a,
+    r d'\fE d( c!)
+    r b b( a)
+    r g g( f) %50
+    r e e( d)
+    r cis cis( d)
+    r a\p a( h)
+    r cis cis( d)
+    r a\f a'( g) %55
+    r f f( e)
+    r d b' f
+    g b a a,
+    d\fermataFine d'\pE c! h
+    a gis a f %60
+    e4 r8 e
+    dis4 r8 dis
+    e4 r8 d
+    c4 r8 c
+    d d' e, a %65
+    f d d' c
+    b2
+    a4 r8 cis,
+    d4 e
+    f8 a a, b %70
+    c! b c c,
+    r f'\fE f( e)
+    r d \once \slurDashed d( c)
+    r b h4
+    r8 c c( d) %75
+    r e\pE e( f)
+    r d d a
+    r b' g c
+    f,4 r8 f
+    e4 r8 e %80
+    d4 r8 d
+    cis4 r8 a
+    d4 r8 c
+    h4 r8 a
+    gis gis gis gis %85
+    a a d d
+    e4 e,
+    a r\fermata \markAriaDaCapo \bar "||" %88 finis
+  }
+}
+
+A-XbAriaQuartaBassFigures = \figuremode {
+  r8 r <6->4 <6>8
+  r <6->4 <6>8
+  r q4 q8
+  r <6->4 <6>8
+  r <6\\>4 <6->8 %5
+  r <6>4.
+  r <7 5 [_!]>8
+  r <_+>4 <6\\>8
+  r <6>4.
+  r8 <_+>4 <6\\>8 %10
+  r <6>4.
+  r8 <_+>4 <6 4\+>8
+  r <6>4 <6\\>8
+  r4. <6>8
+  r q <6 4> <5 _+> %15
+  r2
+  r8 <6->4 <6>8
+  r <6->4 <6>8
+  r4 <\t>8 <5 [_!]>
+  r <_+>4 <6\\>8 %20
+  r <6>4.
+  r8 <6\\>4 <6->8
+  r <6>4.
+  r <6>8
+  r q4 q8 %25
+  r q4 q8
+  r q4 q8
+  r4. q8
+  r q4 q8
+  r4 q8 q %30
+  r <6 4> <5 3>4
+  r4. <6!>8
+  r <6>4 <6 4>8
+  r <6>4 q8
+  r4 <6 4>8 <5 3> %35
+  r4 <6\\>8 <8 6->
+  r <6>4 <6\\>8
+  r <_+>4 <[4\+] _->8
+  <6>4 \bo <[5-]>8 \bc <[6]>
+  r2 %40
+  r8 <[5!] _+>4 <6->8
+  r <6>4.
+  r8 <7 5 [_!]>4.
+  r8 <_+>4.
+  r8 <6>4. %45
+  r8 q4.
+  <6 4>4 <5 _+>
+  r4. <6>8
+  r q4 q8
+  r <6->4 <6>8 %50
+  r <6\\>4.
+  r8 <6>4.
+  r8 <_+>4 <6\\>8
+  r <6>4.
+  r8 <_+>4 <6 4\+>8 %55
+  r <6>4 <6\\>8
+  r4. <6>8
+  r q <6 4> <5 _+>
+  r4 <[6]>8 <6\\>
+  r <[6 _!]>4 <6\\>8 %60
+  <[5!] _+>2
+  <7 5 [_+]>
+  \bo <[5!] _+>4. \bc <[\t] \t>8
+  <6>2
+  <6->4 <6\\>8 <_+> %65
+  <6>4 \bo <[6-]>8 \bc <[6]>
+  <7>4 <6>
+  <_+>4. <[6]>8
+  r4 <6[!]>
+  r <6> %70
+  <6 4> <5 3>
+  r8 <6>4 q8
+  r <6->4 <6>8
+  r <6> q <5>
+  r4. <6!>8 %75
+  r <6>4.
+  r8 <6->4 <[6]>8
+  r4 <7>
+  r2
+  <6>4. <6\\>8 %80
+  r2
+  <[6]>4. <7 [_+]>8
+  <4> <3>4 <6>8
+  <6\\>2
+  <7 5 [_+]> %85
+  r
+  <6 4>4 <5[!] _+>
+  r2 %88 finis
+}

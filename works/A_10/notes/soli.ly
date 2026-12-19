@@ -1660,8 +1660,7 @@ A-XbScenaQuintaSoliLyrics = \lyricmode {
   Durch -- lauch -- tig -- ſter Ge -- mahl, ich mus dir ei -- ne
   groſ -- ſe Sach, die vol -- ler Boß -- heit,
   Liſt und Rach, an -- je -- zo gleich ent --
-  deck -- hen! Wie -- ſo ge -- lieb -- te Es -- ther, ſag
-  an und laß mich
+  deck -- hen! Wie -- ſo ge -- lieb -- te Es -- ther, ſag an und laß mich
   nicht ſo lang in di -- ſen Arg -- wohn %5
   ſte -- ckhen! Die zwey er -- boß -- te Cäm -- mer -- ling ſeynd
   würckh -- lich ei -- nig wor -- den, daß
@@ -1785,4 +1784,296 @@ A-XbAriaTertiaSoliLyrics = \lyricmode {
   rä -- thern nach -- ge -- tracht, ſie umb
   Leib, um Leib und %60
   Leb’n ge -- bracht. %61 finis
+}
+
+A-XbScenaSextaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaSexta
+      \set Staff.timeSignature = 4/4
+    r8^\Haman g h16 h d h g8 g c16 c e c
+    a8. a16 a8 cis e a, a h
+    g g g16 g h a fis8 fis r d'
+    e4 r16 c c h g8 g r4
+    \time 2/4 \markTimeSig #'(2 4) \clef bass gis8^\Assverus h d c %5
+    \time 4/4 \markTimeSig #'(4 4) a a a16 a c a g8 g16 e g g fis cis
+    d8 d16 fis g h ais h h8 fis r4
+    \clef "treble_8" r8^\Haman g h16 h d e c8. g16 g4
+    r8 a c16 c d a h8 h8*1/2\( \clef bass fis\)^\Assverus fis16 g a h
+    g8 g g16 g a h a8 e16 fis g g a e %10
+    fis8. fis16 fis8 a g8. g16 b8 g
+    g d r4 \clef "treble_8" r8^\Haman h' h16 h a h
+    g8 h h16 h h e d8. a16 a8 h
+    c e d a h h8*1/2\( \clef bass g\)^\Assverus h16 h a g
+    \time 2/4 \markTimeSig #'(2 4) c8 g a16 a e g %15
+    \time 4/4 \markTimeSig #'(4 4) fis8 fis ais16 h cis d h8 h8*1/2\( \clef "treble_8" fis\)^\markup \remark "ardito" ^\Haman h16 h d h
+    g8 h d16 d f! e c8 e a,16 a g a
+    fis8 fis r a d d fis h,
+    cis cis cis16 cis e fis d8 h g16 e e' d
+    h8 h r4 r8 fis h16 a! c h %20
+    g8 h d16 d e f! e8 e r16 c e c
+    a8. a16 a4 r8 c es16 c h c
+    c8 g r4 r8 a cis16 cis cis d
+    e8 e g16 g g fis d8 d r16 a d a
+    h8. h16 h8 d e c! c h %25
+    g g \clef bass r^\Assverus a d d gis, h
+    a r16 e a a c a f4 r16 c' gis a
+    a8. e16 e4 \clef "treble_8" r8^\Haman a cis16 cis h a
+    d8 f b,16 b b a f8 a d16 d d cis
+    e8 e8*1/2\( \clef bass e,\)^\markup \remark "furioso" ^\Assverus a16 d, fis a c8 a fis!16 a c h %30
+    g8 e c'16 a g e e8 h r4 \bar "|" %31 finis
+  }
+}
+
+A-XbScenaSextaSoliLyrics = \lyricmode {
+  Nun end -- lich komt die Zeit, die längſt ge -- wünsch -- te
+  Gle -- gen -- heit, daß ich an mei -- nen
+  Feund ſambt ſei -- nen Bunds -- ge -- noſ -- ſen mich
+  khün und weid -- lich rä -- che.
+  Ha -- man lieb -- ſter %5
+  Freund! Iſt diß was ich be -- ſchloſ -- ſen in neu -- li -- chen Ge --
+  ſprä -- che auch würckh -- lich ſchon voll -- en -- det?
+  Die Böß -- wicht ha -- ben bee -- de ſchon
+  diß zeit -- li -- che ge -- en -- det. Auff ſol -- che Arth und
+  Weiß mus al -- len noch ge -- ſche -- hen die ſich an mei -- ner %10
+  Ma -- je -- stæt ſo la -- ſter -- hafft ver --
+  ge -- hen. Nun ſchrit -- te ich zum
+  Werckh weil mir der An -- laß ſelbſt hier -- zue wird
+  an die Hand ge -- ge -- ben. Wie ich gar wohl ver --
+  merckht, ſo ſtelt ein neu -- er %15
+  Schalckh mir wi -- der nach dem Le -- ben. Mein Herr und Kö -- nig
+  weiß, wie in den gan -- tzen Reich daß Ju -- den -- thumb zer --
+  ſtreu -- et, diß Volckh iſt ſtäts be --
+  dacht wie es ſich all -- zu -- gleich von ih -- ren Joch be --
+  freu -- et. Da -- rumb pflegt es mit %20
+  Fleiß die Rueh des Lands zu ſtöh -- ren und wi -- der
+  die Ge -- bott ſich tro -- zig zu em --
+  pöh -- ren. Wird di -- ſem Volckh nicht
+  bald der U -- ber -- muth be -- noh -- men, ſo kan man
+  ſol -- cher -- gſtald um Cron und Scep -- ter %25
+  khom -- men. Hilff Him -- mel was ich
+  hör, ſo iſt in mei -- nen Reich kein Lieb noch
+  Treu -- e mehr? Ja ja ſo iſt die
+  Sach mit pu -- rer Lüſt und Rach im gan -- tzen Land ver --
+  ſtrü -- ckhet. Man tracht daß di -- ſe Brueth in ih -- ren eyg -- nen %30
+  Blueth werd al -- ſo bald er -- ſti -- ckhet! %31 finis
+}
+
+A-XbScenaSeptimaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaSeptima
+    r4^\Mardocheus h gis8 h d^\markup \remark "lamentuoso" c
+    a a c16 c c h g8 g8*1/2\( \clef treble h'\)^\markup \remark "ardito"^\Esther h16 h h e
+    d8 a c16 e d a h8 h r4
+    \clef "treble_8" r8^\Mardocheus c, c16 c d e f8 d h16 h d f,
+    g8 g16 a b g b a f4 r8 a %5
+    c8. c16 f8 c r d16 d d8 b16 d
+    fis,8 a c d b b r d
+    f! b, b d g, g h16 h h c
+    d d d e f8 e c c r e
+    a, cis e f d d16 a d d f d %10
+    cis8 cis r a e'8. e16 e8 a,
+    f'8. f16 f4 r8 d b16 g cis d
+    d8 a r4 r8 d d16 a c d
+    b8 d f16 b, d b g8 g c16 e c g
+    a8 a16 a e' cis a g f8 f16 a a a a d %15
+    c4 r16 a c a a8. e16 e4
+    \clef treble r2^\Esther r8 c'' c16 c f c
+    d8 d d16 a c d b4 r16 b b d
+    b8. f16 f8 g as f as g
+    es g g16 g g c b8 f16 g as as c b %20
+    g8. g16 g8 b c8. c16 d8 es
+    es b r4 \clef "treble_8" r8^\Mardocheus g, g16 g g a!
+    h!8 d f16 f f es c8 c8*1/2\( \clef treble g'\)^\Esther g16 g g c
+    b8 g b16 b b a f8 f16 \clef "treble_8" a,^\Mardocheus d d d f
+    c8 g b16 b d c a8 \clef treble a'^\Esther c a %25
+    fis8. fis16 fis8 a b g b a
+    f \clef "treble_8" a,^\Mardocheus d f c8. g16 g8 r16 c
+    b8 d c g a4 r8 a
+    b b c d c a c16 es g f
+    d8 d r16 d b d d8. g,16 g8 h %30
+    d d f e! c g c16 c c e
+    h8 h h16 a c h g8 g16 g h h h e
+    c8 c16 a c e dis e e8 h r4
+    \clef treble r8^\Esther g' c16 c d e h8 r16 h h h d e
+    f8 r16 d d d f d h8 h16 d f, f a g %35
+    e8 e8*1/2\( \clef "treble_8" g,\)^\Mardocheus c16 c e c a8 a f'16 f f d
+    c8 g g16 b c g a8 a16 c d d b! a
+    f8 f r4 r2\fermata \bar "|." %38 finis
+  }
+}
+
+A-XbScenaSeptimaSoliLyrics = \lyricmode {
+  Ô Weh und A -- ber --
+  weh! wie würd es uns er -- ge -- hen? Wo -- hin zihlt dei -- ne
+  Traur, wie mus ich diß ver -- ſte -- hen?
+  Ha -- man der Ju -- den -- feund hat dei -- nen Herrn be --
+  tro -- gen, auch ihm all un -- ſer Volckh als %5
+  Reichs -- em -- pöh -- rer, Fri -- dens -- ſtöh -- rer und
+  Meuch -- ler an -- ge -- lo -- gen. Da --
+  he -- ro gleich zur Stell der kö -- nig -- lich Be --
+  fehl an al -- le Orth er -- gan -- gen, daß
+  man in al -- len Städ -- ten die Ju -- den ſol -- te %10
+  fan -- gen, auch al -- ſo bald durch
+  höch -- ſte Gwald ohn al -- le Gna -- de
+  töd -- ten. Doch ei -- nes trö -- ſtet
+  mich, Ô groſ -- ſe Kö -- ni -- gin, du wirſt dein Volckh nicht
+  haſ -- ſen, un -- ſchul -- dig ſter -- ben laſ -- ſen, ge -- denckh daß ich ein %15
+  Jud, zu -- gleich dein Vet -- ter bin.
+  Iſt dir dan un -- be --
+  wuſt der Vor -- trag des Ge -- botts? Und die Be --
+  tro -- hung ſelbſt des all -- zu gwiſ -- ſen
+  Tods, wer ſich wird un -- ter -- ſte -- hen vor des Mo -- nar -- chen %20
+  An -- ge -- ſicht un -- gruef -- fe -- ner zu
+  ge -- hen. Durch Noth wird man gar
+  offt zu ei -- ner Sach ge -- zwun -- gen. Doch hat es un -- ver --
+  hofft zu -- weiln gar ü -- bel glun -- gen. So gibſt du dan den
+  Sig frey -- wil -- lig dei -- nen Feund? Die -- weill ich %25
+  un -- ter -- lig dem Gſätz wie an -- dre
+  ſeynd. Glaub nit mein Kö -- ni -- gin zu
+  ſehr dein ey -- gen Sinn, wer
+  weiß ob dich nicht Gott zu ſol -- cher Ehr er --
+  ho -- ben, umb daß du gantz al -- lein der %30
+  Werckh -- zeug ſol -- teſt ſeyn daß Volckh in ih -- rer
+  Noth dem Kö -- nig auß -- zu -- ſeh -- nen, da -- mit ſie Gott er --
+  khen -- nen und künff -- tig noch mehr lo -- ben.
+  So ſey es dan ge -- wagt, je -- doch ge -- bieth dem
+  Volckh, daß es durch Fa -- ſten -- bet -- ten mich ſu -- chen zu er -- %35
+  ret -- ten. Nun ge -- he un -- ver -- zagt, der Him -- mel ſeg -- ne
+  dich, er wird dir Gna -- de ge -- ben, daß Is -- ra -- el ſoll
+  le -- ben. %38 finis
+}
+
+A-XbAriaQuartaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \twofourtime \key d \minor \time 2/4 \autoBeamOff \tempoA-XbAriaQuarta
+    \partial 8 r8 R2*15 %15
+    r4 r8 a
+    a([ b)] r a
+    a([ b)] r a
+    d16([ cis] d4) d8
+    d\trill cis r d %20
+    e4. a,8
+    g4. a16([ b)]
+    a4. g8
+    g f r a
+    d4. e16([ f)] %25
+    b,4. c16([ d)]
+    g,4. a16([ b)]
+    \appoggiatura f8 e4 r8 g
+    c4~ c16[ d] \tuplet 3/2 8 { e([ d c)] }
+    f4~ f16[ c] d([ b)] %30
+    a4 g\trill
+    f r
+    R2*3 %35
+    r4 r8 b
+    b([ a)] r g
+    g([ fis)] r es'
+    \tuplet 3/2 8 { d16([ c b)] } a([ g)] \tuplet 3/2 8 { c([ d es)] } d([ c)]
+    \tuplet 3/2 8 { b([ a g)] } g8 r a %40
+    a([ gis)] r b!
+    b([ a)] a16([ h)] \tuplet 3/2 8 { cis([ d e)] }
+    f([ e] f4) d8
+    d([ cis)] r e
+    d32([\trill cis) d8.] d32([\trill cis) d8.] %45
+    d4~ d16[ e32 f g16 e]
+    d8.[ e16] e4\trill
+    d r
+    R2*10 %58
+    r4\fermataFine r8 gis,
+    a16([ h)] h([ c)] c([ d)] dis([ e)] %60
+    e([ dis e8)] e,4
+    R2
+    r4 r8 gis
+    a4 a
+    b! cis %65
+    d8.[ c16] b8[ a]~
+    a[ g16 f] g4\trill
+    a r8 e'
+    f e16([ d)] c8 b
+    a c f32([ c16.)] d32([ f,16.)] %70
+    a4( g8.)\trill f16
+    f4 r
+    R2*2
+    r4 r8 f %75
+    g4. a8
+    b4. c8
+    d16([ c] d4) e8
+    f f, r f
+    c'4. cis8 %80
+    d4. e16([ f)]
+    e([ d] e4) g,8
+    g f r a
+    gis16([ a)] h([ c)] d8 e
+    f4. e16([ d)] %85
+    c32([ h) a8.] f'32([ e) d8.]
+    c4( h8.) a16
+    a4 r\fermata \markAriaDaCapo \bar "||" %88 finis
+  }
+}
+
+A-XbAriaQuartaSoliLyrics = \lyricmode {
+  Wer %16
+  nur auf
+  Gott, auf
+  Gott ver --
+  trau -- et, ſein %20
+  Hoff -- nung,
+  Hoff -- nung
+  auf ihm
+  bau -- et, der
+  hat ein %25
+  ſtar -- ckhen,
+  ſtar -- ckhen
+  Schutz, und
+  bieth __ den
+  Feun -- den, %30
+  Feun -- den
+  Trutz.
+
+  Wer %36
+  nur auf
+  Gott ſein
+  Hoff -- nung auf ihm
+  bau -- et, der %40
+  hat ein
+  ſtar -- ckhen, ein
+  ſtar -- ckhen
+  Schutz, und
+  bieth den %45
+  Feun --
+  _ den
+  Trutz.
+
+  Wer %59
+  a -- ber wol -- te %60
+  wan -- ckhen,
+
+  und
+  zweyf -- len
+  in Ge -- %65
+  dan -- _
+  _
+  ckhen, der
+  ſte -- het ſchon für --
+  wahr in groſ -- ſer %70
+  Tods -- ge --
+  fahr.
+
+  Wer %75
+  a -- ber,
+  a -- ber
+  wol -- te
+  wan -- ckhen, und
+  zweyf -- len, %80
+  zweyf -- len
+  in Ge --
+  dan -- ckhen, der
+  ſte -- het ſchon für --
+  wahr in %85
+  groſ -- ſer
+  Tods -- ge --
+  fahr. %88 finis
 }

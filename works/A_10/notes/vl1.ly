@@ -765,3 +765,123 @@ A-XbAriaTertiaViolinoI = {
     R1\fermata \markAriaDaCapo \bar "||" %61 finis
   }
 }
+
+A-XbScenaSeptimaViolinoI = {
+  \relative c' {
+    \clef treble
+    \key c \major \time 4/4 \tempoA-XbScenaSeptima
+    e'2\pE^\markup \remark "stendato, con sordino" d
+    c h4 r
+    r2^\senzaSord r8 d g h
+    c4 c,2 h4
+    cis e d16. a32 a16. f32 d4 %5
+    r16 f' f16. c32 a8 c16. a32 f8 d r4
+    r16 c'8 es16~ es fis,8 g16 g16. b32 d16. g32 b4
+    r d, r16 g d16. g32 h,4
+    r8 f a g e16 e8 g16 c g8 c16
+    e4 r a,4. gis8 %10
+    a a'16. e32 cis8 a r a cis! e
+    r16 d'-! a-! f-! d-! a-! f-! d-! b4 r
+    r16 a' cis16. a32 e'16. cis32 e16. cis32 a'4 r
+    b r g r
+    c, e a, r %15
+    a2.-\markup \remark "stendato" gis4\trill
+    a r r2
+    R1*20 %37
+    R1\fermata \bar "|." %38 finis
+  }
+}
+
+A-XbAriaQuartaViolinoI = {
+  \relative c' {
+    \clef treble
+    \twofourtime \key d \minor \time 2/4 \tempoA-XbAriaQuarta
+    \partial 8 a'8\fE^\conSord a( b) r a
+    a( b) r a
+    a( g) r f
+    f( es) r d
+    g4~ g16 a b8 %5
+    b( a) r g
+    f16.(\trill e32) f8 f16.(\trill e32) f8
+    f( e) r d'
+    d( e) r f,
+    f( e) r d'\p %10
+    d( e) r f,
+    f( e) r cis'\f
+    cis( d) r cis
+    cis( d) d,8.\trill d16
+    b' a g8 f e\trill %15
+    d4 r
+    r8 b'\pE b( a)
+    r b b( a)
+    r d d16.(\trill cis32) d8
+    r cis cis( d) %20
+    r e e( f)
+    r cis cis( d)
+    r e e( cis)
+    r a a( a')
+    r g g( f) %25
+    r e e( d)
+    r c c( b)
+    r e e( g)
+    r f f( e)
+    r f,4 g8 %30
+    r f4 e8
+    f4 r8 e'\f
+    e( f) r e
+    e( f) r e
+    f32( c16.) d32( f,16.) a8 g\trill %35
+    f4 r
+    r8 e'\p e( g,)
+    r a a16 b c8
+    d16 d( c b) c c( b a)
+    r8 b b( a) %40
+    r gis16 a h cis d8
+    r e \once \slurDashed e( cis)
+    r d4 f,8
+    r e16 d cis d e8
+    r a r f %45
+    r a d, b'
+    r4 r8 e
+    e( f) r a\f
+    a( g) r f
+    f( es) r d %50
+    d( cis) r d
+    d( e) r f,
+    f( e) r d'\p
+    d( e) r f,
+    \once \slurDashed f( e) r cis'\f %55
+    cis( d) r cis
+    cis( d) d,8. d16
+    b' a g8 f e
+    d4\fermataFine r
+    R2 %60
+    r8 h'\pE a( gis)
+    r c h( a)
+    r gis a( h)
+    r e d( c)
+    R2 %65
+    r8 a b!( a)
+    r d e( d)
+    cis g' a( g)
+    r f \once \slurDashed g( g,)
+    R2 %70
+    r4 r8 c
+    c( d) r c\fE
+    c( b) r a
+    a( g) r f
+    f( e16.) c'32 c8( h) %75
+    r c4\pE a8
+    r f'4 f,8
+    r f4 e8
+    r c' b( a)
+    r b' a( g) %80
+    r a g( f)
+    r g f( e)
+    r f, g( a)
+    r gis gis( a)
+    r h h16( a) h8 %85
+    R2*2
+    R2\fermata \markAriaDaCapo \bar "||v" %88 finis
+  }
+}
