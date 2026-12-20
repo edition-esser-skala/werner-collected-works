@@ -76,6 +76,10 @@ tempoA-XbScenaDecima = \tempoMarkup "Recitativo"
 tempoA-XbScenaUndecima = \tempoMarkup "Recitativo"
 tempoA-XbScenaDuodecima = \tempoMarkup "Recitativo"
 tempoA-XbAriaSexta = \tempoMarkup "Allegro"
+tempoA-XbScenaTertiadecima = \tempoMarkup "Recitativo"
+tempoA-XbChorus = \tempoMarkup "Largo"
+  tempoA-XbChorusB = \tempoMarkup "Allegro"
+  tempoA-XbChorusC = \tempoMarkup "Allegro"
 
 
 \include "notes/vl1.ly"

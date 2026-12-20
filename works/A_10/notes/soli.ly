@@ -2797,3 +2797,66 @@ A-XbAriaSextaSoliLyrics = \lyricmode {
   _
   gen. %219 finis
 }
+
+A-XbScenaTertiadecimaSoli = {
+  \relative c' {
+    \clef bass
+    \key c \major \time 4/4 \autoBeamOff \tempoA-XbScenaTertiadecima
+    r8^\Assverus f, b16 b f g a8. a16 a8 c
+    es, es es d b b r d
+    g g a b f8. c16 c8 d
+    es8. g16 f8 c d d r d
+    g g f g es es16 g f f a f %5
+    d8 d16 f f f b f g8 g16 g b b a b
+    b8 f r4 \clef treble r8^\Esther h' d16 d d e
+    c8 g g16 g a b a8 e a16 a g a
+    f8 d' c16 g b c a4 r16 c b! a
+    d16. a32 a16 b c es d a b!8 b r16 b d b %10
+    g8. g16 g8 g es' c b g
+    g d r4 \clef bass r8^\Assverus d, g16 g g a
+    h!8 h16 gis e e d e c8 c r e
+    a a c a g d16 d d e f e
+    c8 c r16 g' a b a8. e16 e8 f %15
+    g g b a f f r f
+    g c, b' c a r16 f d b'! e, f
+    f8 c r4 \clef "treble_8" r8^\Mardocheus c' c16 c f c
+    a8 r16 a a b c d b8 b r d
+    fis, a c d es c a16 a c b %20
+    g8 g r d' d8. d16 d8 h
+    gis h d16 d f gis,! a8 a r16 a a b
+    g8. g16 g8 cis e g, b a
+    f f r16 a d f c8. g16 g8 a
+    b b c g a4 r16 c a c %25
+    d8. d16 d f e f f8. c16 c4
+    R1\fermata \bar "|." %27 finis
+  }
+}
+
+A-XbScenaTertiadecimaSoliLyrics = \lyricmode {
+  Wol -- lan nun iſt dem Böß -- wicht ſchon ſein
+  Un -- treu -- heit ver -- gol -- ten, ſo
+  muß man die ver -- bott -- ne Griff mit
+  grech -- ter Rach be -- ſol -- den: Hin --
+  ge -- gen wird die Tu -- gend von Lor -- ber -- cräntz ge -- %5
+  züh -- ret, wie es dem Mar -- do -- che -- o vor an -- de -- ren ge --
+  büh -- ret. Ô groſ -- ſer Reichs -- mo --
+  narch dir ſey -- e Danckh ge -- ſagt, je -- doch be -- denckh
+  mein Volkh ſo biß \xE in \x Todt ver -- zagt, weill ſchon der
+  Mord -- be -- felh an al -- le Orth er -- gan -- gen, ſo wird daß %10
+  Ur -- theill ſchnell zu ſei -- nen Zweckh ge --
+  lan -- gen. Diß ſol -- le Mar -- do --
+  che -- us mein Cantz -- ler ruckh -- werts trei -- ben, und
+  in des Kö -- nigs Na -- hmen an al -- le Stän -- de
+  ſchrei -- ben, daß ſich die Ju -- den -- ſchafft an %15
+  ih -- ren Feun -- den rä -- che, auch
+  al -- len oh -- ne Gnad die bö -- ſte Häls zer --
+  bre -- che. Wan dan ein ar -- ge
+  Weld die Tu -- gend ſo be -- eh -- ret, was
+  wird ihr nicht al -- dorth von Him -- mel noch be -- %20
+  ſche -- ret, wer will be -- lie -- bet
+  ſeyn, ſuch di -- ſen Schatz vor al -- len, ſo wird er
+  ins -- ge -- mein Gott und der Weld ge --
+  fal -- len; da wo daß Tu -- gend -- werckh buch --
+  ſtäb -- lich wird ver -- wend, da folgt gar %25
+  ſchön da -- rauf ein fromm und gut -- tes End. %26 finis
+}

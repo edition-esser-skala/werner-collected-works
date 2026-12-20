@@ -3616,3 +3616,212 @@ A-XbAriaSextaBassFigures = \figuremode {
   <5[!] _+>
   r %219 finis
 }
+
+A-XbScenaTertiadecimaContinuo = {
+  \relative c {
+    \clef bass
+    \key c \major \time 4/4 \tempoA-XbScenaTertiadecima
+    b2 fis'
+    fis g
+    g, a
+    a b
+    h c4 a %5
+    b d es e
+    f es d2
+    e cis
+    d4 e f2
+    fis g %10
+    es c4 cis
+    d d, h'!2
+    gis a
+    a h!
+    e cis %15
+    cis d
+    e f4 b,
+    c c, f2
+    es' d
+    c1 %20
+    b2 h
+    d c
+    cis1
+    d2 e
+    e f %25
+    b, c4 c,
+    f2 r\fermata \bar "|." %27 finis
+  }
+}
+
+A-XbScenaTertiadecimaBassFigures = \figuremode {
+  r2 <6>
+  <7-> <_->
+  r <6[!]>
+  <5->1
+  <6>2 <_->4 <6> %5
+  r <6-> <[5-]> <5->
+  <4[-]> <4> <6!>2
+  <6> q
+  r4 <6[!]>2.
+  <6>2 <_-> %10
+  <[5-]> <_->4 <7- 5 [_!]>
+  <4> <_+> <6>2
+  q1
+  r2 <6[!]>
+  <6> q %15
+  <5>1
+  <6[!]>
+  <4>4 <3>2.
+  <2>2 <6->
+  <4\+ _->1 %20
+  <6>2 q
+  <4\+ 2> <6>
+  <5>1
+  r2 <6[!]>
+  <5->1 %25
+  r2 <4>4 <3>
+  r1 %27 finis
+}
+
+A-XbChorusContinuo = {
+  \relative c {
+    \clef bass
+    \key f \major \time 4/4 \tempoA-XbChorus
+    f2 c'4 e,
+    f2 c4 r8 c
+    f f d d a' a f a
+    g4 g, c r8 c'
+    b4. b8 a4. g8 %5
+    fis4. fis8 g4. f8
+    e4. e8 f4 d
+    c f c2
+    f,4 r\fermata \tempoA-XbChorusB c'-! f~-! \noBreak
+    f8 e-! f-! g-! << {
+      g4 c~ %10
+      c8 a b c
+    } \\ {
+      e,8 c r c %10
+      e f d e
+    } >> f4. e8
+    d c a h c4. d8
+    e f d e f \clef "treble_8" f4 g8
+    a b g a \clef bass b,4 f'~
+    f8 d es f d b b' as %15
+    g4 c, g2
+    c8 c4-! d8-! << {
+      g a b c %17
+      d e f4
+    } \\ {
+      e,8 f g a %17
+      b4. a8
+    } >> g2
+    f4. e8 d2
+    c c'4 b8 a %20
+    g4 f8 e d4 c8 b
+    a a' g f e f e d
+    c1~-\tasto
+    c4 r8 c f4 r8 d
+    a' a f d a'4 a, %25
+    d r8 d g4 r8 g
+    e e c c f4 r8 f
+    b4 r8 b g g e e
+    c c' a f c4 f \noBreak
+    c2 f,\fermata \bar "||" %30
+    \time 3/4 \tempoA-XbChorusC
+      b2 r4 \noBreak
+    b b' f
+    b,2 f4
+    b b' g
+    fis2 g4 %35
+    d2 r4
+    g2 f!4
+    e2 f4
+    c2 b4
+    a2 b4 %40
+    c2 c,4
+    f2 r4
+    f'2 f4
+    e2 d4
+    cis2 a4 %45
+    d h c
+    g2 g4
+    c2 b!4
+    a2 a4
+    d2 e4 %50
+    f2 a,4
+    b2 b4
+    c2 c4
+    d2 d4
+    e2 e4 %55
+    f d a
+    b c2
+    f, r4
+    f r r
+    h\p h h %60
+    c2 c,4
+    f2 r4\fermata \bar "|." %62 finis
+  }
+}
+
+A-XbChorusBassFigures = \figuremode {
+  r2 <4>8 <3> <6>4
+  \bo <[5 3]>4. \bc <[6 4!]>8 r2
+  r <_+>4 <6>8 <_!>
+  <4>4 <_!>2.
+  <4 2>2 <6>4. <6->8 %5
+  <6>4. <5>2 <6>8
+  q4. <5-> <5>8 <6!>
+  r2 <4>4 <3>
+  r1
+  r %10
+  r
+  r4 <6>8 <[6]> r2
+  r4 <6->8 <6> r2
+  <6>4 <6->8 <6>4. <4>8 <3>
+  <6 5> <6> <6 5>4 <6> <3>8 q %15
+  <_!>2 <4>4 <_!>
+  r1
+  r2 <7>8 <6>4.
+  r4. <[6]>8 <7>4 <6!>
+  r2 \bo <[5 3]>8 <6 4> <8 6>4 %20
+  r4. \bc <[6 _]> <6>4
+  q8 q q q q4 q8 <6!>
+  r1
+  r
+  <_+>4 <[6]> <4> <_+> %25
+  r1
+  \bo <[6]>
+  r2. <6>4
+  r \bc <[6]>2.
+  <4>4 <3>2. %30
+  r2.
+  r
+  r
+  r
+  <[6]> %35
+  <_+>
+  r2 <6>4
+  q2.
+  r2 <\t>4
+  <6>2. %40
+  <6 4>2 <5 3>4
+  r2.
+  r
+  <6\\>
+  <6> %45
+  r4 <6 5>2
+  <4> <_!>4
+  r2 <\t>4
+  <6>2.
+  <7>4 <6> <6 5> %50
+  <9 4> <8 3> <6>
+  <9 5> <8 6>2
+  <9 5>4 <8 6>2
+  <9 5>4 <8 6>2
+  <9 5>4 <8 6>2 %55
+  r <6>4
+  r <4> <3>
+  r2.
+  <_->
+  <7- 5> %60
+  <4>4 <3>2
+  <[_!]>2. %62 finis
+}

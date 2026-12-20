@@ -253,3 +253,137 @@ A-XbScenaPrimaBassoLyrics = \lyricmode {
   Miß -- brauch deß Glick -- hes zu er --
   ge -- _ ben. %38 finis
 }
+
+A-XbChorusBasso = {
+  \relative c {
+    \clef bass
+    \key f \major \time 4/4 \autoBeamOff \tempoA-XbChorus
+    f2 c'8 c e, e
+    f2 c4 r8 c
+    f f d d a' a f a
+    g4. g8 c,4 r8 c'
+    b b b b a4 a8 g %5
+    fis fis fis fis g g g f
+    e4. e8 f4 d
+    c f c4. c8
+    f,4 r\fermata \tempoA-XbChorusB c' f~ \noBreak
+    f8 e f g e c r c %10
+    e f d e f f4 e8
+    d([ c)] a([ h)] c4. d8
+    e f d e f4 r
+    r2 b,4 f'~
+    f8 d es f d b b' as %15
+    g4 c, g4. g8
+    c c4 d8 e f g a
+    b4 b8 a g2
+    f4. e8 d2
+    c4 c'2 b8([ a)] %20
+    g4 f8([ e)] d4 c8([ b)]
+    a[ a' g f] e[ f e d]
+    c1
+    c4 r8 c f4 r8 d
+    a' a f d a4. a8 %25
+    d4 r8 d g4 r8 g
+    e e c c f4 r8 f
+    b4 r8 b g g e e
+    c c' a f c4 f \noBreak
+    c4. c8 f,2\fermata \bar "||" %30
+    \time 3/4 \tempoA-XbChorusC b4 b' b \noBreak
+    b2 f4
+    d b r
+    b b' g
+    fis2 g4 %35
+    d2 r4
+    g g f!
+    e2 f4
+    c c r
+    a' a b %40
+    c2 c,4
+    f2 r4
+    f f f
+    e2 d4
+    cis cis r %45
+    d h c
+    g'2 g,4
+    c2 r4
+    a' f a
+    d,2 e4 %50
+    f f a,
+    b2 b4
+    c2 c4
+    d2 d4
+    e2 e4 %55
+    f d a
+    b c4. c8
+    f,2 r4
+    R2.
+    h4\p h h %60
+    c2 c4
+    f,2 r4\fermata \bar "|." %62 finis
+  }
+}
+
+A-XbChorusBassoLyrics = \lyricmode {
+  Ô himm -- li -- ſcher Aſs --
+  ve -- re! be --
+  ſchü -- tze dei -- ne Brauth, be -- ſchü -- tze
+  dei -- ne Brauth die --
+  weil ſie dir zur Eh -- re in %5
+  Glau -- ben an -- ver -- traut, in
+  Glau -- ben an -- ver -- traut, in
+  Glau -- ben an -- ver --
+  traut. Gib ihr __
+  den lie -- ben Fri -- den den %10
+  nie -- mand ge -- ben kan, nie -- mand
+  ge -- ben kan, den
+  nie -- mand ge -- ben kan,
+  gib ihr __
+  den lie -- ben Fri -- den, den nie -- %15
+  mand nicht ge -- ben
+  kan, ma -- che al -- len Streit ent --
+  ſchi -- den, ent -- ſchi --
+  den, ent -- ſchi --
+  den, ma -- che %20
+  al -- len Streit ent --
+  ſchi -- _
+  _
+  den, umb diß ruff
+  je -- der -- man, ruff je -- der -- %25
+  man, umb diß ruff
+  je -- der -- man, umb diß, umb
+  diß ruff je -- der -- man, umb
+  diß, umb diß ruff je -- der,
+  je -- der -- man. %30
+  Diß bit -- ten
+  wir zu --
+  ſam -- men
+  zu dei -- ner
+  gröſ -- ſern %35
+  Ehr
+  in un -- ſers
+  Für -- ſten
+  Nah -- men,
+  ſein ho -- hes %40
+  Gſchlecht ver --
+  mehr!
+  Als ſo den
+  Ur -- ſprung
+  zie -- het %45
+  von Es -- thers
+  Stam -- men --
+  hauß,
+  gib daß es
+  lang noch %50
+  blüe -- he auf
+  grau -- e
+  Jahr hi --
+  nauß, auf
+  grau -- e %55
+  Jahr, auf grau --
+  e Jahr hi --
+  nauß,
+
+  auf grau -- e %6ß
+  Jahr hi --
+  nauß. %62 finis
+}

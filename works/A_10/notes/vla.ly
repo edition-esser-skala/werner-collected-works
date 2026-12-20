@@ -718,3 +718,73 @@ A-XbAriaSextaViola = {
     R2\fermata \markAriaDaCapo \bar "||" %219 finis
   }
 }
+
+A-XbChorusViola = {
+  \relative c' {
+    \clef alto
+    \key f \major \time 4/4 \tempoA-XbChorus
+    f2 c'4 e,
+    f2 c4 r8 c
+    f f d d a' a f a
+    g4 g, c r8 c'
+    b4. b8 a4. g8 %5
+    fis4. fis8 g4. f8
+    e4. e8 f4 d
+    c f c2
+    f,4 r\fermata \tempoA-XbChorusB r2 \noBreak
+    r g4 c~ %10
+    c8 a b c a f a4~
+    a16 h c4 d8 g,4 c8 d
+    e f d e f f4 g8
+    a b g a b4 r
+    r8 f g a f4 f %15
+    r8 g g g g4. g8
+    g4 r g,8 a b c
+    d e f4. e8 f g
+    c, a4 g8 f g a g16 f
+    e4 r g8 a b c %20
+    d c16 b a8 g f4 r
+    r2 r8 c'4 h8
+    c4 c c2
+    c4 r8 c a4 r8 a
+    a a a a a4. a8 %25
+    a4 r8 a b4 r8 g
+    g g g c c4 r8 a
+    b4 r8 b b b c c
+    g4 f8 a g g a a \noBreak
+    a4 g8 g a2\fermata \bar "||" %30
+    \time 3/4 \tempoA-XbChorusC
+      b2 r4 \noBreak
+    b b' f
+    b,2 f4
+    b b' g
+    fis2 g4 %35
+    d2 r4
+    g2 f!4
+    e2 f4
+    c2 b4
+    a2 b4 %40
+    c2 c,4
+    f2 r4
+    f'2 f4
+    e2 d4
+    cis2 a4 %45
+    d h c
+    g2 g4
+    c2 b!4
+    a2 a4
+    d2 e4 %50
+    f2 a,4
+    b2 b4
+    c2 c4
+    d2 d4
+    e2 e4 %55
+    f d a
+    b c2
+    f, r4
+    f r r
+    h\p h h %60
+    c2 c,4
+    f2 r4\fermata \bar "|." %62 finis
+  }
+}

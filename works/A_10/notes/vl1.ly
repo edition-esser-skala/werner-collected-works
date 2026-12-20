@@ -1187,3 +1187,72 @@ A-XbAriaSextaViolinoI = {
     R2\fermata \markAriaDaCapo \bar "||" %219 finis
   }
 }
+
+A-XbChorusViolinoI = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 4/4 \tempoA-XbChorus
+    r8 f16. a32 c8 f r c16. e32 g8 c
+    r a,16. c32 f8 a g16. c32 e,16. g32 c,4
+    r8 a16. c32 f4 r8 cis16. e32 a4
+    r8 g16. d32 h8 h' c16. e,32 c16. g32 e4
+    r8 e'16. g32 c4 r8 a,16. c32 f4 %5
+    r8 d16. fis32 a4 r8 g,16. b32 d4
+    r8 e16. g32 c,4 r8 a16. c32 f4
+    r8 g16. c,32 a8 f'16. a32 g,8 f' c, e'
+    f,4 r\fermata \tempoA-XbChorusB r2 \noBreak
+    R1*2 %11
+    r2 g4 c~
+    c8 a b c a f a b
+    c d es f d b4 a8
+    d4 c b16 c d4 c8 %15
+    h h c4. h16 a h8 h
+    c4 r r2
+    r4 f,8 g16 a b!8 c d e
+    f4 c8 c f4 f,
+    g8 c,4 d8 e f g a %20
+    b4. c8 d4. e8
+    f f e d c4. d8
+    g, c b a g a g f
+    e g c4 r8 a d d
+    cis cis d2 cis4 %25
+    d8 a d4 r8 d b b
+    g g c4 r8 c f4
+    r8 f d d b d g g,
+    c4 c c2~ \noBreak
+    c4 c c2\fermata \bar "||" %30
+    \time 3/4 \tempoA-XbChorusC
+      r16 d, f d b' f d' b f' d b' f \noBreak
+    d'8 b r16 f b f a f c' f,
+    d8 b r16 f b f a f c' f,
+    d8 b r16 b' d f b d, g b
+    d d, fis a d a fis d b' g d b %35
+    a d, fis a d fis, a d fis8 fis,
+    r d g b d f
+    g16 c, e g c c, e g a a, c f
+    e e, g c e c e g c8 c,
+    r f c a f d' %40
+    c f a, f' g, e'
+    r16 c, f c a' f c' a f' c a' f
+    c'8 a r16 c,, f c a' f c' a
+    e' cis g b! e, g cis, e f a d f
+    e e, a cis e a, cis e a8 a, %45
+    r a d f, e c'
+    d, c' g, c' d h
+    c16 c, e c g' e c' g e' c g' e
+    c'8 a r16 c,, f c a' f c' a
+    d8 f b d, c g' %50
+    r16 c,, f c a' f c' a f' a c, f
+    d8 b r16 g' d g b, d g, b
+    e,8 c r16 a'' e a c, e a, c
+    f,8 d r16 b'' f b d, f b, d
+    g,8 e r16 c'' g c e, g c, e %55
+    a,8 f f' f, c'' f,
+    d f g, f' c, e'
+    f16 c' a c f, a f a c, f a, c
+    f,4 r r
+    f'\p f, f %60
+    f e2\trill
+    f r4\fermata \bar "|." %62 finis
+  }
+}
