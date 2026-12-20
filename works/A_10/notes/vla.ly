@@ -636,7 +636,7 @@ A-XbScenaDuodecimaViola = {
 A-XbAriaSextaViola = {
   \relative c' {
     \clef alto
-    \key f \major \time 4/8 \tempoA-XbAriaSexta
+    \foureighthtime \key f \major \time 4/8 \tempoA-XbAriaSexta
     f8\fE f f f
     f f f f
     e e e e
