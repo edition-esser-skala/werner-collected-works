@@ -22,6 +22,14 @@ onehalftime = {
     #'((end . (((1 . 16) . (4 4)))))
 }
 
+foureighthtime = {
+  \overrideTimeSignatureSettings
+    4/8
+    #1/8
+    #'(4)
+    #'((end . (((1 . 16) . (4 4)))))
+}
+
 sbThirtyOn = {
   \set subdivideBeams = ##t
   \set strictBeatBeaming = ##t
@@ -67,6 +75,7 @@ tempoA-XbAriaQuinta = \tempoMarkup "Largo"
 tempoA-XbScenaDecima = \tempoMarkup "Recitativo"
 tempoA-XbScenaUndecima = \tempoMarkup "Recitativo"
 tempoA-XbScenaDuodecima = \tempoMarkup "Recitativo"
+tempoA-XbAriaSexta = \tempoMarkup "Allegro"
 
 
 \include "notes/vl1.ly"

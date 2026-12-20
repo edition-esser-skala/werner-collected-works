@@ -2504,3 +2504,296 @@ A-XbScenaDuodecimaSoliLyrics = \lyricmode {
   ma -- chen! Ach! ach die
   Schmach iſt ü -- ber al -- le Rach. %53 finis
 }
+
+A-XbAriaSextaSoli = {
+  \relative c' {
+    \clef "treble_8"
+    \key f \major \time 4/8 \autoBeamOff \tempoA-XbAriaSexta
+    R2*28 %28
+    f,4. \tuplet 3/2 8 { a16([ g f)] }
+    c'4. \tuplet 3/2 8 { e16([ d c)] } %30
+    f4 f,
+    c' r8 f
+    d4. e16([ f)]
+    e([ d] c4) b8
+    \tuplet 3/2 { a([ g f)] } f4 %35
+    R2
+    c'4. \tuplet 3/2 8 { c16([ d e)] }
+    f([ g] a4) h,8
+    c4 r
+    r e %40
+    d g,
+    d' f,
+    e~ e16[ f g e]
+    c'4~ c16[ b! a g]
+    a[ g f e] f[ g a f] %45
+    d'4~ d16[ c h a]
+    h[ a g fis] g[ a h g]
+    e'4~ e16[ d c h]
+    c[ h a gis] a[ h c a]
+    f'4~ f16[ e d c] %50
+    d[ c h a] h[ c d h]
+    g'4~ g16[ f e d]
+    e4 c
+    r e
+    a,2 %55
+    f'
+    g,
+    es'
+    fis,
+    c' %60
+    h~
+    h16[ g a g] h[ g d' h]
+    g'8.[\trill f32 g] e8.[\trill d32 e]
+    c8.[\trill h32 c] g8.[\trill f32 g]
+    a2~ %65
+    a16[ h c d] e[ f g a]
+    c,2
+    \appoggiatura c8 d2\trill
+    c4 r
+    R2*21 %90
+    f,4. \tuplet 3/2 8 { a16([ g f)] }
+    a4. \tuplet 3/2 8 { c16([ b a)] }
+    b4 r
+    r c
+    d16([ c b8)] a([ g)] %95
+    c16([ d es8)] d([ c)]
+    \tuplet 3/2 { b([ a g)] } g4
+    R2
+    c4 e
+    g32([ f e8.)] d32([ c b8.)] %100
+    a4 r
+    r c
+    d b
+    g f
+    e16[ d e8]~ e16[ f g e] %105
+    c'[ b a g] a[ g f e]
+    f[ e f8]~ f16[ g a f]
+    d'[ c b a] b[ a g f]
+    g[ f g8]~ g16[ a b g]
+    e'[ d c b] c[ b a g] %110
+    a4 f
+    r c'
+    d,2
+    b'
+    c, %115
+    r4 c'
+    f d
+    h f
+    e~ e16[ f g e]
+    c'4~ c16[ d e c] %120
+    f8.[\trill e32 f] c8.[\trill b32 c]
+    a8.[\trill g32 a] f8.[\trill e32 f]
+    d2~
+    d16[ e f g] a[ b c d]
+    f,2 %125
+    \appoggiatura a8 g2\trill
+    f4 r
+    R2*25 %152
+    R2\fermataFine
+    R
+    d'4 a %155
+    e'8([ cis)] a([ g)]
+    f4 r
+    r a
+    b32([ a g8.)] es'4
+    \appoggiatura es8 d4. c8 %160
+    b32([ a g8.)] g4
+    R2
+    c8([ a)] f([ f')]
+    \appoggiatura f es4. es8
+    d4 r %165
+    r b
+    g8([ g')] es([ d)]
+    c4 b
+    a16[ g f g] a[ b c a]
+    d[ c b a] g[ fis e d] %170
+    b'[ a g a] b[ c d b]
+    es[ d c b] a[ g f! es]
+    c'[ b a b] c[ d es c]
+    f[ es d c] b[ a g f]
+    d'8 b r d %175
+    g e! c b
+    a16[ f g a] b[ c d e]
+    f8.[\trill e32 f] f,8.[\trill e32 f]
+    d'4\trill c16[ b a g]
+    f8.[ g16] g4\trill %180
+    f r
+    R2*6 %187
+    e'4 a,
+    f4. e8
+    d4 d' %190
+    fis,8([ a)] c!([ es)]
+    d4 fis,
+    g8([ fis)] g4
+    R2
+    g8([ b)] d([ c)] %195
+    b4 a
+    gis r
+    r f'
+    e8([ c)] h([ a)]
+    d16([ e f8)] e([ d)] %200
+    c16[ h c8]~ c16[ d e c]
+    f[ e d c] d[ c h a]
+    h[ a h8]~ h16[ c d h]
+    e[ d c h] c[ h a g]
+    a[ gis a8]~ a16[ h c a] %205
+    d[ c h a] h[ a gis fis]
+    gis4 e
+    r e'
+    dis a
+    e d' %210
+    c8.[\trill h32 c] e8.[\trill d32 e]
+    a8.[\trill gis32 a] a,8.[\trill gis32 a]
+    f'4. e16[ d]
+    c4 h\trill
+    a r %215
+    e'8([ c)] h([ a)]
+    a2
+    h\trill
+    a\fermata \markAriaDaCapo \bar "||" %219 finis
+  }
+}
+
+A-XbAriaSextaSoliLyrics = \lyricmode {
+  Jam -- mer, %29
+  E -- lend, %30
+  Noth zeigt
+  ſich, zeigt
+  ſich auf
+  al -- len
+  Sei -- then, %35
+
+  Schan -- de,
+  Schimpff und
+  Spoth
+  will %40
+  mich zum
+  Todt be --
+  glei --
+  _
+  _ _ %45
+  _
+  _ _
+  _
+  _ _
+  _ %50
+  _ _
+  _
+  _ ten,
+  will
+  mich %55
+  zum
+  Todt,
+  zum
+  Todt
+  be -- %60
+  glei --
+  _
+  _ _
+  _ _
+  _ %65
+  _
+  _
+  _
+  ten.
+
+  Jam -- mer, %91
+  E -- lend,
+  Noth
+  zeigt
+  ſich auf %95
+  al -- len
+  Sei -- then,
+
+  Schan -- de,
+  Schimpff und %100
+  Spoth
+  will
+  mich zum
+  Todt be --
+  glei -- %105
+  _ _
+  _
+  _ _
+  _
+  _ _ %110
+  _ ten,
+  will
+  mich
+  zum
+  Todt, %115
+  will
+  mich zum
+  Todt be --
+  glei --
+  _ %120
+  _ _
+  _ _
+  _
+  _
+  _ %125
+  _
+  ten.
+
+  Teu -- fel, %155
+  Höl -- len --
+  peyn,
+  die
+  war -- then
+  mit Ver -- %160
+  lan -- gen
+
+  mich in
+  ih -- re
+  Gmein %165
+  mit
+  Ju -- bel
+  zu em --
+  pfan -- _
+  _ _ %170
+  _ _
+  _ _
+  _ _
+  _ _
+  _ gen, mit %175
+  Ju -- bel zu em --
+  pfan -- _
+  _ _
+  _ _
+  _ _ %180
+  gen.
+
+  Teu -- fel, %188
+  Höl -- len --
+  peyn, die %190
+  war -- then
+  mit Ver --
+  lan -- gen
+
+  mich in %195
+  ih -- re
+  Gmein
+  mit
+  Ju -- bel
+  zu em -- %200
+  pfan --
+  _ _
+  _
+  _ _
+  _ %205
+  _ _
+  _ gen,
+  mit
+  Ju -- bel
+  zu em -- %210
+  pfan -- _
+  _ _
+  _ _
+  _ _
+  gen, %215
+  zu em --
+  pfan --
+  _
+  gen. %219 finis
+}

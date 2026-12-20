@@ -943,3 +943,217 @@ A-XbScenaDuodecimaViolinoII = {
     R1\fermata \bar "|." %54 finis
   }
 }
+
+A-XbAriaSextaViolinoII = {
+  \relative c' {
+    \clef treble
+    \key f \major \time 4/8 \tempoA-XbAriaSexta
+    f8.\trill\fE e32( f) a8.\trill g32( a)
+    c8-! f-! a-! c-!
+    e,,8.\trill d32( e) g8.\trill f32( g)
+    c8 e g c
+    d,,8.\trill c32( d) f8.\trill e32( f) %5
+    h8 d f h
+    c g e c
+    c,4\trill r
+    f'8.\trill e32 f c'8.\trill b32 c
+    f,,8.\trill e32 f es'8.\trill d32 es %10
+    d16 b, d b f' d b' f
+    d'8 b, b4\trill
+    g''8.\trill f32 g d'8.\trill c32 d
+    g,,8.\trill f32 g f'8.\trill e32 f
+    e16 c, e c g' e c' g %15
+    e'8 c, c4\trill
+    g''32( c,16.) c4.
+    c,32( b'16.) b4.
+    a2\trill
+    f32( c'16.) c4. %20
+    d,32( d'16.) d4.
+    c16( b) a( g) f8 e
+    f f' c a
+    f32(\p c'16.) c4.
+    d,32( d'16.) d4. %25
+    c16( b) a( g) f8 e
+    f4 r
+    R2
+    r4 a'8 f,
+    r4 c''8 c, %30
+    r4 f8 f,
+    f'16( e) d( c) b( a) g( f)
+    r4 d'8 b,
+    r4 e'8 c,
+    r16 c\f f c a' f c' a %35
+    f' a, c a f' c a' f
+    c'8 g e c
+    r f\pE a, h
+    c g e c
+    e' c g e %40
+    r4 g'8 g,
+    r4 d''8 d,
+    R2
+    r8 g,4 c,8~
+    c a' a4 %45
+    r8 a4 d,8~
+    d h' h4
+    r8 h4 e,8~
+    e c' c4
+    r8 c4 f,8~ %50
+    f d' d4
+    r8 d4 g,8~
+    g e' e c
+    c g e c
+    r f16 g a h c8 %55
+    r d16 e f g a8
+    r d,16 c h a g8
+    r g16 f es d c8
+    r fis16 g a h c8
+    r c, c c %60
+    r g'16 a h c d8
+    g4 g,
+    R2*2 %64
+    a'8.\trill g32 a f8.\trill e32 f %65
+    d8.\trill c32 d c4
+    R2*2
+    c,8.\trill\f h32 c e8.\trill d32 e
+    g8 c e g %70
+    h,,8.\trill a32 h d8.\trill c32 d
+    g8 h d g
+    a,,8.\trill g32 a c8.\trill h32 c
+    fis8 a c fis
+    g d h g %75
+    g,4\trill r
+    g''32( c,16.) c4.
+    c,32( b'!16.) b4.
+    b16( gis) a4.
+    g,32( f'16.) f4. %80
+    f16( d) e4.
+    c32( g'16.) g4.
+    a,32( a'16.) a4.
+    g16( f) e( d) c8 h
+    c c' g e %85
+    c32(\p g'16.) g4.
+    a,32( a'16.) a4.
+    g16( f) e( d) c8 h
+    c4 r
+    R2 %90
+    r4 a''8 f,
+    r4 f'8 f,
+    r b' f d
+    f c a f
+    d'16( c) b8 a g %95
+    c4 fis,
+    r8 g~ g16 a b8~
+    b16 c d8~ d16 e f8
+    g e c g
+    R2 %100
+    r16 f a f c' a f' c
+    a'8 f c a
+    r4 d8 b,
+    r4 d'8 f,
+    r4 r8 e %105
+    a4 r
+    r r8 f
+    b4 r
+    r r8 g
+    c4 r %110
+    r8 a' f c
+    a f c a
+    r b'16 c d e f8
+    r g,16 a b c d8
+    r g16 f e d c8 %115
+    r c16 b as g f8
+    r h16 c d e f8
+    r f, f f
+    r e16 f g a! b8
+    c c,16 d e f g8 %120
+    a4 r
+    R2
+    d8.\trill c32 d b8.\trill a32 b
+    g8.\trill f32 g f4
+    R2*2 %126
+    f8.\trill\f e32 f a8.\trill g32 a
+    c8-! f-! a-! c-!
+    e,,8.\trill d32 e g8.\trill f32 g
+    c8-! e-! g-! c-! %130
+    d,,8.\trill c32 d f8.\trill e32 f
+    h8 d f h
+    c g e c
+    c,4\trill r
+    f'8.\trill e32 f c'8.\trill b32 c %135
+    f,,8.\trill e32 f es'8.\trill d32 es
+    d16 b, d b f' d b' f
+    d'8 b, b4\trill
+    g''8.\trill f32 g d'8.\trill c32 d
+    g,,8.\trill f32 g f'8.\trill e32 f %140
+    e16 c, e c g' e c' g
+    e'8 c, c4\trill
+    g''32( c,16.) c4.
+    c,32( b'16.) b4.
+    a2\trill %145
+    f32( c'16.) c4.
+    d,32( d'16.) d4.
+    c16( b) a( g) f8 e
+    f f' c a
+    f32(\p c'16.) c4. %150
+    d,32( d'16.) d4.
+    c16( b) a( g) f8 e
+    f4\fermataFine r
+    R2
+    r8 d'16 e f g a8 %155
+    r a,16 h cis d e8
+    r a,16 g f e d8
+    d' a fis d
+    R2*2 %160
+    r16 g, b g d' b g' d
+    b' g d' b g' d b' g
+    f!4 r
+    R2
+    b8 f d b %165
+    d b f d
+    R2*2
+    r4 r8 f
+    d'4 r8 d, %170
+    b'4 r8 g
+    es'4 r8 es,
+    c'4 r8 a
+    f'4 r8 f,
+    d' f d b %175
+    R2*5 %180
+    f8.\trill\f e32 f a8.\trill g32 a
+    c8 f a c
+    c,,8.\trill h32 c e8.\trill d32 e
+    g8 cis e g
+    d,8.\trill cis32 d f8.\trill e32 f %185
+    a8 d f a
+    e cis a e
+    a,4\trill r
+    r16 d\pE f d a' f d' a
+    f'8 d a f %190
+    R2*2
+    d8.\trill c32 d g8.\trill fis32 g
+    c8 fis a c,
+    b g r4 %195
+    R2
+    r16 gis h gis e' h gis' e
+    h'8 gis, gis gis
+    a a,16 h c d e8
+    r d gis16 a h8 %200
+    r8 e, c'4
+    r8 d,16 e f g a8
+    h,4 r8 g'
+    e'4 r
+    r8 c, a'4 %205
+    r8 h,16 c d e f8
+    gis,16 h e h gis' e h' gis
+    e' h gis' e h'8 e,,
+    r a' a8.\trill gis32 a
+    r8 h h8.\trill a32 h %210
+    r8 e, e8.\trill d32 e
+    r8 a, a8.\trill gis32 a
+    R2*2
+    r8 a' a8.\trill gis32 a %215
+    a,8.\trill gis32 a r4
+    R2*2
+    R2\fermata \markAriaDaCapo \bar "||" %219 finis
+  }
+}

@@ -632,3 +632,89 @@ A-XbScenaDuodecimaViola = {
     d1\fermata \bar "|." %54 finis
   }
 }
+
+A-XbAriaSextaViola = {
+  \relative c' {
+    \clef alto
+    \key f \major \time 4/8 \tempoA-XbAriaSexta
+    f8\fE f f f
+    f f f f
+    e e e e
+    e e e e
+    d d d d %5
+    d d d d
+    c c c c
+    c' c b b
+    a a a a
+    a a a a %10
+    b f d b
+    b' f d b
+    h' h h h
+    h h h h
+    c g e c %15
+    c' g e c
+    e e e e
+    e e e e
+    f f f f
+    a, a a a %20
+    b b b b
+    c c c c
+    f, f f f
+    a\p a a a
+    b b b b %25
+    c c c c
+    f,4 r
+    R2*41 %68
+    c'8\fE c c c
+    c' c c c %70
+    h h h h
+    h h h h
+    a a a a
+    a a a a
+    g g g g %75
+    g g f f
+    e e e e
+    e e e e
+    f f f f
+    h, h h h %80
+    c c c c
+    e e e e
+    f f f f
+    g g g g
+    c, c c c %85
+    e\p e e e
+    f f f f
+    g g g g
+    c,4 r
+    R2*37 %126
+    f,8\fE f f f
+    f' f f f
+    e e e e
+    e e e e %130
+    d d d d
+    d d d d
+    c c c c
+    c' c b b
+    a a a a %135
+    a a a a
+    b f d b
+    b' f d b
+    h' h h h
+    h h h h %140
+    c g e c
+    c' g e c
+    e e e e
+    e e e e
+    f f f f %145
+    a, a a a
+    b b b b
+    c c c c
+    f, f f f
+    a\p a a a %150
+    b b b b
+    c c c c
+    f,4\fermataFine r
+    R2*65 %218
+    R2\fermata \markAriaDaCapo \bar "||" %219 finis
+  }
+}
