@@ -1,0 +1,30 @@
+title: Ecce quomodo moritur
+id: WerW D.3.7
+genre: responsorium
+scoring: S, A, T, B (coro)
+ark: 68748/e1gjwd37
+license: cc-by-sa-4.0
+sources:
+  B2:
+    siglum: A-El
+    shelfmark: BLA 12.1.5.3.485
+    license: public domain
+    principal: true
+toe: |
+  – & B & All bass figures have been added by the editor. \\
+lyrics:
+  Ecce quomodo moritur iustus\\
+  et nemo percipit corde,\\
+  et viri iusti tolluntur,\\
+  et nemo considerat.\\
+  A facie iniquitatis ablatus est iustus,\\
+  et erit in pace memoria eius.\\[1ex]
+  In pace factus est locus eius,\\
+  et in Syon habitatio eius.\\
+  (\bibleverse{Isa}(57:1-2), \bibleverse{Ps}(76/75:3))\\[1ex]
+  Sepulto Domino, signatum est monumentum,\\
+  volventes lapidem ad ostium monumenti:\\
+  ponentes milites, qui custodirent illud.\\[1ex]
+  Ne forte veniant discipuli eius et furentur eum\\
+  et dicant plebi surrexit a mortuis.\\
+  (\bibleverse{Mat}(27:60,64-66))
