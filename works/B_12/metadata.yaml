@@ -1,0 +1,24 @@
+title: Missa Quare quia
+id: WerW B.12
+genre: mass
+scoring: S, A, T, B (solo), S, A, T, B (coro), 2 vl, b, org
+ark: 68748/e1gjwb12
+license: cc-by-sa-4.0
+sources:
+  A1:
+    siglum: H-Bn
+    shelfmark: Ms.mus III.25
+    rism: 530001935
+    url: https://copia.oszk.hu/kotta/missa-quare-quia/
+    license: public domain
+    principal: true
+    notes: S and org part missing
+  B1:
+    siglum: A-Ed
+    shelfmark: A 77
+    rism: 600037879
+    url: https://dommusikarchiv.martinus.at/site/werkverzeichnis/gallery/727.html
+    license: public domain
+tocstyle: default
+toe: |
+  1 & 5 & T & last \eighthNote\ in \A1 and \B1: a8 \\
