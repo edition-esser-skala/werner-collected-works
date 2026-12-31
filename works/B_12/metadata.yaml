@@ -21,4 +21,8 @@ sources:
     license: public domain
 tocstyle: default
 toe: |
-  1 & 5 & T & last \eighthNote\ in \A1 and \B1: a8 \\
+  1 & 5  & T    & last \eighthNote\ in \A1 and \B1: a8 \\
+  2 & 38 & S    & 1st \halfNote\ in \B1: f′8–e′8–\sharp f′4 \\
+  3 & 55 & vl 2 & 1st \halfNote\ in \A1 and \B1: g′8–d′8–b8–d′8 \\
+    & 79 & A    & 4th/5th \eighthNote\ in \A1 and \B1: f′4 \\
+    & 81 & vl 2 & 2nd \eighthNote\ in \A1 and \B1: \quaverRest \\
