@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.0 – 2026-12-31
+
+### Added
+
+- works: WerW A.10, D.1.15, and D.3.7
+- global macro `\role`
+
+
 ## 2026.11.0 – 2026-11-28
 
 ### Added
